@@ -178,14 +178,16 @@ def read_section(session, section_key: str, cfg: dict, seen: set, first_run: boo
     all_posts = []
     try:
         for page in range(cfg["max_pages"]):
-            url = BASE + cfg["path"] + (f"?start={page * PAGE_SIZE}" if page else "")
+            # civic.md's own "?start=" page links overlap and skip posts (checked 28 Nov 2026);
+            # "?limitstart=" gives clean, gap-free pages.
+            url = BASE + cfg["path"] + (f"?limitstart={page * PAGE_SIZE}" if page else "")
             posts = parse_list_page(fetch(session, url), section_key)
 
             # Page 1 sanity check: if the newest post is very old, try the alternative address once.
             if page == 0:
                 newest = max((p["date"] for p in posts if p["date"]), default=None)
                 if newest is None or (date.today() - newest).days > STALE_AFTER_DAYS:
-                    retry = parse_list_page(fetch(session, BASE + cfg["path"] + "?start=0"), section_key)
+                    retry = parse_list_page(fetch(session, BASE + cfg["path"] + "?limitstart=0"), section_key)
                     retry_newest = max((p["date"] for p in retry if p["date"]), default=None)
                     if retry_newest and (newest is None or retry_newest > newest):
                         posts, newest = retry, retry_newest

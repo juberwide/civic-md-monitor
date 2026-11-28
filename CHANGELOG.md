@@ -2,6 +2,12 @@
 
 All changes to civic-md-monitor, newest first.
 
+## 2026-11-28 — fix page-by-page reading
+
+- First live run (28 Nov, started by hand): status ok, lists fresh (newest posts 27–28 Nov), 56 new posts in the last 7 days, 1 match.
+- Found: civic.md's own `?start=` page links are unreliable. For Achiziții, `?start=40` began in the middle of page 2 (15 repeats) and `?start=60` then skipped posts from 17–18 Nov. A unique extra tag in the address did not help, so it is not a caching issue.
+- Fix: pages are now read with `?limitstart=` instead. Checked on the live site: Achiziții pages 1–4 give 80 different posts in strict order, with no repeats and no gaps.
+
 ## 2026-11-28 — first upload
 
 - Uploaded to GitHub.
