@@ -1,34 +1,37 @@
 {
-  "run_at": "2026-11-28T21:04:47+00:00",
-  "run_at_local": "2026-11-28 23:04 (Chișinău)",
+  "run_at": "2026-11-28T21:06:25+00:00",
+  "run_at_local": "2026-11-28 23:06 (Chișinău)",
   "first_run": false,
-  "status": "failed: no section could be read properly",
+  "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 3,
-      "posts_seen": 0,
-      "newest_date": null,
-      "stale": true,
+      "pages_read": 1,
+      "posts_seen": 20,
+      "newest_date": "2026-11-27",
+      "stale": false,
       "error": null,
+      "diagnostic": null,
       "new_posts": 0
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 2,
-      "posts_seen": 0,
-      "newest_date": null,
-      "stale": true,
+      "pages_read": 1,
+      "posts_seen": 20,
+      "newest_date": "2026-11-27",
+      "stale": false,
       "error": null,
+      "diagnostic": null,
       "new_posts": 0
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 0,
-      "newest_date": null,
-      "stale": true,
+      "posts_seen": 20,
+      "newest_date": "2026-11-28",
+      "stale": false,
       "error": null,
+      "diagnostic": null,
       "new_posts": 0
     }
   },
