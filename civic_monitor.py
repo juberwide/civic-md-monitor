@@ -102,11 +102,29 @@ def parse_date(text: str):
         return None
 
 
+LAST_RESPONSE = {}  # facts about the most recent download, kept for diagnostics
+
+
 def fetch(session: requests.Session, url: str) -> str:
     response = session.get(url, timeout=TIMEOUT)
+    LAST_RESPONSE.clear()
+    LAST_RESPONSE.update({"url": url, "final_url": response.url, "http_status": response.status_code,
+                          "bytes": len(response.content),
+                          "server": response.headers.get("server", ""),
+                          "content_type": response.headers.get("content-type", "")})
     response.raise_for_status()
     time.sleep(PAUSE_BETWEEN_REQUESTS)
     return response.text
+
+
+def describe_page(html: str) -> dict:
+    """Short description of a page that held no posts, so the cause can be seen in the results."""
+    soup = BeautifulSoup(html, "html.parser")
+    for junk in soup.find_all(["script", "style", "noscript"]):
+        junk.decompose()
+    text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+    return dict(LAST_RESPONSE, title=(soup.title.get_text(strip=True)[:120] if soup.title else ""),
+                text_start=text[:300], article_blocks=len(soup.find_all("article")))
 
 
 # ------------------------------------------------------------- list pages ---
@@ -174,14 +192,17 @@ def post_block(link):
 def read_section(session, section_key: str, cfg: dict, seen: set, first_run: bool) -> dict:
     """Read up to max_pages list pages of one section, stopping early once a page holds nothing new."""
     report = {"label": cfg["label"], "pages_read": 0, "posts_seen": 0,
-              "newest_date": None, "stale": False, "error": None, "posts": []}
+              "newest_date": None, "stale": False, "error": None, "diagnostic": None, "posts": []}
     all_posts = []
     try:
         for page in range(cfg["max_pages"]):
             # civic.md's own "?start=" page links overlap and skip posts (checked 28 Nov 2026);
             # "?limitstart=" gives clean, gap-free pages.
             url = BASE + cfg["path"] + (f"?limitstart={page * PAGE_SIZE}" if page else "")
-            posts = parse_list_page(fetch(session, url), section_key)
+            html = fetch(session, url)
+            posts = parse_list_page(html, section_key)
+            if page == 0 and not posts:
+                report["diagnostic"] = describe_page(html)
 
             # Page 1 sanity check: if the newest post is very old, try the alternative address once.
             if page == 0:
@@ -201,6 +222,7 @@ def read_section(session, section_key: str, cfg: dict, seen: set, first_run: boo
                 break
     except Exception as exc:  # keep going with other sections, but say what failed
         report["error"] = f"{type(exc).__name__}: {exc}"
+        report["diagnostic"] = report["diagnostic"] or dict(LAST_RESPONSE)
     # The same post can appear on two pages if a new post arrives while we read; keep each once.
     unique = {p["id"]: p for p in all_posts}
     report["posts"] = sorted(unique.values(), key=lambda p: p["id"], reverse=True)
@@ -256,10 +278,15 @@ def write_outputs(run: dict) -> None:
 
     lines = [f"# civic.md check — {run['run_at_local']}", "", f"**Status:** {run['status']}", ""]
     for key, sec in run["sections"].items():
-        flag = " ⚠️ looks like an old copy" if sec["stale"] else ""
+        flag = (" ⚠️ no posts found on the page" if sec["posts_seen"] == 0
+                else " ⚠️ looks like an old copy" if sec["stale"] else "")
         err = f" ⚠️ error: {sec['error']}" if sec["error"] else ""
         lines.append(f"- {sec['label']}: {sec['posts_seen']} posts read, {sec['new_posts']} new, "
                      f"newest {sec['newest_date']}{flag}{err}")
+        if sec.get("diagnostic"):
+            d = sec["diagnostic"]
+            lines.append(f"  - page received: HTTP {d.get('http_status')}, {d.get('bytes')} bytes, "
+                         f"title \"{d.get('title')}\", text: {d.get('text_start', '')[:200]}")
     lines += ["", f"## Matches ({len(run['matches'])})", ""]
     if not run["matches"]:
         lines.append("No new matching posts.")
