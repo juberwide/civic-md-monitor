@@ -45,6 +45,7 @@ STALE_AFTER_DAYS = 10         # if a section's newest post is older than this, t
 MAX_MATCHES_REPORTED = 40     # safety cap per run
 DETAIL_TEXT_CHARS = 6000      # how much of each matching post to keep for Claude to read
 PAUSE_BETWEEN_REQUESTS = 2    # seconds, to be polite to civic.md
+EMPTY_PAGE_RETRY_WAIT = 60    # seconds to wait before re-trying a list page that held no posts
 TIMEOUT = 30                  # seconds per download
 
 USER_AGENT = (
@@ -202,7 +203,13 @@ def read_section(session, section_key: str, cfg: dict, seen: set, first_run: boo
             html = fetch(session, url)
             posts = parse_list_page(html, section_key)
             if page == 0 and not posts:
-                report["diagnostic"] = describe_page(html)
+                # civic.md sometimes returns a page with no posts for a short while
+                # (seen once on 28 Nov 2026); wait and try once more before giving up.
+                time.sleep(EMPTY_PAGE_RETRY_WAIT)
+                html = fetch(session, url)
+                posts = parse_list_page(html, section_key)
+                if not posts:
+                    report["diagnostic"] = describe_page(html)
 
             # Page 1 sanity check: if the newest post is very old, try the alternative address once.
             if page == 0:

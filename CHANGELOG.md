@@ -5,7 +5,8 @@ All changes to civic-md-monitor, newest first.
 ## 2026-11-28 — diagnostic note for empty pages
 
 - A run started by hand at 21:04 UTC (third run within ~20 minutes) read 0 posts in all three sections, with no error: civic.md answered, but the pages held no posts. The run was correctly marked "failed". At the same time, civic.md showed normal pages from a home connection, so the likely cause is civic.md limiting GitHub's computers after many downloads in a short time.
-- Added: when page 1 of a section holds no posts, or a download fails, the results now record what was received (HTTP status, size, page title, first words of the text). The readable summary says "no posts found on the page" instead of "looks like an old copy".
+- Added: if page 1 of a section holds no posts, the script waits 60 seconds and tries once more. A run two minutes later (21:06 UTC) read all sections normally, so the problem was temporary.
+- Added: when page 1 still holds no posts, or a download fails, the results now record what was received (HTTP status, size, page title, first words of the text). The readable summary says "no posts found on the page" instead of "looks like an old copy".
 
 ## 2026-11-28 — fix page-by-page reading
 
