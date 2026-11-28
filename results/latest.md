@@ -1,10 +1,10 @@
-# civic.md check — 2026-11-28 22:54 (Chișinău)
+# civic.md check — 2026-11-28 23:04 (Chișinău)
 
-**Status:** ok
+**Status:** failed: no section could be read properly
 
-- Achiziții: 20 posts read, 0 new, newest 2026-11-27
-- Angajări: 20 posts read, 0 new, newest 2026-11-27
-- Instruiri: 20 posts read, 0 new, newest 2026-11-28
+- Achiziții: 0 posts read, 0 new, newest None ⚠️ looks like an old copy
+- Angajări: 0 posts read, 0 new, newest None ⚠️ looks like an old copy
+- Instruiri: 0 posts read, 0 new, newest None ⚠️ looks like an old copy
 
 ## Matches (0)
 
