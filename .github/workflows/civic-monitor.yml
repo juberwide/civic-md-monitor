@@ -1,0 +1,44 @@
+name: civic.md monitor
+
+on:
+  # Every other day (odd days of the month: 1st, 3rd, 5th ...).
+  # GitHub's timer uses UTC: 05:17 UTC = 07:17 Chișinău in winter, 08:17 in summer.
+  # GitHub can start scheduled runs late; the Claude task checks the date and can start a run itself.
+  schedule:
+    - cron: "17 5 */2 * *"
+  # Lets you (or the Claude task) start a run by hand from the Actions tab or the API.
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # needed to save the results back into this project
+
+concurrency:
+  group: civic-monitor
+  cancel-in-progress: false
+
+jobs:
+  check-civic-md:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20   # the first run opens ~100 posts; later runs ~20
+    steps:
+      - name: Get the project files
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install the two helper libraries
+        run: pip install -r requirements.txt
+
+      - name: Check civic.md
+        run: python civic_monitor.py
+
+      - name: Save the results
+        run: |
+          git config user.name "civic-monitor-bot"
+          git config user.email "civic-monitor-bot@users.noreply.github.com"
+          git add results/ state/
+          git diff --cached --quiet || git commit -m "civic.md check $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

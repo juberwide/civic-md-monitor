@@ -1,0 +1,11 @@
+{
+  "_how_to_edit": "A post is kept if its title, summary or tags contain any word below. Words in 'ai' ignore capitals and Romanian accents (so 'inteligenta artificiala' also matches 'Inteligență Artificială'); 'inteligenței artificiale' is the 'of AI' form used in phrases like 'aplicarea inteligenței artificiale'. Words in 'ai_exact_case' must match exactly as written, capitals included, as a whole word (so 'AI' matches but the Romanian word 'ai' = 'you have' does not, and 'IA' does not match inside 'IASI').",
+
+  "ai": [
+    "Inteligență artificială",
+    "inteligența artificială",
+    "inteligenței artificiale"
+  ],
+
+  "ai_exact_case": ["AI", "IA", "LLM"]
+}
