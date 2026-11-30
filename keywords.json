@@ -1,11 +1,37 @@
 {
-  "_how_to_edit": "A post is kept if its title, summary or tags contain any word below. Words in 'ai' ignore capitals and Romanian accents (so 'inteligenta artificiala' also matches 'Inteligență Artificială'); 'inteligenței artificiale' is the 'of AI' form used in phrases like 'aplicarea inteligenței artificiale'. Words in 'ai_exact_case' must match exactly as written, capitals included, as a whole word (so 'AI' matches but the Romanian word 'ai' = 'you have' does not, and 'IA' does not match inside 'IASI').",
-
+  "_how_to_edit": "A post is kept if its title, summary, tags or full text contain any word below. Words in 'ai' ignore capitals and accents, and also match longer words that start with them (so 'digitaliz' matches 'digitalizarea' and 'inteligenta artificiala' matches 'Inteligență Artificială'). Despite its name, the 'ai' list also holds digital-skills words. Words in 'ai_exact_case' must match exactly as written, capitals included, as a whole word (so 'AI' matches but the Romanian word 'ai' = 'you have' does not, and 'IA' does not match inside 'IASI'). Only the 'ai' and 'ai_exact_case' lists are read; a new list name would be ignored.",
   "ai": [
     "Inteligență artificială",
     "inteligența artificială",
-    "inteligenței artificiale"
+    "inteligenței artificiale",
+    "artificial intelligence",
+    "chatgpt",
+    "искусственный интеллект",
+    "искусственного интеллект",
+    "искусственным интеллект",
+    "искусственном интеллект",
+    "искусственному интеллект",
+    "competențe digital",
+    "competențelor digital",
+    "abilități digital",
+    "alfabetizare digital",
+    "alfabetizarea digital",
+    "educație digital",
+    "educația digital",
+    "educației digital",
+    "instrumente digital",
+    "instrumentelor digital",
+    "transformare digital",
+    "transformarea digital",
+    "transformării digital",
+    "digitaliz",
+    "digital skills",
+    "digital literacy",
+    "digital transformation",
+    "цифровые навыки",
+    "цифровых навыков",
+    "цифровой грамотност",
+    "цифровизаци"
   ],
-
-  "ai_exact_case": ["AI", "IA", "LLM"]
+  "ai_exact_case": ["AI", "IA", "LLM", "GenAI", "ИИ"]
 }
