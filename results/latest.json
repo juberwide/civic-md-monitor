@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-11-29T14:15:47+00:00",
-  "run_at_local": "2026-11-29 16:15 (Chișinău)",
+  "run_at": "2026-11-30T08:29:37+00:00",
+  "run_at_local": "2026-11-30 10:29 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -16,13 +16,13 @@
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-11-27",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-11-30",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 4
     },
     "instruiri": {
       "label": "Instruiri",
@@ -32,8 +32,32 @@
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": 92137,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "BNM angajează Șef/ă al/a Direcției contencios și monitorizare juridică, Departamentul Juridic și Legislație - SCP-16-02-119-CMJ",
+      "url": "https://civic.md/anunturi/angajare/92137-bnm-angajeaza-sef-a-al-a-directiei-contencios-si-monitorizare-juridica-departamentul-juridic-si-legislatie-scp-16-02-119-cmj.html",
+      "date": "2026-11-12",
+      "summary": "BNM angajează Șef/ă Direcția contencios și monitorizare juridică pentru coordonarea activității juridice și reprezentarea în instanțe.",
+      "tags": [
+        "Angajări",
+        "Banca Nationala a Moldovei (BNM)",
+        "Juridic, justiție și asistență juridică"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "digitaliz"
+      ],
+      "deadline_hints": [
+        "termenul pentru depunerea cv-urilor este: 1 decembrie 2026"
+      ],
+      "details_text": "Scopul general al funcției : Șeful/șefa Direcției contencios și monitorizare juridică coordonează și asigură îndeplinirea sarcinilor trasate în domeniul contenciosului administrativ și civil, elaborează și motivează strategiile de apărare a intereselor BNM în litigii, coordonează și asigură reprezentarea BNM în instanțele de judecată și în fața altor autorități, monitorizează riscurile juridice cu impact asupra activității instituției, asigură buna organizare și funcționare a activității direcției, precum și se subordonează instrucțiunilor și sarcinilor stabilite de conducerea Departamentului Juridic și Legislație, de membrul Comitetului executiv care patronează activitatea subdiviziunii și de Guvernator. Principalele atribuții: Conduce, organizează și coordonează activitatea Direcției, raportează conducerii DJL asupra realizării obiectivelor și sarcinilor Direcției, conform periodicității stabilite; Formulează propuneri privind structura și organizarea Direcției, precum și asigură dezvoltarea profesională continuă a personalului Direcției, în conformitate cu standardele și necesitățile instituționale; Contribuie la dezvoltarea unei culturi organizaționale bazate pe valorile BNM, profesionalism, inovație și performanță, precum și susține dezvoltarea competențelor profesionale în domeniile de activitate ale Direcției și facilitează transferul de cunoștințe în cadrul DJL și către alte subdiviziuni ale BNM; Asigură aplicarea și respectarea legislației, actelor normative interne, ordinelor (dispozițiilor) BNM și însărcinărilor de serviciu la nivelul Direcției; Coordonează activitatea de reprezentare și apărare a intereselor BNM în fața instanțelor de judecată, a autorităților publice și a altor persoane fizice și juridice, inclusiv prin elaborarea, avizarea și susținerea actelor procesuale și a altor demersuri juridice necesare; Asigură reprezentarea BNM în toate fazele procedurilor judiciare și administrative, în limitele împuternicirilor acordate, precum și respectarea termenelor procedurale și a obligațiilor legale aferente dosarelor aflate în gestiunea Direcției; Coordonează elaborarea actelor procesuale, juridice și a corespondenței aferente procedurilor judiciare și administrative; Asigură evidența și actualizarea dosarelor BNM aflate pe rolul instanțelor de judecată; Colaborează cu subdiviziunile BNM pentru identificarea, evaluarea și gestionarea riscurilor juridice, formulând măsuri de prevenire și diminuare a impactului acestora; Asigură prevenirea și gestionarea situațiilor de conflict de interese în activitatea de reprezentare a BNM și dispune măsurile necesare pentru menținerea imparțialității și credibilității instituției; Monitorizează evoluția legislației și jurisprudenței relevante și informează conducerea DJL asupra modificărilor cu impact asupra activității BNM; Coordonează acordarea asistenței juridice privind solicitările complexe de furnizare a informațiilor, inclusiv a celor care vizează informații protejate de secretul profesional al BNM; Colaborează cu Direcția legislație și acquis comunitar în procesul de elaborare și avizare a actelor normative; Participă la elaborarea și revizuirea regulamentelor, procedurilor și altor documente interne cu impact juridic; Reprezintă instituția în negocieri și proceduri de soluționare amiabilă a litigiilor, după caz; Participă, conform delegării, la ședințe și grupuri de lucru interdepartamentale. Cerințe minime obligatorii: Studii superioare de licență și master (sau echivalente acestora) în domeniul juridic; Experiență profesională în domeniul juridic de cel puțin 10 ani, dintre care cel puțin 5 ani în domeniul financiar; Cunoașterea limbii române la nivel avansat și a limbii engleze (nivel B1, conform Cadrului european comun de referință pentru limbi); Competențe de utilizare a aplicațiilor Microsoft Office (Word, Excel, PowerPoint) și a resurselor informaționale online; Cunoștințe privind legislația națională, cadrul de reglementare al Uniunii Europene și standardele internaționale relevante pentru domeniul de activitate al BNM, precum și aplicarea acestora; Cunoștințe privind aspectele teoretice și practice ale dreptului civil, comercial și financiar, legislația materială și procesuală, precum și reglementările și bunele practici internaționale aplicabile domeniului de activitate al BNM; Cunoștințe privind principiile și normele care guvernează procedurile administrative și civile, contenciosul administrativ și civil, precum și reprezentarea în fața instanțelor de judecată; Capacități privind gestionarea resurselor umane, mentoratul și promovarea unei culturi organizaționale orientate spre rezultat, inclusiv evaluarea performanței, motivarea și dezvoltarea profesională a personalului, în vederea asigurării eficienței operaționale a Direcției; Profesionalism, integritate, responsabilitate, inițiativă și orientare spre dezvoltare profesională continuă. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este: 1 decembrie 2026. Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie: Constituția Republicii Moldova. Codul administrativ al Republicii Moldova. Codul civil și Codul de procedură civilă al Republicii Moldova. Legea nr. 548/1995 cu privire la Banca Națională a Moldovei. Legea nr. 62/2008 privind reglementarea valutară. Legea nr. 148/2023 privind accesul la informațiile de interes public. Legea nr. 114/2012 cu privire la serviciile de plată și moneda electronică. Legea nr. 308/2017 cu privire la prevenirea și combaterea spălării banilor și finanțării terorismului. Legea nr. 75/2020 privind procedura de constatare a încălcărilor în",
+      "details_error": null
+    }
+  ]
 }
