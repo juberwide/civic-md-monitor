@@ -1,17 +1,21 @@
-# civic.md check — 2026-12-03 09:24 (Chișinău)
+# civic.md check — 2026-12-04 07:57 (Chișinău)
 
-**Status:** partial: Angajări not read properly
+**Status:** ok
 
-- Achiziții: 40 posts read, 9 new, newest 2026-12-02
-- Angajări: 20 posts read, 20 new, newest 2026-12-03 ⚠️ error: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-  - page received: HTTP 200, 151603 bytes, title "None", text: 
-- Instruiri: 20 posts read, 2 new, newest 2026-12-01
+- Achiziții: 40 posts read, 15 new, newest 2026-12-03
+- Angajări: 40 posts read, 8 new, newest 2026-12-03
+- Instruiri: 20 posts read, 2 new, newest 2026-12-03
 
-## Matches (1)
+## Matches (2)
 
-### [Upcelerator by Dreamups: accelerarea talentelor tech regionale, de la peste 180 de aplicări la 30 de echipe absolvente](https://civic.md/anunturi/instruiri/90724-upcelerator-by-dreamups-accelerarea-talentelor-tech-regionale-de-la-peste-180-de-aplicari-la-30-de-echipe-absolvente.html)
-Instruiri · 2026-07-29 · match: AI (in full text) (Inteligență artificială, inteligența artificială)
+### [GIZ - Advisor on CUPS Establishment and Digital Transformation](https://civic.md/anunturi/angajare/92436-giz-advisor-on-cups-establishment-and-digital-transformation.html)
+Angajări · 2026-12-03 · match: AI (digital transformation, digitaliz, transformare digital)
 
-Upcelerator by Dreamups a 8-a ediție: 9 startup-uri tech au prezentat proiecte la Demo Day, concurând pentru un grant de 3.000$ după 3 luni de program inte
+GIZ caută consilier național pentru transformare digitală și înființarea centrelor unificate de servicii publice în Chișinău, Moldova.
 
-Deadline hints: pana la fundraising si reglementari internationale | termen lung
+Deadline hints: deadline will not be considered
+
+### [BNM angajează Șef/ă adjunct/ă de direcție, pe perioadă determinată, în cadrul Direcției Achiziții și Management Contracte - SCI-29-00-127-AMC](https://civic.md/anunturi/angajare/92392-bnm-angajeaza-sef-a-adjunct-a-de-directie-pe-perioada-determinata-in-cadrul-directiei-achizitii-si-management-contracte-sci-29-00-127-amc.html)
+Angajări · 2026-12-02 · match: AI (in full text) (digitaliz)
+
+BNM angajează Șef/ă adjunct/ă de direcție în Direcția Achiziții și Management Contracte pentru gestionare achiziții și contracte.

@@ -1,41 +1,34 @@
 {
-  "run_at": "2026-12-03T07:24:10+00:00",
-  "run_at_local": "2026-12-03 09:24 (Chișinău)",
+  "run_at": "2026-12-04T05:57:34+00:00",
+  "run_at_local": "2026-12-04 07:57 (Chișinău)",
   "first_run": false,
-  "status": "partial: Angajări not read properly",
+  "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-02",
+      "newest_date": "2026-12-03",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 9
+      "new_posts": 15
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 1,
-      "posts_seen": 20,
+      "pages_read": 2,
+      "posts_seen": 40,
       "newest_date": "2026-12-03",
       "stale": false,
-      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "diagnostic": {
-        "url": "https://civic.md/anunturi/angajare.html",
-        "final_url": "https://civic.md/anunturi/angajare.html",
-        "http_status": 200,
-        "bytes": 151603,
-        "server": "Apache",
-        "content_type": "text/html; charset=utf-8"
-      },
-      "new_posts": 20
+      "error": null,
+      "diagnostic": null,
+      "new_posts": 8
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
       "posts_seen": 20,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-03",
       "stale": false,
       "error": null,
       "diagnostic": null,
@@ -44,28 +37,48 @@
   },
   "matches": [
     {
-      "id": 90724,
-      "section": "instruiri",
-      "section_label": "Instruiri",
-      "title": "Upcelerator by Dreamups: accelerarea talentelor tech regionale, de la peste 180 de aplicări la 30 de echipe absolvente",
-      "url": "https://civic.md/anunturi/instruiri/90724-upcelerator-by-dreamups-accelerarea-talentelor-tech-regionale-de-la-peste-180-de-aplicari-la-30-de-echipe-absolvente.html",
-      "date": "2026-07-29",
-      "summary": "Upcelerator by Dreamups a 8-a ediție: 9 startup-uri tech au prezentat proiecte la Demo Day, concurând pentru un grant de 3.000$ după 3 luni de program inte",
+      "id": 92436,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "GIZ - Advisor on CUPS Establishment and Digital Transformation",
+      "url": "https://civic.md/anunturi/angajare/92436-giz-advisor-on-cups-establishment-and-digital-transformation.html",
+      "date": "2026-12-03",
+      "summary": "GIZ caută consilier național pentru transformare digitală și înființarea centrelor unificate de servicii publice în Chișinău, Moldova.",
       "tags": [
-        "Antreprenoriat și dezvoltare economică",
-        "Dreamups",
-        "Instruiri"
+        "Angajări",
+        "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+        "IT, digitalizare și securitate cibernetică"
+      ],
+      "strength": "AI",
+      "matched_words": [
+        "digital transformation",
+        "digitaliz",
+        "transformare digital"
+      ],
+      "deadline_hints": [
+        "deadline will not be considered"
+      ],
+      "details_text": "The German Development Cooperation (GIZ) is recruiting a National Advisor on CUPS Establishment and Digital Transformation to join the team of the project “Strong Public Services for Local Communities in Moldova” (SPS / S-CoM), financed by the German Government and co-financed by the European Union. The project supports the reform of local public administration in Moldova, with a particular focus on strengthening local public service delivery, institutional capacities and the digital transformation of local administrations. This position is planned to start in January 2027 and last until June 2028, with the possibility of extension. The position is based in Chișinău. The National Advisor will be responsible for providing technical advisory services and operational coordination support for the establishment and operationalisation of Unified Service Delivery Centres (CUPS) and the digital transformation of local public services, in close cooperation with the State Chancellery, the E-Governance Agency (EGA), local public authorities and other relevant partners. The overall responsibilities covered by this position are as follows: The main activities and responsibilities covered by this position are as follows: Provide technical, strategic and methodological advice to GIZ and its institutional partners on the establishment and operationalisation of ca. 300 CUPS, including site selection, infrastructure requirements, equipment, staffing, operational procedures and service delivery standards. Support the coordination, implementation and monitoring of CUPS establishment processes, including technical assessments of selected localities, identification of implementation bottlenecks and follow-up on agreed measures. Advise the State Chancellery and other relevant partners on the further development of the institutional, legal and regulatory framework for CUPS and local public service delivery, including the extension of the CUPS mandate to selected local administrative services. Provide technical and functional advisory support for the further development and effective operationalisation of the e-APL platform and other digital solutions for local public service delivery. Support the identification and specification of functional requirements for an interoperable document management solution for local public authorities, including coordination with relevant institutions and technical service providers and ensuring integration with existing government digital infrastructure (MConnect, MPass, MSign and MPay). Take into account the implications of territorial-administrative reform for CUPS establishment, service delivery models and the design and implementation of digital solutions, including the needs of newly amalgamated local public authorities. Support the development and implementation of capacity development measures for CUPS specialists and local public administration representatives, including training programmes, digital learning formats, mentoring and other knowledge transfer arrangements. Facilitate coordination and cooperation between the State Chancellery, EGA, local public authorities, development partners and technical service providers, ensuring harmonised approaches, synergies and effective implementation of project activities. Support the planning, coordination and monitoring of procurement and implementation processes related to CUPS infrastructure, equipment and digital solutions, in close cooperation with the project team, institutional partners and relevant service providers. Coordinate and contribute to the preparation of technical inputs, concepts, assessments, implementation plans, workplans and progress updates related to CUPS establishment and digital transformation. Provide needs-based technical and methodological support to other project work packages and outputs, as required, related to local public administration reform and public service delivery. Monitor implementation progress, risks and relevant institutional and technical developments, and provide regular updates, recommendations and inputs for management decisions. Contribute to results-based monitoring, reporting, knowledge management and documentation of good practices and lessons learned, particularly regarding CUPS operations and digital local public service delivery. Mainstream cross-cutting topics, including accessibility, citizen orientation, participation, gender equality and do-no-harm, across advisory services and implementation support. Required qualifications Master’s degree or equivalent qualification in Public Administration, Information Systems, Digital Transformation, Law, Political Science, Public Management or a related discipline. At least 5 years of relevant professional experience in public administration reform, local governance, decentralisation, public service delivery or digitalisation of public services. Proven experience working with central and/or local public administration institutions in the Republic of Moldova. Demonstrated experience in providing technical and methodological advice, coordinating institutional development processes and facilitating cooperation among public sector stakeholders. Good understanding of Moldova's public administration system, local government structures and ongoing territorial-administrative reform. Knowledge of digital government solutions, e-governance platforms, interoperability and digitalisation of administrative processes; experience in translating institutional needs into functional requirements for digital solutions is an asset. Experience in capacity development, training design, organisational development or change management. Experience in coordinating procurement processes, technical service providers or the implementation of IT and infrastructure solutions is an asset. Experience in international development cooperation or donor-funded projects is an asset. Excellent analytical, organisational and coordination skills, including the ability to",
+      "details_error": null
+    },
+    {
+      "id": 92392,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "BNM angajează Șef/ă adjunct/ă de direcție, pe perioadă determinată, în cadrul Direcției Achiziții și Management Contracte - SCI-29-00-127-AMC",
+      "url": "https://civic.md/anunturi/angajare/92392-bnm-angajeaza-sef-a-adjunct-a-de-directie-pe-perioada-determinata-in-cadrul-directiei-achizitii-si-management-contracte-sci-29-00-127-amc.html",
+      "date": "2026-12-02",
+      "summary": "BNM angajează Șef/ă adjunct/ă de direcție în Direcția Achiziții și Management Contracte pentru gestionare achiziții și contracte.",
+      "tags": [
+        "Angajări",
+        "Banca Nationala a Moldovei (BNM)"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "Inteligență artificială",
-        "inteligența artificială"
+        "digitaliz"
       ],
-      "deadline_hints": [
-        "pana la fundraising si reglementari internationale",
-        "termen lung"
-      ],
-      "details_text": "Pe 11 iunie, a 8-a ediție a programului Upcelerator by Dreamups a ajuns la momentul său definitoriu, când fondatori, mentori, investitori și lideri ai ecosistemului de startup s-au reunit pentru evenimentul hibrid Demo Day & Graduation . După 3 luni intense de învățare, validare și nenumărate iterații, 9 echipe finaliste și-au prezentat proiectele pe scenă și au concurat pentru un grant de 3.000 de dolari. Upcelerator este un accelerator online destinat specialiștilor, freelancerilor și entuziaștilor din domeniul tehnologic care doresc să își transforme ideile în startup-uri tech scalabile. Ediția din acest an a atras 180+ de aplicări , reflectând interesul tot mai mare pentru antreprenoriat și inovație. În urma unui proces competitiv de selecție și a unui bootcamp dedicat perfecționării ideilor aflate la început de drum, 55 de echipe au fost acceptate în accelerator. Pe parcursul programului, participanții au luat parte la 13 sesiuni live care au acoperit aspectele esențiale ale construirii unui startup, de la customer development și revenue models până la fundraising și reglementări internaționale . Experiența de învățare a fost completată de 2 sesiuni inspiraționale cu fondatori de succes și 5 workshopuri practice. Participanții au colaborat cu 37 experți de top , inclusiv 10 mentori rezidenți care i-au ghidat pe parcursul procesului accelerat de validare și dezvoltare a unei soluții tehnologice. Rețeaua de experți a reprezentat o gamă diversă de țări din Europa Centrală și de Est, printre care Republica Moldova, România, Spania, Bulgaria, Croația, Polonia, Italia, Serbia, Slovenia și Ucraina. Spre final, 30 de echipe și-au prezentat proiectele în cadrul sesiunilor finale de evaluare. După o analiză amplă și deliberări detaliate, cele mai bune 9 startup-uri au obținut un loc în finala Demo Day, unde au concurat pentru marele premiu. Pentru o seară, inovația a ocupat locul central, iar noua generație de fondatori a demonstrat nu doar ceea ce au construit, ci și cât de mult au evoluat. Fiecare fondator a avut la dispoziție doar 3 minute pentru prezentare și încă 3 minute pentru a răspunde întrebărilor juriului. Proiectele au fost evaluate de un juriu format din lideri ai industriei și promotori ai ecosistemului: Adrian Gutu , Investment Associate la UMAEF și u.capital; Cristian Cerneanu , Startup Ecosystem Manager la Innovate Moldova; Liliana Cimbir , Chief Operating Officer la Dreamups; Veronica Tarus , Investment Officer la Startup Moldova; Tudor Darie , cofondator și CEO al Fagura; Mihaela Kawinska , Director of Operations la Bolt Moldova; și Andi Stan , Director of Strategy and M&A la Index.dev. Finaliștii au prezentat soluții menite să rezolve provocări reale din domenii precum FinTech, HealthTech, Cybersecurity, Sales și Digital Care : FinSat Solutions (Alexei Cresniov, Daria Larionov) – utilizează imagini satelitare pentru analiza terenurilor agricole, oferind băncilor instrumente pentru evaluarea riscurilor. Medly (Eugeniu Popa) – facilitează gestionarea medicamentelor în cadrul familiilor, contribuind la respectarea tratamentelor și la reducerea risipei farmaceutice. Aloka (Mariana Trofin, David Trofin) – monitorizează siguranța persoanelor care locuiesc singure, semnalând perioadele îndelungate de lipsă de activitate. Syro (Valeria Leascenco, Igor Punga) – analizează tiparele comportamentale asociate consumului de zahăr, oferind utilizatorilor suport pentru dezvoltarea unor obiceiuri mai sănătoase. Creator Security (Natalia Bizgan) – consolidează securitatea online a creatorilor de conținut și a profesioniștilor, contribuind la creșterea nivelului de încredere digitală. Leadity (Ilia Melnic, Ion Chiriac) – optimizează procesele de vânzare ale companiilor prin instrumente dedicate creșterii eficienței comerciale. Helpio (Mariana Manoli) – conectează familiile din diasporă cu îngrijitori locali verificați pentru rudele vârstnice din Republica Moldova. Allot (Sofia Lazar Talambuta, Alex Jeman, Mihaela Negru) – folosește inteligența artificială pentru a monitoriza și gestiona consumul de videoclipuri scurte în rândul copiilor. PetConnect (Tatiana Iurco) – urmărește starea de sănătate a animalelor de companie, punând accent pe prevenție și îngrijire pe termen lung. De la viziune la victorie După analize și discuții detaliate, juriul a desemnat Allot drept câștigătorul grantului nerambursabil de 3.000 de dolari , acoperit de Ukraine-Moldova American Enterprise Fund (UMAEF). Parcursul echipei Allot a început la începutul acestui an în cadrul programului Vision , organizat de Dreamups cu sprijinul Programului Innovate Moldova, conceput pentru a ajuta tinerii să facă primii pași în antreprenoriat. Motivată de potențialul conceptului său, echipa a decis să își continue dezvoltarea prin participarea la Upcelerator, dedicând lunile următoare perfecționării ideii. Dedicarea și munca lor au fost răsplătite în cele din urmă cu grantul de 3.000 de dolari acordat fără cedarea de acțiuni (equity-free). Fiecare participant care a finalizat acest program pleacă cu o bază mai solidă de cunoștințe, conexiuni valoroase și o direcție mai clară pentru viitor. Dacă ești inspirat de inovație și pregătit să îți dezvolți propria soluție tehnologică, aplică la următoarea ediție a programului Upcelerator . Pentru a fi la curent cu oportunități similare, alătură-te comunității Dreamups pe Telegram , Facebook și Instagram . Upcelerator este un accelerator pentru startup-uri în faza incipientă, organizat de Dreamups, cu sprijinul Ukraine-Moldova American Enterprise Fund (UMAEF), al Fondului de Cooperare CEI și al programului Innovate Moldova, finanțat de Suedia și Regatul Unit .",
+      "deadline_hints": [],
+      "details_text": "Scopul postului : Conducerea și gestionarea domeniilor încredințate din cadrul Direcției Achiziții și Management Contracte (în continuare DAMC), sub aspecte de planificare, organizare, derulare și arhivare achiziții, management și monitorizare contracte de achiziții, raportarea activități. Obiectivele postului : Organizarea activității domeniilor încredințate astfel încât DAMC să aducă plus valoare sporită BNM, prin aplicarea calităților de profesionalism, competență și eficiență sporită; Asigurarea unui mediu constructiv, progresiv și amiabil de conlucrare în cadrul Direcției, cu subdiviziunile BNM și persoanele terțe relevante (juridice și fizice); Gestiunea eficientă a sarcinilor de muncă și a timpului de muncă; Inițiativă pentru formularea de propuneri/soluții noi întru asigurarea legalității activității, eficiență, regularitate și calitate; Dezvoltarea profesională continuă proprie și a angajaților Direcției; Valorificarea experienței dobândite prin transferul rezultativ al cunoștințelor specifice activității sale către angajații DAMC, alți responsabili din cadrul subdiviziunilor BNM. Cerințe minime obligatorii : Studii superioare în domeniul juridic sau economic-financiar cu media generală pe anii de studii 8 sau mai mare (aplicabil pentru studiile obţinute în Republica Moldova). În cazul unui calificativ mai mic de 8, condiţia se consideră a fi întrunită dacă candidatul are o experienţă în domeniul solicitat de minim 7 ani. Pentru persoanele cu diplome de studii obţinute în străinătate se vor indica calificările (ex. GPA, etc.), obţinute în ţara şi/sau în instituţiile de învăţământ respective; Experiență de minim 5 ani în domeniul achizițiilor publice; Cunoştinţe în domeniul achizițiilor publice actualizate cu regularitate și să cunoască legislația în vigoare a Republicii Moldova aferentă achizițiilor publice, precum și ariei de activitate a BNM; Cunoștințe în domeniul controlului intern și managementului riscurilor, tehnici și metodologii de management al activității personalului, bune practici și tehnici de organizare și gestiune a achizițiilor publice, ordinea elaborării actelor normative, instrucțiunilor și procedurilor; Cunoștințe de operare a calculatorului la nivel de bun utilizator și posedarea avansată a aplicaţiilor MS Word, Excel, Power Point etc; Competențe lingvistice: cunoaşterea limbii române la nivel avansat și limba engleză la nivel mediu/avansat; Competențe în limita prevederilor legale și cadrului normativ. Abilități, competențe și atitudini : organizatorice, de planificare, de monitorizare și control; auto organizatorice, auto motivare, de a activa eficient în echipă, de a gestiona eficient echipa; gândire logică, ordonată, constructivă și creativă, tact și pricepere, perseverență; orientare spre rezultate, identificarea soluțiilor legale și corecte; capacitatea de a lua decizii, de a-și argumenta punctul de vedere; comunicare verbală și în scris, putere de convingere; motivare și retenție a personalului; adaptarea la situații noi, la complexitatea muncii, inițiativă și creativitate; utilizarea rațională și eficientă a timpului de muncă, în funcție de priorități; disciplină, atenție, viziune clară, responsabilitate, cooperare, credibilitate, integritate, imparțialitate, rezistență la efort și stres. să nu aibă antecedente penale. Cerințe suplimentare ce vor constitui un avantaj : Experiență în conducerea personalului; Perfecționarea profesională în domeniul achizițiilor publice în ultimii 5 ani; Principalele atribuții funcționale : Asigură elaborarea și comunicarea în cadrul Direcției, după caz subdiviziunilor BNM, a cadrului normativ și metodologic în domeniile de activitate încredințate, contribuie la aplicarea corectă și uniformă în cadrul BNM a legislației și actelor normative de reglementare a achizițiilor publice; Organizează și derulează procedurile de achiziții în BNM, în calitate de președinte al grupurilor de lucru pentru achizițiile publice încredințate, astfel încât activitatea să fie orientată spre rezultate și preponderent achizițiile derulate și finalizate să nu atragă după sine contestații ; Stabilește prioritățile activității în domeniile încredințate, pornind de la obiectivele strategice ale BNM și scopul activității DAMC, prin coordonarea și prezentarea spre aprobare/raportare șefului/șefei DAMC a planurilor trimestriale de activitate; Conduce și asigură activitatea în domeniile încredințate, inclusiv monitorizarea și raportarea, cu accent pe profesionalism și aspecte de integritate; Contribuie la realizarea activității de planificare și raportarea executării Planului de achiziții publice al BNM; Asigură organizarea, derularea și arhivarea procedurilor de achiziție de mică valoare în BNM; Exercită activitatea de secretar/ă al/a grupului de lucru pentru achiziții complexe repartizate, conform funcțiilor, atribuțiilor și împuternicirilor prevăzute în reglementările interne aferent domeniului de achiziții (ordine, instrucțiuni etc.); Contribuie la elaborarea și dezvoltarea de comenzi pentru digitalizarea proceselor de activitate ale DAMC; Exercită alte activități aferente activității direcției. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști Pentru participarea la concurs, completaţi formularul CV-ului online sau puteţi expedia CV-ul dvs. pe adresa recrutare@bnm.md , care să conțină copia actului de identitate și a diplomelor de studii superioare . Totodată, aveți posibilitatea să depuneți dosarul de aplicare și în format fizic la sediul BNM, pe adresa: bd. Grigore Vieru nr.1, mun. Chişinău , Departamentul strategie, organizare şi resurse umane, cu specificarea postului pentru care doriţi să candidaţi. Pentru informații suplimentare ne p",
       "details_error": null
     }
   ]
