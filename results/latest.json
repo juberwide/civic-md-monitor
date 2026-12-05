@@ -1,204 +1,62 @@
 {
-  "run_at": "2026-12-05T07:24:15+00:00",
-  "run_at_local": "2026-12-05 09:24 (Chișinău)",
+  "run_at": "2026-12-05T14:22:30+00:00",
+  "run_at_local": "2026-12-05 16:22 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 2,
-      "posts_seen": 40,
-      "newest_date": "2026-12-04",
-      "stale": false,
-      "error": null,
-      "diagnostic": null,
-      "new_posts": 10
-    },
-    "angajare": {
-      "label": "Angajări",
-      "pages_read": 2,
-      "posts_seen": 40,
-      "newest_date": "2026-12-04",
-      "stale": false,
-      "error": null,
-      "diagnostic": null,
-      "new_posts": 12
-    },
-    "instruiri": {
-      "label": "Instruiri",
       "pages_read": 1,
       "posts_seen": 20,
       "newest_date": "2026-12-04",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
+    },
+    "angajare": {
+      "label": "Angajări",
+      "pages_read": 1,
+      "posts_seen": 20,
+      "newest_date": "2026-12-04",
+      "stale": false,
+      "error": null,
+      "diagnostic": null,
+      "new_posts": 0
+    },
+    "instruiri": {
+      "label": "Instruiri",
+      "pages_read": 1,
+      "posts_seen": 19,
+      "newest_date": "2026-12-01",
+      "stale": false,
+      "error": null,
+      "diagnostic": null,
+      "new_posts": 2
     }
   },
   "matches": [
     {
-      "id": 92468,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează expert/ă principal/ă responsabil/ă de cercetarea istorică pentru emisiunile numismatice - PO-14-00-531-IST",
-      "url": "https://civic.md/anunturi/angajare/92468-bnm-angajeaza-expert-a-principal-a-responsabil-a-de-cercetarea-istorica-pentru-emisiunile-numismatice-po-14-00-531-ist-2.html",
-      "date": "2026-12-04",
-      "summary": "BNM caută expert/ă cu experiență în cercetare istorică pentru emisiuni numismatice în Chișinău. Post cu responsabilități de analiză și consultanță istorică",
+      "id": 90721,
+      "section": "instruiri",
+      "section_label": "Instruiri",
+      "title": "Pivotal by Dreamups: 8 săptămâni, 3 studii de caz reale. Rezultatul? 30 noi Product Manageri",
+      "url": "https://civic.md/anunturi/instruiri/90721-pivotal-by-dreamups-8-saptamani-3-studii-de-caz-reale-rezultatul-30-noi-product-manageri.html",
+      "date": "2026-07-29",
+      "summary": "Graduation & Demo Day a încheiat programul intensiv Pivotal Product School by Dreamups, pregătind 33 de viitori product manageri prin cursuri și workshop-u",
       "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)"
+        "Dreamups",
+        "Educație și formare",
+        "Instruiri"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "competențe digital",
-        "digitaliz"
+        "AI"
       ],
       "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 24 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
+        "pana la prioritizarea functionalitatilor, definirea mvp-urilor si prezentarea strategiilor de dezvoltare, participantii au trecut prin toate etapel"
       ],
-      "details_text": "Scopul general al activității Direcției operațiuni cu numerar : emiterea și retragerea pe teritoriul Republicii Moldova a bancnotelor şi monedelor metalice ca mijloc de plată, inclusiv a bancnotelor și monedelor jubiliare şi comemorative ca mijloc de plată și în scop numismatic. Obiectivul/scopul postului : asigurarea fundamentării istorice și științifice a proiectelor de emisiuni numismatice ale BNM. Principalele atribuţii : Analizează și evaluează tematicile propuse pentru emisiunile de bancnote și monede jubiliare/comemorative, din perspectivă istorică, culturală și socială. Realizează cercetări istorice și analize comparative pentru fundamentarea emisiunilor numismatice ale BNM. Oferă consultanță privind selectarea simbolurilor iconografice, motivelor principale, figurilor istorice și a elementelor heraldice utilizate în elaborarea designului grafic al bancnotelor și monedelor emise de BNM. Dezvoltă concepte tematice relevante din punct de vedere istoric/cultural pentru designul emisiunilor noi de bancnote/monede, inclusiv a celor jubiliare și comemorative. Colaborează cu instituții culturale și academice, specialiști în grafică, specialiști tehnici în baterea monedelor și imprimarea bancnotelor etc., pentru validarea datelor istorice și tehnice aferente emisiunilor de bancnote și monede ale BNM. Pregătește conținutul materialelor de prezentare și promovare destinate publicului, precum cataloage, broșuri etc. aferente bancnotelor și monedelor emise de BNM. Monitorizează și asigură respectarea autenticitații și acurateții istorice în elaborarea emisiunilor de bancnote și monede de către BNM. Cerinţe obligatorii : Studii superioare universitare absolvite cu diplomă de licență și/sau master în domeniul istoriei. Experienţă de minim 5 ani în domeniul istoriei, cu expertiză relevantă pentru activități de cercetare și documentare istorică; Cunoștințe avansate în istoria universală și a R.M., în simbolistică, heraldică și elemente grafice istorice utilizate pe monede, medalii și sigilografie; Cunoștințe de operare a calculatorului la nivel de utilizator și competențe digitale avansate a aplicațiilor MS Office, SharePoint, Photoshop; Competenţe lingvistice: cunoaşterea limbii române la nivel avansat. Cunoaşterea limbii engleze va constitui un avantaj; Competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitate de a rezolva probleme, perseverență, învățare și dezvoltare continuă. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este : 24 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr. 548/1995 cu privire la Banca Națională a Moldovei; Legea nr. 1232/1992 cu privire la bani; Regulamentul cu privire la operațiunile cu numerar în băncile din Republica Moldova, aprobat prin HCE nr.78/2018; Planul strategic al Băncii Naționale a Moldovei „BNM2030”; Hotărârile Consiliului de supraveghere al BNM de punere în circulație a monedelor jubiliare și comemorative; Lista monedelor comemorative și jubiliare emise de BNM ( https://bnm.md/ro/content/lista-monedelor-comemorative-si-jubiliare-grupate-ordine-cronologica ). Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea completă a postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
-      "details_error": null
-    },
-    {
-      "id": 92467,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează jurisconsult/ă principal/ă în cadrul Direcției operațiuni cu numerar - PO-14-00-270-JUR",
-      "url": "https://civic.md/anunturi/angajare/92467-bnm-angajeaza-jurisconsult-a-principal-a-in-cadrul-directiei-operatiuni-cu-numerar-po-14-00-270-jur.html",
-      "date": "2026-12-04",
-      "summary": "BNM angajează jurisconsult/ă principal/ă pentru operațiuni cu numerar, oferind un mediu modern, beneficii și dezvoltare profesională în Chișinău.",
-      "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)",
-        "Juridic, justiție și asistență juridică"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "competențe digital",
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 24 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
-      ],
-      "details_text": "Scopul general al activității Direcției operațiuni cu numerar : emiterea și retragerea pe teritoriul Republicii Moldova a bancnotelor şi monedelor metalice ca mijloc de plată, inclusiv a bancnotelor și monedelor jubiliare şi comemorative ca mijloc de plată și în scop numismatic. Obiectivul/scopul postului : asigurarea unui cadru unitar al reglementării, organizării și gestiunii operațiunilor cu numerar, aliniat la normele legislației R.M și la obiectivele strategice ale băncii. Principalele atribuţii : Elaborează și avizează, sub aspectul legalității, proiecte de acte normative și metodologice aferente domeniului de activitate al Direcției; Elaborează proiecte de decizii ale organelor de conducere ale BNM aferente emisiunii bancnotelor/monedelor; Acordă asistență juridică și metodologică în activitatea Direcției, precum și consultarea altor subdiviziuni pe subiecte ce vizează domeniul operațiunilor cu numerar; Perfectează proiectele contractelor BNM cu clienții/furnizorii în domeniile aferente activității Direcției și asigură coordonarea acestora cu părțile vizate; Identifică drepturile de autor și alte drepturi de proprietate intelectuală aferente designului bancnotelor și monedelor emise de BNM și întreprinde măsuri pentru transferul acestora către BNM în conformitate cu legislația în vigoare. Pregătește informație analitică în probleme ce au tangență cu domeniul reglementării emisiunii, circulației și operațiunilor cu numerar. Cerinţe obligatorii : Studii universitare universitare absolvite cu diplomă de licență și/sau master în domeniul juridic. Experiență de muncă în sfera de activitate juridică, nu mai puțin de 3 ani; Cunoștințe avansate privind legislația R.M. și reglementările în domeniul financiar-bancar, în special aferente operaţiunilor cu numerar, principiile şi practicile general-acceptate în domeniu, precum și privind sistemul actelor UE și principiile de transpunere a acestora în legislația națională; Cunoștințe de operare a calculatorului la nivel de utilizator și competențe digitale avansate a aplicațiilor MS Office; Competențe lingvistice: cunoaşterea limbii române la nivel avansat și a limbii engleze nivel cel puțin A2. Competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitate de a rezolva probleme, perseverență, învățare și dezvoltare continuă. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este : 24 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr. 548/1995 cu privire la Banca Națională a Moldovei; Legea nr. 245/2008 cu privire la secretul de stat; Legea nr. 100/2017 cu privire la actele normative; HG nr. 411/2010 privind aprobarea Nomenclatorului informaţiilor atribuite la secret de stat; HG nr. 1171/2018 pentru aprobarea Regulamentului privind armonizarea legislației Republicii Moldova cu legislația Uniunii Europene; Regulamentul cu privire la operațiunile cu numerar în băncile din Republica Moldova, aprobat prin HCE nr.78/2018; Planul strategic al Băncii Naționale a Moldovei „BNM2030”. Hotărârile Consiliului de supraveghere al BNM cu privire la punerea în circulație a monedelor jubiliare și comemorative. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea completă a postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
-      "details_error": null
-    },
-    {
-      "id": 92466,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează economist/ă coordonator/oare responsabil/ă de realizarea politicii macroprudențiale - POL-21-01-201-PM",
-      "url": "https://civic.md/anunturi/angajare/92466-bnm-angajeaza-economist-a-coordonator-oare-responsabil-a-de-realizarea-politicii-macroprudentiale-pol-21-01-201-pm.html",
-      "date": "2026-12-04",
-      "summary": "BNM angajează economist/ă coordonator/oare pentru realizarea politicii macroprudențiale, cu experiență și studii economice superioare.",
-      "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)",
-        "Contabilitate, audit și finanțe"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "competențe digital",
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 13 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
-      ],
-      "details_text": "Obiectivul/scopul postului : Evaluarea eficienței politicii macroprudențiale realizate de Banca Națională a Moldovei și a adecvării cadrului macroprudențial la obiectivul de menținere a stabilității financiare. Principalele atribuţii : Identifică riscurile sistemice din analizele și studiile efectuate în cadrul Departamentului; Monitorizează și analizează evoluția instrumentelor macroprudențiale; Participă la elaborarea Raportului asupra stabilității financiare; Participă la pregătirea informației necesare pentru activitatea BNM în calitate de membru al CNSF; Examinează proiecte de acte legislative și normative în limita atribuțiilor Departamentului. Cerinţe obligatorii : Studii superioare de licență, ciclul I în domeniul economic. Experienţă de minim 1 an în domeniul economic, financiar, bancar sau juridic; Cunoştinţe de bază în domeniul macroeconomic; cunoașterea actelor normative oficiale ale Băncii Naționale a Moldovei; Competenţe digitale medii a aplicaţiilor MS Office; Competenţe lingvistice: cunoaşterea limbii române la nivel avansat; cunoaşterea limbii engleze minim nivel B1; Competenţe: profesionalism, integritate, responsabilitate, lucru în echipă, orientare spre rezultat, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare și dezvoltare continuă; Alte abilităţi şi aptitudini: abilități de analiză și cercetare, spirit de creativitate și flexibilitate. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este : 13 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea cu privire la Banca Națională a Moldovei, nr.548/1995; Legea cu privire la activitatea băncilor, nr.202/2017; Legea cu privire la Comitetul Național de Stabilitate Financiară, nr.209/2018; Strategia privind politica macroprudențială a Băncii Naționale a Moldovei; Actele, politicile, recomandările autorităților internaționale (Fondul Monetar International, Bank for International Settlements – BIS, Comitetul European pentru Risc Sistemic) privind stabilitatea financiară, politica macroprudențială; Cercetări, analize și practicile naționale și internaționale privind aplicarea instrumentelor macroprudențiale. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
-      "details_error": null
-    },
-    {
-      "id": 92465,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează economist/ă coordonator/ă responsabil/ă de realizarea politicii macroprudențiale - POL-21-01-201-FD",
-      "url": "https://civic.md/anunturi/angajare/92465-bnm-angajeaza-economist-a-coordonator-a-responsabil-a-de-realizarea-politicii-macroprudentiale-pol-21-01-201-fd.html",
-      "date": "2026-12-04",
-      "summary": "Banca Națională a Moldovei angajează economist/ă coordonator/ă pentru politica macroprudențială, cu experiență în domeniul economic și financiar.",
-      "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)",
-        "Contabilitate, audit și finanțe"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "competențe digital",
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 13 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
-      ],
-      "details_text": "Obiectivul/scopul postului : Evaluarea eficienței politicii macroprudențiale realizate de Banca Națională a Moldovei, a adecvării cadrului macroprudențial la obiectivul de menținere a stabilității financiare, precum și consolidarea cadrului de finanțare durabilă. Principalele atribuţii : Identifică riscurile sistemice din analizele și studiile efectuate în cadrul Departamentului; Monitorizează și analizează evoluția instrumentelor macroprudențiale; Participă la elaborarea Raportului asupra stabilității financiare; Participă la pregătirea informației necesare pentru activitatea BNM în calitate de membru al CNSF; Examinează proiecte de acte legislative și normative în limita atribuțiilor Departamentului; Coordonează activitățile de elaborare și implementare a cadrului de finanțare durabilă. Cerinţe obligatorii : Studii superioare de licență, ciclul I în domeniul economic. Experienţă de minim 1 an în domeniul economic, financiar, bancar sau juridic; Cunoştinţe de bază în domeniul macroeconomic; cunoașterea actelor normative oficiale ale Băncii Naționale a Moldovei; Competenţe digitale medii a aplicaţiilor MS Office; Competenţe lingvistice: cunoaşterea limbii române la nivel avansat; cunoaşterea limbii engleze minim la nivelul B1; Competenţe: profesionalism, integritate, responsabilitate, lucru în echipă, orientare spre rezultat, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare și dezvoltare continuă; Alte abilităţi şi aptitudini: abilități de analiză și cercetare, spirit de creativitate și flexibilitate. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este : 13 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea cu privire la Banca Națională a Moldovei, nr.548/1995; Legea cu privire la activitatea băncilor, nr.202/2017; Legea cu privire la Comitetul Național de Stabilitate Financiară, nr.209/2018; Strategia privind politica macroprudențială a Băncii Naționale a Moldovei; Actele, politicile, recomandările autorităților internaționale (Fondul Monetar International, Bank for International Settlements – BIS, Comitetul European pentru Risc Sistemic) privind stabilitatea financiară, politica macroprudențială, finanțarea durabilă; Cercetări, analize și practicile naționale și internaționale privind aplicarea instrumentelor macroprudențiale. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
-      "details_error": null
-    },
-    {
-      "id": 92464,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează economist/ă principal/ă responsabil/ă de analiza și diseminarea statisticii sectorului extern - AN-18-03-200-ADS",
-      "url": "https://civic.md/anunturi/angajare/92464-bnm-angajeaza-economist-a-principal-a-responsabil-a-de-analiza-si-diseminarea-statisticii-sectorului-extern-an-18-03-200-ads-2.html",
-      "date": "2026-12-04",
-      "summary": "BNM angajează economist/ă principal/ă pentru analiza și diseminarea statisticii sectorului extern. Oportunitate de carieră cu beneficii incluse.",
-      "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 15 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
-      ],
-      "details_text": "Direcția statistica sectorului extern (DSSE), Departamentul Statistică și date este responsabilă de producerea și diseminarea statisticii oficiale aferente sectorului extern, în special balanța de plăți, poziția investițională internațională, datoria externă, statistica comerțului internațional cu servicii; ancheta coordonată a investițiilor directe, în termenii la nivelul de calitate asumați. Obiectivul/scopul postului : Economistul principal al Direcției statistica sectorului extern participă la elaborarea materialelor analitice aferente statisticii sectorului extern și diseminarea acestora. Principalele atribuții : Participă la elaborarea materialelor analitice aferente statisticii sectorului extern (text analitic, anexe, tabele, diagrame, etc); Calculează indicatorii statistici derivați, necesari în scop analitic; Participă la elaborarea materialelor analitice pentru Anuarul statistic al sectorului extern, în baza datelor elaborate de responsabilii la sectoare; Colectează și analizează informația privind evoluția situației macroeconomice; Participă la diseminarea statisticilor aferente sectorului extern. Cerințe obligatorii : Studii superioare în domeniul statistic, economic sau financiar; Experiență de minim 1 (unu) an în domeniul statistic, financiar sau bancar; Utilizator experimentat a aplicațiilor Microsoft Office, în particular Excel, Word și Power Point; Competențe lingvistice: cunoașterea limbii române la nivel avansat; cunoașterea limbii engleze la nivel B1; Competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare continuă; Abilități de comunicare verbală și în scris, capacitate de analiză și sinteză a informației, capacitate de însușire rapidă a metodelor noi de lucru, atenție la detalii. Cerințe suplimentare ce vor constitui un avantaj : Experiență sau cunoștințe în domeniul producerii și/sau diseminării statisticii macroeconomice; Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor este : 15 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr. 548/1995 cu privire la Banca Națională a Moldovei ; Conturile internaționale: metodologia de compilare și baza informațională ; Materiale analitice Conturile internaționale ale Republicii Moldova ; Legea nr. 93/2017 cu privire la statistica oficială ; Manualul Balanța de plăți și poziția investițională internațională , ediția a VI-a (2009), Fondul Monetar Internațional. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane . La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați . Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488 . În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
-      "details_error": null
-    },
-    {
-      "id": 92457,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "Șef Direcția tehnologia informației și comunicațiilor MMPS",
-      "url": "https://civic.md/anunturi/angajare/92457-sef-directia-tehnologia-informatiei-si-comunicatiilor-mmps.html",
-      "date": "2026-12-04",
-      "summary": "Concurs MMPS pentru șef Direcția tehnologia informației și comunicațiilor în Chișinău. Cerințe: studii TI, experiență 3 ani. Salariu 26.400+1.300 lei.",
-      "tags": [
-        "Angajări",
-        "IT, digitalizare și securitate cibernetică",
-        "Ministerul Muncii și Protecției Sociale"
-      ],
-      "strength": "AI",
-      "matched_words": [
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termen-limita pentru depunerea dosarelor: 30 decembrie 2026, ora 17:00"
-      ],
-      "details_text": "📢 Ministerul Muncii și Protecției Sociale anunță concurs pentru ocuparea funcției publice vacante de șef/șefă al Direcției tehnologia informației și comunicațiilor . 💼 Ce presupune funcția? Coordonarea procesului de modernizare tehnologică și consolidare a guvernării electronice (e-Transformare), inclusiv prin implementarea sistemului E-Social; Coordonarea proceselor de implementare a legislației în domeniul dezvoltării informaționale și participarea la elaborarea cadrului normativ și a strategiilor sectoriale; Coordonarea și implementarea soluțiilor tehnologice și a resurselor TI; Elaborarea, avizarea și promovarea actelor normative în domeniul de competență; Elaborarea informațiilor solicitate de conducere și de organele cu drept de control; Coordonarea administrării, monitorizării și dezvoltării sistemelor informaționale și registrelor electronice ale ministerului și ale instituțiilor din subordine, precum și a paginilor web ale ministerului; Asigurarea managementului direcției și dezvoltarea sistemului de control intern managerial în cadrul subdiviziunii. 🎓 Cerințe față de candidați: Studii superioare de licență sau echivalente în domeniul tehnologiilor informaționale și comunicațiilor, informaticii, ingineriei sistemelor și calculatoarelor, securității informaționale sau în alte domenii conexe; Experiență profesională de minimum 3 ani în domeniu; Cunoașterea legislației în domeniul tehnologiilor informaționale și comunicațiilor, digitalizării și guvernării electronice; Cunoașterea principiilor de dezvoltare, implementare, administrare și interoperabilitate a sistemelor informaționale; Cunoașterea principiilor de securitate cibernetică și protecție a datelor cu caracter personal; Cunoașterea metodologiilor de management al proiectelor în domeniul tehnologiilor informaționale; Cunoașterea mecanismelor de elaborare, implementare și monitorizare a politicilor publice și a actelor normative; Cunoașterea principiilor de management organizațional și control intern managerial; Cunoașterea limbii engleze la nivel B2. 💰 Salariu: de la 26.400 lei, plus valoarea fixă de 1.300 lei. 📄 Documente necesare: Formularul de participare la concurs, disponibil pe pagina oficială a concursului, pe platforma Cariere.gov.md; Copia buletinului de identitate; Copiile diplomelor de studii și, după caz, ale certificatelor de absolvire a cursurilor de perfecționare profesională și/sau specializare; Documente care atestă experiența profesională sau declarație pe propria răspundere; Cazier judiciar sau declarație pe propria răspundere. 📩 Modalitatea de depunere a dosarelor: Dosarele pot fi depuse prin e-mail, poștă sau personal: E-mail: daniela.martin@social.gov.md Adresa: mun. Chișinău, str. Vasile Alecsandri nr. 1. 👤 Persoană de contact: Daniela Martin 📞 Telefon: 022-804-488 📚 Bibliografia concursului și cadrul normativ aplicabil funcției pot fi consultate în anunțul oficial: https://cariere.gov.md/ro/job/*/35683 📅 Termen-limită pentru depunerea dosarelor: 30 decembrie 2026, ora 17:00.",
-      "details_error": null
-    },
-    {
-      "id": 92455,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "Specialist/specialistă în aspecte sociale și egalitate de gen",
-      "url": "https://civic.md/anunturi/angajare/92455-specialist-specialista-in-aspecte-sociale-si-egalitate-de-gen-2.html",
-      "date": "2026-12-04",
-      "summary": "Concurs pentru specialist social în proiectul STEEM din Chișinău, Moldova, axat pe gestionarea riscurilor sociale și promovarea egalității de gen.",
-      "tags": [
-        "Angajări",
-        "Protecție și servicii sociale",
-        "Unitatea Consolidată pentru Implementarea și Monitorizarea Proiectelor în domeniul Energeticii (UCIPE)"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "instrumentelor digital"
-      ],
-      "deadline_hints": [
-        "pana la data de 14 decembrie 2026, ora 17:00",
-        "pana la expirarea termenului limita",
-        "termenul-limita nu vor fi luate in considerare"
-      ],
-      "details_text": "Anunț privind lansarea concursului pentru ocuparea funcției de Specialist/specialistă în aspecte sociale și egalitate de gen Unitatea consolidată pentru implementarea și monitorizarea proiectelor în domeniul energeticii (UCIPE) lansează concursul pentru ocuparea funcției de specialist/specialistă social/socială în cadrul proiectului „Tranziția durabilă prin eficiență energetică în Moldova” (STEEM). Context general: Proiectul „Tranziția durabilă prin eficiență energetică în Moldova” (STEEM) este finanțat de Banca Mondială prin împrumutul BIRD nr. 9696-MD și grantul nr. TF0C4723 din cadrul Programului multidonator Moldova Growth, Resilience and Opportunities for Well-Being (M-GROW). Obiectivul proiectului este îmbunătățirea eficienței energetice a clădirilor publice existente și a sectorului de alimentare centralizată cu energie termică din Republica Moldova, precum și asigurarea unui răspuns prompt și eficient la o criză sau situație de urgență eligibilă. Proiectul sprijină renovarea energetică a instituțiilor de învățământ, instalarea punctelor termice individuale și modernizarea rețelelor aferente, asistența tehnică și consolidarea capacităților instituționale. Proiectul include și un program de stagii pentru femei în sectorul energetic. Responsabilitatea generală pentru implementarea proiectului revine Ministerului Energiei, prin intermediul UCIPE, în colaborare cu beneficiarii și celelalte instituții participante. Informații despre funcție/post: Denumire funcție: Specialist/specialistă social/socială Locația: Republica Moldova, Chișinău Tipul și durata contractului: Contract individual de muncă pe durată determinată, pe perioada implementării proiectului, 30 iunie 2029 cu posibilitatea de prelungire Regimul de muncă 8 ore pe zi, 40 ore pe săptămână. Data estimată pentru începerea activității decembrie 2026 Descrierea responsabilităților / Domeniul de activitate: Scopul funcției/postului: Gestionarea riscurilor și impacturilor sociale ale proiectului STEEM, asigurarea implicării părților interesate și a funcționării mecanismelor de reclamații, promovarea egalității de gen și coordonarea programului de stagii pentru femei în sectorul energetic. Activitatea se desfășoară în conformitate cu acordurile de finanțare, Manualul operațional al proiectului, Planul de angajament social și de mediu (ESCP), Cadrul de management de mediu și social (ESMF), Planul de implicare a părților interesate (SEP), Procedurile de management al forței de muncă (LMP), Standardele de mediu și sociale aplicabile ale Băncii Mondiale și legislația națională. Specialistul colaborează cu coordonatorul proiectului, specialistul de mediu și sănătate și securitate ocupațională, echipa tehnică, consultanții și antreprenorii. Sarcinile de bază: Gestionează și monitorizează aspectele sociale ale proiectului și îndeplinirea angajamentelor din ESCP, ESMF, SEP, LMP și planurile de management de mediu și social specifice amplasamentelor (ESMP); propune și urmărește măsurile corective. Participă la evaluarea preliminară a subproiectelor și identifică riscurile sociale, inclusiv restricțiile de acces, întreruperile temporare ale serviciilor și impacturile asupra persoanelor vulnerabile. Verifică respectarea listei de excludere, inclusiv privind activitățile care ar determina strămutare fizică sau economică. Efectuează vizite periodice la amplasamentele lucrărilor, împreună cu specialiștii relevanți, verifică respectarea cerințelor sociale de către antreprenori și consultanți, documentează constatările și urmărește remedierea neconformităților. Contribuie la aplicarea corectă a cadrului de mediu și social al Băncii Mondiale, în special ESS1, ESS2, ESS4, ESS8 și ESS10, precum și a cerințelor de evaluare preliminară și a criteriilor de excludere a activităților cu impact de strămutare fizică sau economică. Contribuie la elaborarea, revizuirea și actualizarea instrumentelor sociale ale proiectului și a componentelor sociale ale ESMP; examinează documentele antreprenorilor, inclusiv LMP, planurile de management de mediu și social ale antreprenorilor (C-ESMP) și codurile de conduită, și asigură avizarea sau aprobarea acestora în limitele competențelor atribuite. Planifică, organizează și documentează activitățile de implicare a părților interesate și consultările publice potrivit SEP, în colaborare cu autoritățile, instituțiile beneficiare, comunitățile și echipa proiectului, cu atenție deosebită pentru participarea femeilor și a persoanelor sau grupurilor vulnerabile. Asigură informarea accesibilă a părților interesate despre activitățile și impacturile proiectului, contribuie la materialele informative și la publicarea documentelor de mediu și sociale și organizează instruiri privind cerințele sociale. Gestionează mecanismul de reclamații al proiectului, promovează accesibilitatea acestuia și asigură înregistrarea, direcționarea, urmărirea soluționării și documentarea sesizărilor, cu respectarea confidențialității și a termenelor aplicabile. Monitorizează funcționarea mecanismului distinct de reclamații pentru lucrători și respectarea cerințelor privind condițiile de muncă, egalitatea de șanse, nediscriminarea și prevenirea muncii forțate și a muncii copiilor. Coordonează dezvoltarea și implementarea programului de stagii pentru femei în sectorul energetic, în colaborare cu instituțiile de învățământ, instituțiile și companiile participante și consultantul responsabil; contribuie la stabilirea criteriilor de eligibilitate și organizarea activităților programului. Implementează programul de stagii, urmărește participarea, rezultatele și indicatorii privind angajarea și menținerea în muncă a beneficiarelor și pregătește rapoartele aferente. Asigură suport în problemele de egalitate de gen și nediscriminare și contribuie la prevenirea violenței în bază de gen, exploatării și abuzului sexual și hărțuirii sexuale; gestionează confidențial și direcționează sesizările sensibile potrivit procedurilor aplicabile. Acordă suport antreprenorilor",
+      "details_text": "Graduation & Demo Day este evenimentul ce a marcat finalul programului Pivotal Product School by Dreamups , o călătorie intensă, construită în jurul învățării practice, colaborării și domeniului de product management. Interesul pentru această ediție a fost unul impresionant: 109 entuziaști au aplicat, iar 33 au fost acceptați în urma procesului de selecție. Timp de 8 săptămâni , participanții au trecut printr-un program intensiv de pregătire, gândit pentru a-i apropia cât mai mult de realitatea industriei de product management. Aceștia au parcurs 10 module aprofundate livrate de Adrian Pica, VP of Product Management la EUROWAG și mentorul programului. În paralel, viitorii product manageri au beneficiat de 8 workshop-uri cu sarcini practice coordonate de experți dedicați: George Moroșan , Chief Product & Technology Officer la Orbility. Tatiana Cotliuba , Chief Product Officer la SONR. Roman Ghica , Senior Product Manager, Globant. Pentru a înțelege mai bine dinamica dezvoltării unui produs, participanții au fost împărțiți în 10 echipe și au lucrat la 3 studii de caz reale, regândind aceste soluții de la zero prin intermediul propriei viziuni: EVO – aplicația și portalul guvernamental integrat al Republicii Moldova care reunește toate serviciile publice digitale, actele și datele personale într-un singur loc. Selftalk – o platformă AI de autoterapie și sănătate mintală, creată cu scopul de a ghida utilizatorii prin provocările lor emoționale și comportamentale. Brizy – o platformă inovatoare de tip no-code pentru crearea de site-uri web, ce democratizează procesul de web design prin instrumente intuitive și automatizări AI. De la user research și validarea problemelor, până la prioritizarea funcționalităților, definirea MVP-urilor și prezentarea strategiilor de dezvoltare, participanții au trecut prin toate etapele esențiale creării unui produs. Fiecare echipă și-a prezentat rezultatele în cadrul unui Pre-Demo Day desfășurat online, iar 5 cele mai bune au fost selectate pentru a urca pe scena evenimentului final de absolvire , unde și-au expus viziunile în fața comunității tech, mentorilor și partenerilor. La final, 30 de participanți au absolvit cu succes programul și sunt pregătiți să facă următorul pas în carieră în calitate de product manageri, având deja experiență de lucru pe produse reale și o înțelegere clară a proceselor din acest domeniu. Această ediție a pus un accent puternic și pe accesibilitate prin oferirea a 26 de burse complete. Majoritatea au fost asigurate cu sprijinul financiar al programului Innovate Moldova , finanțat de Suedia și Marea Britanie, iar 6 de către unul dintre experți, George Moroșan , într-un angajament personal în susținerea specialiștilor începători din regiune. Rezultatele acestor 2 luni confirmă că abilitățile solide se cultivă cel mai bine prin exercițiu aplicat și expunere directă la provocări. Programul a creat o comunitate de profesioniști care gândesc strategic, construiesc cu empatie și sunt pregătiți să contribuie la viitorul produselor digitale din Moldova și nu numai. Dacă îți dorești să faci parte din următoarea ediție, te poți înscrie deja în lista de așteptare , întrucât interesul este ridicat, iar locurile limitate. De asemenea, pentru a fi la curent cu oportunități similare, te îndemnăm să urmărești organizația Dreamups pe Telegram, LinkedIn , Facebook și Instagram . Pivotal este un program organizat de Dreamups, realizat cu sprijinul programului Innovate Moldova, finanțat de Suedia și Regatul Unit, și susținut de Ukraine-Moldova American Enterprise Fund (UMAEF).",
       "details_error": null
     }
   ]
