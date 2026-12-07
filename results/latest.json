@@ -1,62 +1,85 @@
 {
-  "run_at": "2026-12-05T14:22:30+00:00",
-  "run_at_local": "2026-12-05 16:22 (Chișinău)",
+  "run_at": "2026-12-07T16:59:34+00:00",
+  "run_at_local": "2026-12-07 18:59 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-04",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-07",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 17
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-04",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-07",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 3
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 19,
-      "newest_date": "2026-12-01",
+      "posts_seen": 20,
+      "newest_date": "2026-12-07",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 2
+      "new_posts": 3
     }
   },
   "matches": [
     {
-      "id": 90721,
-      "section": "instruiri",
-      "section_label": "Instruiri",
-      "title": "Pivotal by Dreamups: 8 săptămâni, 3 studii de caz reale. Rezultatul? 30 noi Product Manageri",
-      "url": "https://civic.md/anunturi/instruiri/90721-pivotal-by-dreamups-8-saptamani-3-studii-de-caz-reale-rezultatul-30-noi-product-manageri.html",
-      "date": "2026-07-29",
-      "summary": "Graduation & Demo Day a încheiat programul intensiv Pivotal Product School by Dreamups, pregătind 33 de viitori product manageri prin cursuri și workshop-u",
+      "id": 92485,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "SFPL in MD angajează Coordonator/oare de proiecte (Componenta 3.1)",
+      "url": "https://civic.md/anunturi/angajare/92485-sfpl-in-md-angajeaza-coordonator-oare-de-proiecte-componenta-3-1.html",
+      "date": "2026-12-07",
+      "summary": "SFPL în Moldova angajează Coordonator Proiecte pentru gestionarea infrastructurii și echipamentelor în cadrul proiectului EU4MR II în Chișinău.",
       "tags": [
-        "Dreamups",
-        "Educație și formare",
-        "Instruiri"
+        "Angajări",
+        "Solidarity Fund PL"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "AI"
+        "digitaliz"
       ],
       "deadline_hints": [
-        "pana la prioritizarea functionalitatilor, definirea mvp-urilor si prezentarea strategiilor de dezvoltare, participantii au trecut prin toate etapel"
+        "pana la 38 000,00 mdl brut, in dependenta de competentele si experienta candidatului",
+        "pana la data de 22 decembrie 2026, ora locala 23:59, la adresa de e-mail: hr@solidarityfund",
+        "termenul limita de aplicare: 22 decembrie 2026 pozitia : coordonator/coordonatoare de proiecte (componenta 3"
       ],
-      "details_text": "Graduation & Demo Day este evenimentul ce a marcat finalul programului Pivotal Product School by Dreamups , o călătorie intensă, construită în jurul învățării practice, colaborării și domeniului de product management. Interesul pentru această ediție a fost unul impresionant: 109 entuziaști au aplicat, iar 33 au fost acceptați în urma procesului de selecție. Timp de 8 săptămâni , participanții au trecut printr-un program intensiv de pregătire, gândit pentru a-i apropia cât mai mult de realitatea industriei de product management. Aceștia au parcurs 10 module aprofundate livrate de Adrian Pica, VP of Product Management la EUROWAG și mentorul programului. În paralel, viitorii product manageri au beneficiat de 8 workshop-uri cu sarcini practice coordonate de experți dedicați: George Moroșan , Chief Product & Technology Officer la Orbility. Tatiana Cotliuba , Chief Product Officer la SONR. Roman Ghica , Senior Product Manager, Globant. Pentru a înțelege mai bine dinamica dezvoltării unui produs, participanții au fost împărțiți în 10 echipe și au lucrat la 3 studii de caz reale, regândind aceste soluții de la zero prin intermediul propriei viziuni: EVO – aplicația și portalul guvernamental integrat al Republicii Moldova care reunește toate serviciile publice digitale, actele și datele personale într-un singur loc. Selftalk – o platformă AI de autoterapie și sănătate mintală, creată cu scopul de a ghida utilizatorii prin provocările lor emoționale și comportamentale. Brizy – o platformă inovatoare de tip no-code pentru crearea de site-uri web, ce democratizează procesul de web design prin instrumente intuitive și automatizări AI. De la user research și validarea problemelor, până la prioritizarea funcționalităților, definirea MVP-urilor și prezentarea strategiilor de dezvoltare, participanții au trecut prin toate etapele esențiale creării unui produs. Fiecare echipă și-a prezentat rezultatele în cadrul unui Pre-Demo Day desfășurat online, iar 5 cele mai bune au fost selectate pentru a urca pe scena evenimentului final de absolvire , unde și-au expus viziunile în fața comunității tech, mentorilor și partenerilor. La final, 30 de participanți au absolvit cu succes programul și sunt pregătiți să facă următorul pas în carieră în calitate de product manageri, având deja experiență de lucru pe produse reale și o înțelegere clară a proceselor din acest domeniu. Această ediție a pus un accent puternic și pe accesibilitate prin oferirea a 26 de burse complete. Majoritatea au fost asigurate cu sprijinul financiar al programului Innovate Moldova , finanțat de Suedia și Marea Britanie, iar 6 de către unul dintre experți, George Moroșan , într-un angajament personal în susținerea specialiștilor începători din regiune. Rezultatele acestor 2 luni confirmă că abilitățile solide se cultivă cel mai bine prin exercițiu aplicat și expunere directă la provocări. Programul a creat o comunitate de profesioniști care gândesc strategic, construiesc cu empatie și sunt pregătiți să contribuie la viitorul produselor digitale din Moldova și nu numai. Dacă îți dorești să faci parte din următoarea ediție, te poți înscrie deja în lista de așteptare , întrucât interesul este ridicat, iar locurile limitate. De asemenea, pentru a fi la curent cu oportunități similare, te îndemnăm să urmărești organizația Dreamups pe Telegram, LinkedIn , Facebook și Instagram . Pivotal este un program organizat de Dreamups, realizat cu sprijinul programului Innovate Moldova, finanțat de Suedia și Regatul Unit, și susținut de Ukraine-Moldova American Enterprise Fund (UMAEF).",
+      "details_text": "Termenul limită de aplicare: 22 decembrie 2026 Poziția : Coordonator/Coordonatoare de proiecte (Componenta 3.1) Tipul contractului: Contract individual de muncă Limbi de lucru: Română, engleză, rusă, Implicare: Norma deplină Modalitate de lucru: Hibrid (la birou și la distanță) Locație: Chișinău, Republica Moldova Context: Solidarity Fund PL în Moldova (SFPL în MD) este sucursală a Solidarity Fund PL - fundație a Trezoreriei de Stat, gestionată și cofinanțată de Ministerul Afacerilor Externe al Republicii Polone, creată cu scopul de a mobiliza cooperarea poloneză pentru dezvoltare. SFPL în MD este activă din anul 2013 și este formată dintr-o echipă de aproximativ 40 de persoane, care implementează soluții sistemice pentru stimularea dezvoltării locale și regionale, a antreprenorialului, a rezilienței și a securității, precum și pentru sprijinirea administrației publice în parcursul european al Republicii Moldova. Începând cu 2023, organizația s-a alăturat grupului de entități evaluate pe pilonii UE, având capacitatea de a implementa sarcini de execuție bugetară în cadrul managementului indirect. Mai multe detalii: https://solidarityfund.pl/ Despre Proiectul “EU4MR II” EU4MR II este un proiect destinat consolidării rezilienței și capacității Republicii Moldova de a preveni, pregăti și răspunde eficient la situații de urgență și crize. Proiectul sprijină dezvoltarea infrastructurii critice, consolidarea capacităților de intervenție rapidă și dezvoltarea mecanismelor de protecție civilă și reziliență la nivel local. Prin investiții în infrastructură, echipamente, digitalizare, instruire și cooperare instituțională, EU4MR II contribuie la consolidarea capacității instituționale și operaționale de răspuns, îmbunătățirea pregătirii autorităților și comunităților pentru situații de urgență și reducerea vulnerabilităților la nivel local. Proiectul va contribui, de asemenea, la îmbunătățirea coordonării și interoperabilității între instituțiile responsabile de gestionarea situațiilor de urgență și la dezvoltarea unor mecanisme mai eficiente de schimb și analiză a informațiilor operaționale. Scopul poziției: Gestionarea Subcomponentei 3.1 “Infrastructură și echipamente pentru IGSU” ( Infrastructure and equipment for IGSU ) în cadrul proiectului EUMR II. Componenta 3 și subcomponentele acesteia prevăd dezvoltarea cadrului normativ principal si secundar aferent protecției civile profesionale si voluntare, creșterea capacităților tehnice si profesionale a principalilor actori din domeniul protecției civile, sprijinirea comunităților în consolidarea capacității de pregătire și răspuns la situații de urgență, prin implementarea soluțiilor pentru asigurarea continuității serviciilor sociale esențiale, investiții în infrastructura protecției civile pentru consolidarea rezilienței comunităților locale, organizarea sesiunilor de instruire și conștientizare privind riscurile și vulnerabilitățile locale și pregătirea pentru situații de urgență, precum și modernizarea a două săli destinate instruirii și simulărilor în domeniul protecției civile. Sarcini și responsabilități generale: Planificarea activităților și elaborarea rapoartelor interne și externe; Coordonarea și participarea la activitățile logistice și administrative necesare implementării proiectului; Menținerea unei comunicări eficiente și a unei colaborări constructive în cadrul echipei de proiect; Participarea la ședințe de lucru, întâlniri și evenimente relevante pentru implementarea proiectului; Respectarea procedurilor interne ale organizației și a cerințelor aplicabile proiectului; Alte activități conexe stabilite de Managerul de Proiect sau de supervizor . Sarcini și responsabilități specifice: Planificarea, coordonarea și monitorizarea implementării activităților și rezultatelor aferente Subcomponentei 3.1; Elaborarea și actualizarea documentației aferente Componentei (concepte, note informative, Termeni de Referință, documente de lucru, rapoarte, etc.); Gestionarea proceselor de achiziție de bunuri, servicii și lucrări, inclusiv pregătirea documentației tehnice, evaluarea ofertelor și monitorizarea implementării contractelor; Asigurarea proceselor de recepție, punere în funcțiune și predare către beneficiari a bunurilor și lucrărilor realizate în cadrul Subcomponentei 3.1; Monitorizarea calității activităților și rezultatelor realizate în cadrul Componentei; Coordonarea activităților și asigurarea comunicării cu IGSU, MAI, autoritățile publice locale, instituțiile beneficiare, partenerii, experții, furnizorii și alți actori implicați în implementarea Subcomponentei 3.1; Organizarea sesiunilor și a evenimentelor publice în colaborare cu experții implicați; Monitorizarea indicatorilor și cheltuielilor aferente Subcomponentei 3.1 și contribuirea la elaborarea rapoartelor interne și externe; Gestionarea și arhivarea documentației în conformitate cu procedurile SFPL; Alte sarcini specifice atribuite de Managerul de Proiect sau de supervizor. Competențe și calificări necesare: Studii superioare complete, calificări profesionale în unul dintre domeniile relevante: protecția civilă, afaceri interne, ordine publică și securitate, protecția infrastructurii critice, drept sau domenii conexe; Experiență profesională relevantă de minimum 3 ani în coordonarea proiectelor (în calitate de coordonator/manager de proiect) cu finanțare internațională, în cel puțin unul dintre următoarele domenii: protecția civilă, afaceri interne, ordine publică și securitate, protecția infrastructurii critice sau drept; Experiență în coordonarea și implementarea proiectelor, minim 2 proiecte relevante, finanțate de Uniunea Europeană sau de alți donatori/parteneri de dezvoltare în cel puțin unul dintre următoarele domenii: protecția civilă, afaceri interne, ordine publică și securitate, protecția infrastructurii critice sau drept; Experiență de colaborare cu autoritățile publice centrale (în special Ministerul Afacerilor Interne și IGSU), instituțiile publice și alți actori r",
+      "details_error": null
+    },
+    {
+      "id": 92476,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "BNM angajează expert/ă principal/ă, pe durată determinată, responsabil/ă de reglementare și licențiere - PO-26-02-532-RLP",
+      "url": "https://civic.md/anunturi/angajare/92476-bnm-angajeaza-expert-a-principal-a-pe-durata-determinata-responsabil-a-de-reglementare-si-licentiere-po-26-02-532-rlp-3.html",
+      "date": "2026-12-07",
+      "summary": "BNM angajează expert/ă principal/ă pentru reglementare și licențiere în domeniul serviciilor de plată și monedei electronice.",
+      "tags": [
+        "Angajări",
+        "Banca Nationala a Moldovei (BNM)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "digitaliz"
+      ],
+      "deadline_hints": [
+        "termenul pentru depunerea cv-urilor este : 17 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
+      ],
+      "details_text": "Cerințe minime obligatorii : Studii superioare absolvite în domeniul economic – financiar/bancar/juridic; Expertul principal trebuie să dețină experiență de muncă în domeniul economic–financiar/bancar/juridic nu mai puțin de 1 an; Cunoașterea actelor normative în vigoare ale Republicii Moldova, bazele metodologice și standardele internaționale în domeniul sistemelor de plăți; Cunoașterea actelor normative care reglementează: activitatea prestatorilor de servicii de plată; instrumentele de plată fără numerar; sistemele de plăți; activitatea Depozitarului central unic al valorilor mobiliare. Cunoștințe de operare a calculatorului la nivel de utilizator și cunoașterea avansată a aplicațiilor MS Word, Excel și Power Point; Cunoașterea limbii române și engleze la nivel avansat (citit/scris/vorbit). Competențe comportamentale : Integritate, profesionalism, credibilitate, gândire ordonată, perseverență, rezistență la efort și stres, adaptabilitate la situații noi, capacitatea de comutare rapidă la diverse probleme profesionale – dezvoltare foarte bună; Capacitatea de a comunica oral și în scris, de a fi în măsură să expună clar și concis constatările, concluziile și recomandările; Abilitatea de a se adapta la schimbări și priorități rapid, de a gestiona mai multe activități simultan cu accent pe finalizarea acestora cu impact tangibil; Atitudine pozitivă, constructivă, responsabilă, spirit de inițiativă și creativitate, capacitate de lucru în echipă și transfer de cunoștințe, orientare către rezultate. Principalele atribuții : Elaborează şi actualizează actele normative ce țin de reglementarea activității societăților de plată, a societăților emitente de monedă electronică și a furnizorilor de servicii poștale în calitate de prestatori de servicii de plată și/sau emitenți de monedă electronică; Elaborează şi actualizează cadrul normativ intern cu privire la licențierea și înregistrarea societăților de plată, a societăților emitente de monedă electronică și a furnizorilor de servicii poștale în calitate de prestatori de servicii de plată și/sau emitenți de monedă electronică; Elaborează şi actualizează actele normative ce țin de reglementarea activității Depozitarului central unic al valorilor mobiliare și a activității sistemului automatizat de plăți interne (SAPI) și a participanților din cadrul acestuia; Licențiază prestatorii de servicii de plată nebancari; coordonează și asigură suportului necesar examinării dosarelor de licențiere a prestatorilor de servicii de plată nebancari; Evaluează organele de conducere și persoanele care dețin funcții-cheie în prestatorii de servicii de plată nebancari prin prisma criteriilor de reputație, cunoștințe și experiență adecvată pentru prestarea serviciilor de plată sau desfășurarea activităților de emitere a monedei electronice în procesul de licențiere, etc. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor este : 17 decembrie 2026 Recomandăm insistent să consultați bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie de referință : (disponibilă pe site-ul www.bnm.md ) Legea nr.548/1995 cu privire la Banca Națională a Moldovei; Legea nr. 114/2012 cu privire la serviciile de plată şi moneda electronică; Legea nr. 234/2016 cu privire la Depozitarul central unic al valorilor mobiliare; Codul administrativ al RM; Regulamentul cu privire la licențierea și înregistrarea societăților de plată, a societăților emitente de monedă electronică și a furnizorilor de servicii poștale în calitate de prestatori de servicii de plată și/sau emitenți de monedă electronică, aprobat prin Hotărârea Comitetului executiv al Băncii Naționale a Moldovei nr. 11/2024; Regulament cu privire la activitatea prestatorilor de servicii de plată nebancari, aprobat Hotărârea Comitetului executiv al Băncii Naționale a Moldovei nr. 10/2024; Regulament cu privire la participațiuni în prestatorii de servicii de plată nebancari nr. 9/2024; Regulamentul cu privire la transferul de credit, debitarea directă și atribuirea codurilor IBAN, aprobat prin HCE al BNM nr. 108/2023; Regulamentul cu privire la autentificarea strictă a clienților şi standardul deschis, comun şi sigur de comunicare între prestatorii de servicii de plată, aprobat prin HCE al BNM nr. 12/2024; Regulament cu privire la sistemul automatizat de plăţi interne, aprobat prin Hotărârea Comitetului Executiv al Băncii Naționale a Moldovei nr.179/2019. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
       "details_error": null
     }
   ]

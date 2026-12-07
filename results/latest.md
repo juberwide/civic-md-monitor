@@ -1,16 +1,23 @@
-# civic.md check — 2026-12-05 16:22 (Chișinău)
+# civic.md check — 2026-12-07 18:59 (Chișinău)
 
 **Status:** ok
 
-- Achiziții: 20 posts read, 0 new, newest 2026-12-04
-- Angajări: 20 posts read, 0 new, newest 2026-12-04
-- Instruiri: 19 posts read, 2 new, newest 2026-12-01
+- Achiziții: 40 posts read, 17 new, newest 2026-12-07
+- Angajări: 40 posts read, 3 new, newest 2026-12-07
+- Instruiri: 20 posts read, 3 new, newest 2026-12-07
 
-## Matches (1)
+## Matches (2)
 
-### [Pivotal by Dreamups: 8 săptămâni, 3 studii de caz reale. Rezultatul? 30 noi Product Manageri](https://civic.md/anunturi/instruiri/90721-pivotal-by-dreamups-8-saptamani-3-studii-de-caz-reale-rezultatul-30-noi-product-manageri.html)
-Instruiri · 2026-07-29 · match: AI (in full text) (AI)
+### [SFPL in MD angajează Coordonator/oare de proiecte (Componenta 3.1)](https://civic.md/anunturi/angajare/92485-sfpl-in-md-angajeaza-coordonator-oare-de-proiecte-componenta-3-1.html)
+Angajări · 2026-12-07 · match: AI (in full text) (digitaliz)
 
-Graduation & Demo Day a încheiat programul intensiv Pivotal Product School by Dreamups, pregătind 33 de viitori product manageri prin cursuri și workshop-u
+SFPL în Moldova angajează Coordonator Proiecte pentru gestionarea infrastructurii și echipamentelor în cadrul proiectului EU4MR II în Chișinău.
 
-Deadline hints: pana la prioritizarea functionalitatilor, definirea mvp-urilor si prezentarea strategiilor de dezvoltare, participantii au trecut prin toate etapel
+Deadline hints: pana la 38 000,00 mdl brut, in dependenta de competentele si experienta candidatului | pana la data de 22 decembrie 2026, ora locala 23:59, la adresa de e-mail: hr@solidarityfund | termenul limita de aplicare: 22 decembrie 2026 pozitia : coordonator/coordonatoare de proiecte (componenta 3
+
+### [BNM angajează expert/ă principal/ă, pe durată determinată, responsabil/ă de reglementare și licențiere - PO-26-02-532-RLP](https://civic.md/anunturi/angajare/92476-bnm-angajeaza-expert-a-principal-a-pe-durata-determinata-responsabil-a-de-reglementare-si-licentiere-po-26-02-532-rlp-3.html)
+Angajări · 2026-12-07 · match: AI (in full text) (digitaliz)
+
+BNM angajează expert/ă principal/ă pentru reglementare și licențiere în domeniul serviciilor de plată și monedei electronice.
+
+Deadline hints: termenul pentru depunerea cv-urilor este : 17 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c
