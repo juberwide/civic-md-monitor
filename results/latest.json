@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-09T07:23:56+00:00",
-  "run_at_local": "2026-12-09 09:23 (Chișinău)",
+  "run_at": "2026-12-09T18:57:49+00:00",
+  "run_at_local": "2026-12-09 20:57 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -8,32 +8,102 @@
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 3
+      "new_posts": 7
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 2
+      "new_posts": 3
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
       "posts_seen": 20,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-09",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 3
+      "new_posts": 1
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": 92520,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "Comms and Programme Coordination Officer, Creative Europe Desk Moldova",
+      "url": "https://civic.md/anunturi/angajare/92520-comms-and-programme-coordination-officer-creative-europe-desk-moldova.html",
+      "date": "2026-12-09",
+      "summary": "Creative Europe Desk Moldova angajează un Oficer Comunicare și Coordonare Programe pentru a sprijini sectorul cultural să acceseze finanțări europene.",
+      "tags": [
+        "Angajări",
+        "Comunicare, PR și marketing",
+        "Oficiul Național de Dezvoltare a Culturii (IP ONDC)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "AI"
+      ],
+      "deadline_hints": [
+        "deadline — 18 january 2027 what you’ll do manage the desk’s social media channels and editorial calendar"
+      ],
+      "details_text": "Creative Europe Desk Moldova is hiring a Communication and Programme Coordination Officer to help Moldova’s cultural and creative sectors access European funding opportunities, build partnerships, and take part in international cooperation. You’ll work alongside the Head of Desk to plan and deliver the Desk’s activities. The role combines writing and digital communication with the practical work of organising events, maintaining partnerships, and helping prospective applicants understand Creative Europe funding calls. Location — Chișinău, Republic of Moldova, with activities across the country Employment — Full-time, flexible schedule, indefinite-term contract with an initial three-month probationary period Expected start — February 2027 Application deadline — 18 January 2027 What you’ll do Manage the Desk’s social media channels and editorial calendar. Create content, newsletters, presentations, and promotional materials. Maintain the calendar of activities and coordinate information sessions, workshops, and networking events online, in Chișinău, and across Moldova. Handle logistics, registration, procurement, and follow-up. Build relationships with cultural organisations, independent professionals, universities, public institutions, and other Creative Europe Desks. Study Creative Europe calls, guidelines, and eligibility criteria. Turn complex information into clear guidance for prospective applicants and maintain professional correspondence with applicants and partners. Assist the Head of Desk with the annual work programme, partnerships, activity monitoring, and reporting. What we’re looking for Advanced spoken and written English and excellent Romanian. Strong writing, communication, and organisational skills, with close attention to detail and the ability to manage several deadlines. Experience in social media, content creation, and event coordination. Proficiency in Canva, presentation development, and collaborative digital tools, plus the ability to use AI tools critically and responsibly. Knowledge of procurement and administrative procedures. Experience in the cultural and creative sectors or in international cooperation is an advantage. Prior knowledge of Creative Europe is welcome, and you can develop it on the job. The role offers opportunities for national and international travel, professional development, and collaboration with a Europe-wide network of cultural organisations and Creative Europe Desks. How to apply Complete the application form in English and upload your CV in English as a PDF by 18 January 2027 . Google sign-in is required for the CV upload. Apply for the position via Google Forms Shortlisted candidates will be invited to a practical assessment and an interview. For questions about the vacancy, contact europa.creativa@mc.gov.md .",
+      "details_error": null
+    },
+    {
+      "id": 92519,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "National UX/UI Designer Consultant",
+      "url": "https://civic.md/anunturi/angajare/92519-national-ux-ui-designer-consultant.html",
+      "date": "2026-12-09",
+      "summary": "UNDP caută consultant național UX/UI pentru platforma e-Democracy, proiect social în Moldova. Termen 23 dec 2026.",
+      "tags": [
+        "Angajări",
+        "IT, digitalizare și securitate cibernetică",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI",
+      "matched_words": [
+        "digitaliz"
+      ],
+      "deadline_hints": [
+        "deadline for submission of offers: 23 december 2026, 16:30 hrs (+2 gmt) for details regarding the competition and submission requirements, please vi"
+      ],
+      "details_text": "Invitation to Submit an Offer for National Consultant - UX/UI Designer for the “Civic Initiative” Module of the e-Democracy Platform, under Vacancy Announcement Qu26/03283. The United Nations Development Programme (UNDP) is currently implementing the “Enhancing social cohesion in Moldova through dialogue and community Empowerment” SCPI Phase II Project that requires the services of an individual National Consultant to perform the work described in this invitation. Deadline for submission of offers: 23 December 2026, 16:30 hrs (+2 GMT) For details regarding the competition and submission requirements, please visit the page: Procurement Notices - UNDP-MDA-01179 - Qu26/03283: SCPI/National UX/UI Designer Consultant",
+      "details_error": null
+    },
+    {
+      "id": 92518,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "National Business Process Analyst",
+      "url": "https://civic.md/anunturi/angajare/92518-national-business-process-analyst.html",
+      "date": "2026-12-09",
+      "summary": "UNDP Moldova caută un Analist de Proces de Afaceri pentru modulul Inițiativă Civică al platformei e-Democrație. Termen: 23 decembrie 2026.",
+      "tags": [
+        "Angajări",
+        "IT, digitalizare și securitate cibernetică",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI",
+      "matched_words": [
+        "digitaliz"
+      ],
+      "deadline_hints": [
+        "deadline for submission of offers: 23 december 2026, 16:30 hrs (+2 gmt) for details regarding the competition and submission requirements, please vi"
+      ],
+      "details_text": "Invitation to Submit an Offer for National Business Process Analyst for the e-Democracy Platform's “Civic Initiative” Module, under Vacancy Announcement Qu26/03282 The United Nations Development Programme (UNDP) through its \"Enhancing social cohesion in Moldova through dialogue and community empowerment\" Project seeks to contract a National Business Process Analyst to provide institutional, business-process and functional expertise throughout the design, development, validation and implementation of the Civic Initiative module. Deadline for submission of offers: 23 December 2026, 16:30 hrs (+2 GMT) For details regarding the competition and submission requirements, please visit the page: Procurement Notices - UNDP-MDA-01178 - Qu26/03282: SCPI/National Business Process Analyst",
+      "details_error": null
+    }
+  ]
 }
