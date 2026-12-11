@@ -1,30 +1,30 @@
-# civic.md check — 2026-12-09 20:57 (Chișinău)
+# civic.md check — 2026-12-11 09:24 (Chișinău)
 
 **Status:** ok
 
-- Achiziții: 40 posts read, 7 new, newest 2026-12-09
-- Angajări: 40 posts read, 3 new, newest 2026-12-09
-- Instruiri: 20 posts read, 1 new, newest 2026-12-09
+- Achiziții: 40 posts read, 11 new, newest 2026-12-10
+- Angajări: 40 posts read, 3 new, newest 2026-12-10
+- Instruiri: 20 posts read, 1 new, newest 2026-12-10
 
 ## Matches (3)
 
-### [Comms and Programme Coordination Officer, Creative Europe Desk Moldova](https://civic.md/anunturi/angajare/92520-comms-and-programme-coordination-officer-creative-europe-desk-moldova.html)
-Angajări · 2026-12-09 · match: AI (in full text) (AI)
+### [Consultarea pieței privind evaluarea infrastructurii TIC pentru Dosarul Electronic de Sănătate](https://civic.md/anunturi/achizitii/92536-consultarea-pietei-privind-evaluarea-infrastructurii-tic-pentru-dosarul-electronic-de-sanatate.html)
+Achiziții · 2026-12-10 · match: AI (digitaliz)
 
-Creative Europe Desk Moldova angajează un Oficer Comunicare și Coordonare Programe pentru a sprijini sectorul cultural să acceseze finanțări europene.
+Consultare privind evaluarea infrastructurii TIC pentru implementarea Dosarului Electronic de Sănătate în instituțiile medicale din Moldova.
 
-Deadline hints: deadline — 18 january 2027 what you’ll do manage the desk’s social media channels and editorial calendar
+Deadline hints: pana la 90 de zile calendaristice | termen-limita: 11 decembrie 2026, ora 13:00 e-mail: rnegura@ucimp
 
-### [National UX/UI Designer Consultant](https://civic.md/anunturi/angajare/92519-national-ux-ui-designer-consultant.html)
-Angajări · 2026-12-09 · match: AI (digitaliz)
+### [BNM angajează expert/ă consultant/ă în domeniul reglementării bancare - POL-19-01-554-RB](https://civic.md/anunturi/angajare/92539-bnm-angajeaza-expert-a-consultant-a-in-domeniul-reglementarii-bancare-pol-19-01-554-rb.html)
+Angajări · 2026-12-10 · match: AI (in full text) (digitaliz)
 
-UNDP caută consultant național UX/UI pentru platforma e-Democracy, proiect social în Moldova. Termen 23 dec 2026.
+BNM angajează expert consultat în reglementarea prudențială bancară pentru elaborarea și avizarea actelor normative în domeniul bancar.
 
-Deadline hints: deadline for submission of offers: 23 december 2026, 16:30 hrs (+2 gmt) for details regarding the competition and submission requirements, please vi
+Deadline hints: termenul pentru depunerea cv-urilor este : 31 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c
 
-### [National Business Process Analyst](https://civic.md/anunturi/angajare/92518-national-business-process-analyst.html)
-Angajări · 2026-12-09 · match: AI (digitaliz)
+### [BNM angajează economist/ă principal/ă responsabil/ă de controlul financiar, pe durată determinată - SCP-11-02-200-SF](https://civic.md/anunturi/angajare/92526-bnm-angajeaza-economist-a-principal-a-responsabil-a-de-controlul-financiar-pe-durata-determinata-scp-11-02-200-sf.html)
+Angajări · 2026-12-10 · match: AI (in full text) (digitaliz)
 
-UNDP Moldova caută un Analist de Proces de Afaceri pentru modulul Inițiativă Civică al platformei e-Democrație. Termen: 23 decembrie 2026.
+BNM angajează economist/ă principal/ă pentru control financiar preventiv, audit, evidență contabilă și achiziții conform legislației Moldovei.
 
-Deadline hints: deadline for submission of offers: 23 december 2026, 16:30 hrs (+2 gmt) for details regarding the competition and submission requirements, please vi
+Deadline hints: termenul pentru depunerea cv-urilor : 18 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la concur
