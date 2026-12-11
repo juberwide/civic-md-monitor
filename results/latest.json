@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-11T07:24:09+00:00",
-  "run_at_local": "2026-12-11 09:24 (Chișinău)",
+  "run_at": "2026-12-11T21:58:01+00:00",
+  "run_at_local": "2026-12-11 23:58 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -8,17 +8,17 @@
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 11
+      "new_posts": 3
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "stale": false,
       "error": null,
       "diagnostic": null,
@@ -27,83 +27,33 @@
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 20,
+      "posts_seen": 19,
       "newest_date": "2026-12-10",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     }
   },
   "matches": [
     {
-      "id": 92536,
-      "section": "achizitii",
-      "section_label": "Achiziții",
-      "title": "Consultarea pieței privind evaluarea infrastructurii TIC pentru Dosarul Electronic de Sănătate",
-      "url": "https://civic.md/anunturi/achizitii/92536-consultarea-pietei-privind-evaluarea-infrastructurii-tic-pentru-dosarul-electronic-de-sanatate.html",
-      "date": "2026-12-10",
-      "summary": "Consultare privind evaluarea infrastructurii TIC pentru implementarea Dosarului Electronic de Sănătate în instituțiile medicale din Moldova.",
-      "tags": [
-        "IT, digitalizare și securitate cibernetică",
-        "Tendere, Achiziție bunuri, Contractare Servicii",
-        "Unitatea de Coordonare, Implementare şi Monitorizare a Proiectelor în Domeniul Sănătăţii (UCIMP)"
-      ],
-      "strength": "AI",
-      "matched_words": [
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "pana la 90 de zile calendaristice",
-        "termen-limita: 11 decembrie 2026, ora 13:00 e-mail: rnegura@ucimp"
-      ],
-      "details_text": "I.P. UCIMP DS invită operatorii economici interesați să transmită estimări orientative de cost pentru evaluarea infrastructurii de tehnologia informației și comunicațiilor (TIC) din instituțiile medico-sanitare publice din Republica Moldova, în vederea implementării Dosarului Electronic de Sănătate (DES). Serviciul include inventarierea echipamentelor și a rețelelor existente, evaluarea pregătirii tehnice a instituțiilor și elaborarea unui plan de investiții. Durata estimată a misiunii este de până la 90 de zile calendaristice . Descrierea completă a activităților și a rezultatelor așteptate este disponibilă în Caietul de sarcini – evaluarea infrastructurii TIC pentru DES . Pentru a fundamenta valoarea estimată a achiziției, rugăm participanții să indice costul total al serviciului în lei moldovenești , cu evidențierea sumei fără TVA și a TVA, dacă se aplică. Vă rugăm să precizați câte instituții, sedii și vizite în teren ați luat în calcul și dacă estimarea include cheltuielile de deplasare. Termen-limită: 11 decembrie 2026, ora 13:00 E-mail: rnegura@ucimp.md Subiectul mesajului: „Consultarea pieței – Evaluarea infrastructurii TIC pentru DES”",
-      "details_error": null
-    },
-    {
-      "id": 92539,
+      "id": 92546,
       "section": "angajare",
       "section_label": "Angajări",
-      "title": "BNM angajează expert/ă consultant/ă în domeniul reglementării bancare - POL-19-01-554-RB",
-      "url": "https://civic.md/anunturi/angajare/92539-bnm-angajeaza-expert-a-consultant-a-in-domeniul-reglementarii-bancare-pol-19-01-554-rb.html",
-      "date": "2026-12-10",
-      "summary": "BNM angajează expert consultat în reglementarea prudențială bancară pentru elaborarea și avizarea actelor normative în domeniul bancar.",
+      "title": "Helvetas is looking for a Donor Services Administrator (F/M/D)",
+      "url": "https://civic.md/anunturi/angajare/92546-helvetas-is-looking-for-a-donor-services-administrator-f-m-d.html",
+      "date": "2026-12-11",
+      "summary": "Helvetas caută Administrator Servicii Donatori în Albania, Kosovo sau Moldova pentru suport administrativ și gestionare relații donatori.",
       "tags": [
         "Angajări",
-        "Banca Nationala a Moldovei (BNM)",
-        "Consultanță și expertiză"
+        "Helvetas Moldova"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "digitaliz"
+        "AI"
       ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 31 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la c"
-      ],
-      "details_text": "Atribuțiile direcției reglementare : Având ca scop elaborarea unui cadru normativ transparent în cadrul direcției se: avizează proiectele actelor normative elaborate în cadrul BNM și de alte autorități publice aferente reglementării bancare, valutare și evidenței contabile în bănci; elaborează, ținând cont de competența departamentului proiectele actelor normative ale BNM în domeniul reglementării prudențiale a băncilor, valutare și evidenței contabile în bănci (inclusiv modificarea şi completarea acestora); examinează documentele şi principiile Comitetului Basel, directivele Uniunii Europene de domeniu, SIRF, practicile altor ţări în domeniul reglementării prudențiale bancare, reglementării valutare și reglementării evidenței contabile în bănci; examinează recomandările organizaţiilor financiare internaţionale aferente reglementării prudențiale bancare, reglementării valutare, reglementării evidenței contabile în bănci şi se întreprind măsuri necesare întru promovarea acestora. Obiectivul/scopul postului : Expertul consultant al direcției reglementare realizează obligațiile sale de serviciu în domeniul reglementării prudențiale bancare și îndeplinește alte sarcini aferente, la indicația șefului-adjunct al direcției, șefului de direcție, directorului-adjunct al Departamentului, directorului Departamentului. Principalele atribuţii : Pregătirea ținând cont de competența departamentului, a avizelor la proiectele actelor normative prezentate de Guvernul RM, autoritățile administrației publice, la actele normative și cele interne elaborate de alte subdiviziuni ale BNM. Elaborarea, ţinând cont de competenţa departamentului, a proiectelor actelor normative ale BNM în domeniul reglementării prudențiale bancare, (inclusiv modificarea şi completarea acestora). Examinarea și agustarea legislaţiei în domeniul autorizării și reglementării prudențiale la legislația Uniunii Europene. Participarea la elaborarea diferitor strategii, planuri de acţiuni privind dezvoltarea economiei naţionale, reintegrarea Republicii Moldova şi integrarea Republicii Moldova în structurile economice internaţionale ce țin de domeniul reglementării prudențiale bancare. Completarea diverselor chestionare primite de la organizaţii financiare internaţionale etc. ce țin de domeniul reglementării prudențiale bancare. Ţinerea corespondenţei cu subdiviziunile din cadrul BNM, inclusiv pregătirea, în limitele competenţei direcției în domeniul reglementării prudențiale bancare, a concluziilor, propunerilor, obiecţiilor la materialele şi documentele, înaintate spre examinare de către acestea. Acordarea asistenţei/cosultațiilor altor subdiviziuni din cadrul BNM în privinţa subiectelor ce au tangenţă cu domeniul reglementării prudențiale bancare. Efectuarea investigaţiilor, studiilor tematice, pregătirea informaţiei analitice în subiecte ce au tangenţă cu domeniul reglementării prudențiale bancare. Participarea la luarea deciziilor la nivelul direcției/departamentului în privința subiectelor ce țin de competența subdiviziunii. Urmărirea mersului activităților desfășurate în cadrul direcției și intervenirea cu soluții/propuneri de optimizarea a proceselor. Cerinţe obligatorii : Studii superioare în domeniul științelor economice. Experienţă de minim 4 ani în specialitatea postului. Cunoașterea legislației naționale aferentă domeniului bancar, inclusiv actelor normative ale BNM în domeniul reglementării prudențiale bancare, precum și principiilor general acceptate în domeniul prudențialității bancare. Cunoștințe de operare a programelor computerizate: Word, Internet, Intranet. Competenţe lingvistice: cunoaşterea fluentă a limbii române (citit, scris,vorbit); cunoaşterea limbii engleze cel puțin la nivelul A2. Competenţe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare și dezvoltare continuă. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor este : 31 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr.548/1995 cu privire la Banca Naţională a Moldovei; Legea nr.202/2017 privind activitatea băncilor; Regulamentul nr.322/2018 privind cadrul de administrare a activității băncilor; Directiva 2013/36/UE cu privire la accesul la activitatea instituțiilor de credit și supravegherea prudențială a instituțiilor de credit și a firmelor de investiții; Principii de bază pentru supravegherea bancară eficientă (Principiile de bază ale Comitetului de la Basel). Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 379 sau +373 69 113 796. * În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare ",
-      "details_error": null
-    },
-    {
-      "id": 92526,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "BNM angajează economist/ă principal/ă responsabil/ă de controlul financiar, pe durată determinată - SCP-11-02-200-SF",
-      "url": "https://civic.md/anunturi/angajare/92526-bnm-angajeaza-economist-a-principal-a-responsabil-a-de-controlul-financiar-pe-durata-determinata-scp-11-02-200-sf.html",
-      "date": "2026-12-10",
-      "summary": "BNM angajează economist/ă principal/ă pentru control financiar preventiv, audit, evidență contabilă și achiziții conform legislației Moldovei.",
-      "tags": [
-        "Angajări",
-        "Banca Nationala a Moldovei (BNM)",
-        "Contabilitate, audit și finanțe"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "digitaliz"
-      ],
-      "deadline_hints": [
-        "termenul pentru depunerea cv-urilor : 18 decembrie 2026 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la concur"
-      ],
-      "details_text": "Scopul funcției vacante : efectuarea controlului financiar preventiv, zilnic, asupra plăților, cheltuielilor și veniturilor, conform documentelor primare, prezentate de către subdiviziunile BNM și actelor normative interne și externe în vigoare, din perspectiva legalității, regularității și eficiența acestora, care consemnează operațiunile economice și financiare ale BNM, și care servesc drept bază pentru înregistrare în registrele contabile, precum și asigurarea unui sistem de control financiar intern adecvat; participarea la elaborarea/modificarea/completarea/avizarea actelor normative interne, externe și altor documente aferente activității secției; participarea în cadrul comisiilor și/sau grupurilor de lucru; alte activități conexe aferente activității secției. Obiectivele postului : eficiență sporită prin distribuirea optimă a resurselor de timp și cele la nivel de sistem informațional. respectarea actelor normative și legislative în vigoare. dezvoltare profesională continuă. creșterea calității activității. Cerințe minime obligatorii : studii superioare în domeniul evidenței contabile/financiar-bancar/audit. Pentru persoanele cu diplome de studii obţinute în străinătate se vor indica calificările (ex. GPA, etc.), obţinute în ţara şi/sau instituţiile de învăţămînt respective. experiență nu mai puțin de 1 an în domeniul evidenței contabile/financiar-bancar/audit. cunoștințe aferente actelor normative și legislative ale Republicii Moldova în vigoare în domeniul evidenței contabile/financiar-bancar/audit. cunoștințe în domeniul achizițiilor de bunuri, servicii și lucrări și controlul executării acestor achiziții. cunoștințe de operare a calculatorului la nivel de utilizator și cunoașterea avansată aplicațiilor MS Word, Excel și Power Point. competențe lingvistice: cunoașterea limbii române (avansat/fluent) și limbii engleze (nivel introductiv/elementar). competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, perseverență, capacitatea de a rezolva probleme, planificare, comunicare, analiză, gestionare eficientă a timpului, spirit de inițiativă, învățare și dezvoltare continuă. alte abilități și atitudini: Cerințe suplimentare ce vor constitui un avantaj : candidatul trebuie să posede abilitatea de comunicare scrisă și orală, capacitatea de a expune clar și concis constatările, concluziile și recomandările (fixarea exactă și calitativă a informației); capacități analitice - abilitatea de a consolida, analiza, interpreta și prezenta raportări și/sau previziuni; abilitatea de a planifica, implementa și administra informaţii financiare și sisteme de control; orientare spre acțiune și rezultat; atitudine pozitivă, constructivă. Principalele atribuții funcționale : efectuează controlul financiar preventiv, zilnic, asupra operațiunilor economice și financiare de care este responsabil, privind legalitatea și eficiența acestora, conform documentelor primare inițiate de către subdiviziunile BNM și actelor normative interne și externe în vigoare, care reglementează principiile metodologice ale evidenței contabile și controlului financiar intern. verifică și asigură legalitatea înregistrărilor contabile privind operațiunile de achiziționare a bunurilor, de executare a lucrărilor și prestare servicii. verifică și asigură legalitatea mișcării activelor - înregistrarea în curs de execuție a imobilizărilor, darea în exploatare și modernizarea imobilizărilor corporale și necorporale, amortizarea acestora, darea în exploatare a OMVSD; precum și casarea acestora. verifică și asigură legalitatea reflectării cheltuielilor cu materialele consumabile - eliberarea bunurilor materiale din stoc în gestiune/la cheltuieli, conform normelor aprobate și la necesitate. verifică și asigură controlul financiar intern adecvat în domeniul cheltuielilor operaționale, veniturilor operaționale, de gestionare a rezervelor valutare (altele decât cheltuielile monetar- valutare), diverse calcule conform legislației (TVA, impozit pe venit, taxe și proceduri vamale, etc.). elaborează/modifică/completează/avizează actele normative interne, externe și alte documente aferente activității secției; face recomandări, vine cu idei despre îmbunătățirea proceselor de activitate. corespondența cu subdiviziunile BNM, precum și cu alte persoane fizice și juridice în aspecte ce țin de activitatea secției. îndeplinește alte sarcini la solicitarea conducerii subdiviziunii. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor : 18 decembrie 2026 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea cu privire la Banca Națională a Moldovei nr.548-XIII din 21.07.1995 cu modificările și completările ulterioare (republicată în Monitorul Oficial al Republicii Moldova, nr.297-300, art.544 din 30.10.2015). Legea contabilității și raportării financiare nr. 287 din 15.12.2017. Legea privind achizițiile publice nr.131 din 03.07.2015. HG nr.870/2022 pentru aprobarea Regulamentului cu privire la achizițiile publice de valoare mică. HG nr. 10/2012 pentru aprobarea Regulamentului cu privire la delegarea salariaților entităților din RM. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: 1. CV-ul actualizat; 2. copia actului de identitate; 3. copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii",
+      "deadline_hints": [],
+      "details_text": "Helvetas is an organization specialized in development cooperation and humanitarian response, anchored in Switzerland. Our vision is a just world in which all people determine the course of their lives in dignity and security, using environmental resources in a sustainable manner. We welcome applications from motivated individuals for the following position, based in one of our Eastern Europe country offices (Albania, Kosovo or Moldova). The expected starting date is February 2027 or upon agreement. Donor Services Administrator (F/M/d) 100% Helvetas Swiss Intercooperation (Albania, Kosovo, Moldova) The Donor Services Administrator provides reliable, donor-centred and accurate administrative support to the Head Office Donor Services team. The role handles donor enquiries in Standard German and Italian, processes donation transactions, and maintains high-quality donor and address data in the CRM system. Based in one of the abovementioned Eastern Europe country offices (Albania, Kosovo, or Moldova), the position is functionally integrated into the Head Office Marketing and Fundraising department and works in line with Head Office processes, service standards and data-protection requirements. Main Tasks Handle written donor enquiries from throughout Switzerland in Standard German and Italian, and provide telephone support in Italian for donors and supporters in Ticino. Provide clear information on donation options, memberships, sponsorships, projects, humanitarian aid activities and data protection. Handle complaints professionally, apply agreed corrective measures, and support donor retention and the resumption of giving where appropriate. Administer new memberships and sponsorships, as well as changes, cancellations and complex cases in coordination with relevant Head Office units. Import, verify and process donation transactions, including reallocations, corrections, cancellations and manually recorded transactions where required. Create and send invoices, donation acknowledgements and tax certificates, and correct or reissue related documentation. Create, update, block, merge and, where authorized, delete contact and debtor records; process address changes, returned mail and other donor-data amendments. Perform regular data-quality checks, resolve discrepancies, identify duplicate records and contribute to improving and documenting donor-service and CRM procedures. Use approved digital and AI-supported tools while ensuring compliance with confidentiality, data-protection and information-security requirements. YOUR QUALIFICATIONS Completed vocational training in business administration, office administration or an equivalent qualification. Typically 3-5 years of relevant professional experience in customer service, commercial administration, sales, retail, donor services or a comparable service environment. Experience in handling enquiries, complaints and challenging conversations professionally, with strong customer and service orientation. Demonstrated ability to process transactions and maintain accurate records with a high level of data quality, discretion and attention to detail. Excellent spoken and written Standard German and very good spoken and written Italian ; good working knowledge of English for internal collaboration. Understanding of Swiss German or knowledge of French would be an asset. Proficient use of Microsoft 365 and good user-level knowledge of CRM systems and databases; experience with payment, accounting, donor-management or fundraising systems would be an advantage. Ability to organize work independently, manage recurring deadlines, resolve routine discrepancies and escalate non-standard cases appropriately. A friendly, reliable and professional manner, strong teamwork skills, resilience, flexibility and a pragmatic, solution-focused approach. Interest in development policy issues and identification with the values of Helvetas. Experience in fundraising, a non-profit organization or an international and geographically dispersed team would be an asset. We Offer You An impactful service-oriented role in a professional, international and collaborative team, supporting Helvetas donors and fundraising activities in Switzerland. We offer attractive working conditions, benefits, flexible work arrangements and an employment contract in line with Helvetas HR policies. The position is open to candidates who are legally entitled to live and work in the country of employment (Albania, Kosovo, Moldova). We look forward to receiving your complete application, including a motivation letter, CV and relevant certificates, at applications@helvetas.org by December 14, 2026 , with the subject line 'Donor Services Administrator'. Only shortlisted candidates will be contacted. * Helvetas may work with an external recruitment partner to support selected stages of the recruitment process, including application screening.",
       "details_error": null
     }
   ]
