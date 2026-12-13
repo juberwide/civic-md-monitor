@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-13T07:23:59+00:00",
-  "run_at_local": "2026-12-13 09:23 (Chișinău)",
+  "run_at": "2026-12-13T19:56:01+00:00",
+  "run_at_local": "2026-12-13 21:56 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -16,13 +16,13 @@
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 2,
-      "posts_seen": 40,
+      "pages_read": 1,
+      "posts_seen": 20,
       "newest_date": "2026-12-12",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     },
     "instruiri": {
       "label": "Instruiri",
@@ -32,7 +32,7 @@
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 3
+      "new_posts": 1
     }
   },
   "matches": []
