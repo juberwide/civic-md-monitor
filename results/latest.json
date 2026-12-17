@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-17T07:24:03+00:00",
-  "run_at_local": "2026-12-17 09:24 (Chișinău)",
+  "run_at": "2026-12-17T11:41:05+00:00",
+  "run_at_local": "2026-12-17 13:41 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -8,17 +8,17 @@
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 2
+      "new_posts": 6
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "stale": false,
       "error": null,
       "diagnostic": null,
@@ -37,48 +37,50 @@
   },
   "matches": [
     {
-      "id": 92577,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "Project Component Manager (NPSA-9) - UNDP Moldova",
-      "url": "https://civic.md/anunturi/angajare/92577-project-component-manager-npsa-9-undp-moldova.html",
-      "date": "2026-12-16",
-      "summary": "UNDP Moldova caută Project Component Manager pentru implementarea reformei administrației publice și consolidarea capacităților locale în cadrul proiectulu",
-      "tags": [
-        "Angajări",
-        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "AI",
-        "digital transformation"
-      ],
-      "deadline_hints": [
-        "deadline/termenul limita: 29 decembrie 2026 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description bac"
-      ],
-      "details_text": "Project Component Manager (NPSA-9) – “Resilient Communities through Women Empowerment, Phase II” Project Deadline/Termenul limită: 29 decembrie 2026 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Background UNDP is committed to achieving workforce diversity in terms of gender, nationality, and culture. Individuals from minority groups, indigenous groups and persons with disabilities are equally encouraged to apply. All applications will be treated with the strictest confidence. UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. UNDP is the leading United Nations organization in fighting to end the injustice of poverty, inequality, and climate change. Working with our broad network of experts and partners in 170 countries, we help nations to build integrated, lasting solutions for people and planet. During July 2024 - July 2028, UNDP is implementing the project \"Resilient Communities through Women Empowerment, Phase II\", funded by Sweden and Norway. The project aims to enhance gender-responsive climate resilience in Moldova by integrating gender considerations into climate policies, empowering women leaders and promoting climate-smart solutions. It aligns with national priorities, including the Moldova 2030 National Development Strategy and the Government Programme on Gender Equality (2023-2027), and contributes to energy-related objectives, environmental protection and sustainable local development. At the same time, the project contributes to the implementation of the Public Administration Reform Strategy 2023-2030 (PARS), particularly the consolidation of local public authorities. Territorial-administrative fragmentation remains a structural challenge affecting the capacity of local governments to plan and implement sustainable policies, manage resources and deliver accessible and quality public services. Strengthening institutional scale, fiscal sustainability and governance capacities is therefore essential for resilient and inclusive local development. The project is structured around four outcomes: Outcome 1: Strengthening the capacities of national and local authorities to advance gender-responsive climate action, institutional development and integrated public service delivery. Outcome 2: Expanding women's leadership in climate action through capacity-building and leadership development programmes. Outcome 3: Supporting and replicating women-led climate-smart solutions across target communities, promoting sustainable economic opportunities. Outcome 4: Enhancing societal awareness of gender-sensitive climate resilience through outreach and knowledge management. Under Outcome 1, the project supports the implementation of Moldova’s local public administration reform through technical assistance, policy and institutional support, and capacity development. Interventions focus on facilitating territorial and institutional transformation, strengthening the legal, regulatory and operational frameworks for local governance, and supporting the modernization of local public administration. This includes assistance to national and local authorities in managing reform processes, strengthening institutional capacities, improving administrative procedures and promoting more efficient, inclusive, gender-responsive and accessible public services. The project also supports capacity development for local government personnel, the introduction of digital solutions and the use of data and analytical tools to facilitate reform implementation, coordination and monitoring, in close cooperation with relevant national and local institutions. Through these interventions, the project contributes to strengthening the institutional and operational capacities of local public authorities, promoting more efficient, resilient, inclusive and accountable local governance. Local Public Administration Reform (LPAR), including territorial-administrative consolidation, is a central component of PARS 2023-2030 and an important element of Moldova's EU accession agenda. The reform aims to address territorial fragmentation, strengthen the administrative and financial capacities of local authorities, and improve the accessibility, quality and efficiency of public services. Its implementation requires coordinated institutional, regulatory, operational and capacity development measures to ensure an effective transition towards more capable and sustainable local administrations. Over the past two years, UNDP has supported the voluntary amalgamation process through technical, fiscal, institutional and legal assistance to central and local authorities. This engagement has generated practical experience and analytical evidence on territorial consolidation, transition arrangements, institutional restructuring and service delivery. As the Government advances the broader reform agenda, continued support is needed to ensure coherence between the evolving policy framework and its implementation at national and local levels. The project also supports efforts to address the operational and institutional requirements of local public administration reform, with a focus on ensuring the continuity, accessibility and quality of public services throughout the transition. This includes supporting the establishment and operationalization of Centres for Unified Services Provision (CUPS), strengthening the institutional capacities of local authorities, modernizing administrative processes and improving mechanisms for coordinating and monitoring reform implementation. Particular attention is given to ensuring that the transition is inclusive and responsive to the needs of women, older persons, persons with disabilities and other vulnerable groups. The implementation of these interventions requires coordinated technical assistance,",
-      "details_error": null
-    },
-    {
-      "id": 92584,
-      "section": "instruiri",
-      "section_label": "Instruiri",
-      "title": "Workshop gratuit „Mai are rost să înveți programare?”",
-      "url": "https://civic.md/anunturi/instruiri/92584-workshop-gratuit-mai-are-rost-sa-inveti-programare.html",
+      "id": 92597,
+      "section": "achizitii",
+      "section_label": "Achiziții",
+      "title": "RFQ-2026-081-01: Fablab Equipment, Technical University of Moldova",
+      "url": "https://civic.md/anunturi/achizitii/92597-rfq-2026-081-01-fablab-equipment-technical-university-of-moldova-2.html",
       "date": "2026-12-17",
-      "summary": "Workshop gratuit la Chișinău despre impactul inteligenței artificiale asupra programării, carierei IT și antreprenoriatului pentru tineri și specialiști.",
+      "summary": "Programul Innovate Moldova susține dezvoltarea digitală și infrastructura tehnică a Fablab la Universitatea Tehnică a Moldovei.",
       "tags": [
-        "Centrul Municipal de Învățare și Educație a Adulților din Chișinău",
+        "Fundația pentru Dezvoltare",
         "IT, digitalizare și securitate cibernetică",
-        "Instruiri"
+        "Tendere, Achiziție bunuri, Contractare Servicii"
       ],
       "strength": "AI",
       "matched_words": [
-        "digitaliz",
-        "inteligenței artificiale"
+        "digitaliz"
       ],
-      "deadline_hints": [],
-      "details_text": "Mai are rost să înveți programare dacă AI-ul scrie deja cod? CMIEA invită tinerii de 16 ani și peste, interesați de o carieră în IT, și specialiștii din domeniu la un workshop interactiv despre cum schimbă inteligența artificială dezvoltarea aplicațiilor, antreprenoriatul și competențele de care vor avea nevoie viitorii programatori. Marți, 22 decembrie 2026 15:00–16:30 CMIEA, str. Matei Basarab 14, Chișinău Înregistrare https://forms.gle/vG4fqsRsmfYEgSUj6 Mihaela Alcaz va împărtăși din experiența sa la MakeIT – Digital Agency. Va prezenta proiecte reale, provocări din dezvoltarea produselor digitale și exemple de utilizare a inteligenței artificiale în programare și în managementul proiectelor. Veți putea discuta direct cu fondatorii și dezvoltatorii Notiqo.io , un startup educațional creat în Republica Moldova. Platforma folosește inteligența artificială pentru a evalua răspunsurile la testele de pregătire pentru BAC și este utilizată de peste 4.500 de elevi. Ce vom discuta împreună? Ce merită să înveți când AI-ul poate genera cod? Cum folosesc echipele IT inteligența artificială în proiecte reale? Ce oportunități de carieră și antreprenoriat se deschid pentru tineri? Veniți cu întrebările voastre! Vă așteptăm la o discuție deschisă cu oameni care construiesc produse digitale în Republica Moldova.",
+      "deadline_hints": [
+        "deadline and protocol: offers must be received no later than 17"
+      ],
+      "details_text": "The Innovate Moldova Programme supports key digital development efforts in partnership with the Government of the Republic of Moldova, including the development of an innovation park and digital public services. The program supports workforce development, EU market integration, and enhancing competitiveness in key growth sectors: information and communication technology (ICT), the digital economy, the startup ecosystem, creative industries, and the light manufacturing industry. The procurement under the Innovate Moldova Programme will be implemented as an in-kind contribution under the Fablab’s Grant Agreement STD-015. This acquisition is carried out in accordance with the terms and conditions of the Grant Agreement and supports the strengthening of Fablab’s technical and training infrastructure. The equipment will enhance practical learning, prototyping capabilities, and service delivery, contributing to sustainable impact and alignment with the Programme’s objectives. Questions: Questions regarding the technical or administrative requirements of this RFQ may be submitted no later than 17.00 local Chisinau time on December 18, 2026, by email to procurement@innovate.md . Only the written answers issued by FAM will be considered official and carry weight in the RFQ process and subsequent evaluation. Any verbal information received from FAM employees, or any other entity should not be considered as an official response to any questions regarding this RFQ. Offer Deadline and Protocol: Offers must be received no later than 17.00 local Chisinau time on December 23, 2026, by email at procurement@innovate.md . Please reference the RFQ number in any response to this RFQ. Offers received after the specified time and date will be considered late and will be considered only at the discretion of FAM. Please access the RFQ-2026-081-01 and Technical Specifications at the following link: https://drive.google.com/drive/folders/1SQuwGZANKxRh3CY356SHus0rxJoUP2Ra?usp=sharing",
+      "details_error": null
+    },
+    {
+      "id": 92589,
+      "section": "achizitii",
+      "section_label": "Achiziții",
+      "title": "Consultanță tehnică: baterii pentru sisteme de producere regenerabilă",
+      "url": "https://civic.md/anunturi/achizitii/92589-consultanta-tehnica-baterii-pentru-sisteme-de-producere-regenerabila.html",
+      "date": "2026-12-17",
+      "summary": "Consultanță tehnică pentru baterii în sisteme fotovoltaice, asigurând servicii esențiale în instituții publice din Moldova.",
+      "tags": [
+        "Consultanță și expertiză",
+        "Solidarity Fund PL",
+        "Tendere, Achiziție bunuri, Contractare Servicii"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "competențe digital"
+      ],
+      "deadline_hints": [
+        "termenul limita de depunere a dosarelor: 28",
+        "termenul limita nu sunt evaluate"
+      ],
+      "details_text": "În cadrul proiectului EU4MR II, finanțat de Uniunea Europeană prin intermediul Foreign Policy Instruments și implementat de Solidarity Fund PL în Moldova, sunt prevăzute investiții în sisteme fotovoltaice (SFV) cu stocarea energiei în baterii pentru 5 instituții medico-sanitare publice și 5 obiective ale entităților publice care administrează infrastructura de apă și canalizare, în vederea asigurării continuității serviciilor esențiale în cazul întreruperilor de energie electrică. Denumirea serviciilor: Consultanță și expertiză tehnică în domeniul energetic: soluții de stocare a energiei electrice în baterii integrate cu sisteme de producere a energiei din surse regenerabile Sarcini și responsabilități ale ofertantului Expertul va analiza și aviza tehnic termenii de referință pentru selectarea beneficiarilor, va contribui la elaborarea cerințelor pentru selectarea companiilor de proiectare și execuție, va evalua ofertele tehnice și documentația de proiectare, va monitoriza lucrările în teren și va participa la verificarea finală și recepția celor 10 obiective. Va elabora fișe de monitorizare, avize consultative și un raport final. Cerințe față de servicii Studii superioare în domeniul energetică, electroenergetică, inginerie energetică sau energie regenerabilă. Minimum 3 ani de experiență profesională în domeniul energetic, inclusiv experiență în proiectarea, evaluarea, instalarea sau monitorizarea SFV și BESS. Minimum 5 proiecte SFV cu stocare în baterii sau sistem hibrid cu stocare, demonstrabile prin portofoliu. Minim 3 ani de experiență în evaluarea proiectelor investiționale în domeniul energetic. Minimum 3 ani de experiență în monitorizarea proiectelor în domeniul energetic care să acopere geografic regiunile de Nord, Centru, Sud, UTA Găgăuzia și mun. Chișinău. Competențe și calificări necesare față de ofertant Experiență demonstrată în implementarea proiectelor de sisteme fotovoltaice, inclusiv cu sisteme de stocare a energiei în baterii. Cunoașterea legislației naționale și a standardelor tehnice aplicabile în domeniul energetic. Cunoștințe privind cerințele tehnice și de siguranță aplicabile, competențe digitale și disponibilitate pentru deplasări în teren. Capacitate de analiză a documentației tehnice și de monitorizare a lucrărilor în teren. Bune abilități de comunicare, analiză și raportare. Cerințele și competențele complete sunt prevăzute în Termenii de referință. Dosarele incomplete sau expediate după termenul limită nu sunt evaluate. Mai multe detalii despre criteriile de evaluare și procedura de aplicare puteți afla accesând Termenii de referință. Termenul limită de depunere a dosarelor: 28.12.2026, ora: 23:59 EET. * Prin depunerea dosarului Ofertantul își exprimă către Solidarity Fund PL în Moldova în mod expres și neechivoc consimțământul să prelucreze datele de caracter personal în scopul realizării achiziției anunțate. Ofertantul are dreptul de a stabili de sine stătător limitele confidențialității datelor furnizate și de a menționa care din documentele anexate la ofertă sunt confidențiale. ** Datele cu caracter personal vor fi prelucrate de Solidarity Fund PL în Moldova în scopul desfășurării procesului de achiziții, în conformitate cu prevederile legislației în vigoare și regulilor interne. Furnizarea datelor cu caracter personal se efectuează în mod voluntar. Refuzul furnizării datelor duce la imposibilitatea încheierii contractului cu Solidarity Fund PL în Moldova. Persoanele fizice au dreptul de a obține informații cu privire la scopul, domeniul de aplicare și modul de prelucrare a datelor cu caracter personal, dreptul de acces la datele sale cu caracter personal, la portabilitatea și rectificarea acestora. Datele cu caracter personal pot fi transmise donatorilor, auditorilor, organelor de stat, inclusiv celor publice de drept, avocaților - în scopul controlului Solidarity Fund PL în Moldova, protecției drepturilor, rezolvării litigiilor. Datele cu caracter personal nu vor fi transmise altor părți terțe fără acordul prealabil al ofertantului. Orice întrebări privind datele cu caracter personal pot fi direcționate către Solidarity Fund PL în Moldova prin poșta electronica info@solidarityfund.md . *** În scopul transparenței procesului de achiziție rezultatele licitației cu informația privind prestatorul selectat (denumirea/numele, prenumele, serviciul prestat, prețul, perioada) vor fi publicate pe pagina web a Solidarity Fund PL în Moldova. Participarea la licitație prin expedierea documentelor semnifică acceptarea publicării rezultatelor apelului de achiziție, cu excepția informațiilor marcate drept confidențiale. **** Solidarity Fund PL în Moldova își rezervă dreptul să anuleze procesul de achiziție în orice moment fără careva obligații față de ofertanți și asigură că documentele ce conțin date cu caracter personal vor fi nimicite sau anonimizate sau criptate în conformitate cu prevederile interne. ***** Solidarity Fund PL în Moldova asigură cele mai înalte standarde de conduită și acționează în conformitate cu legea, regulamentele interne, politicile privind semnalarea abuzurilor și gestionarea rapoartelor și privind combaterea hărțuirii și discriminării. Dacă observați orice activitate sau situație alarmantă care poate indica nereguli, practici etice necorespunzătoare sau alte comportamente neetice, accesați informația aici pentru a face cunoștință despre cu puteți raporta despre acestea.",
       "details_error": null
     }
   ]
