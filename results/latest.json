@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-16T01:11:17+00:00",
-  "run_at_local": "2026-12-16 03:11 (Chișinău)",
+  "run_at": "2026-12-17T07:24:03+00:00",
+  "run_at_local": "2026-12-17 09:24 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -8,55 +8,77 @@
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-16",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 6
+      "new_posts": 2
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-16",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 3
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
       "posts_seen": 18,
-      "newest_date": "2026-12-13",
+      "newest_date": "2026-12-17",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 1
     }
   },
   "matches": [
     {
-      "id": 92568,
+      "id": 92577,
       "section": "angajare",
       "section_label": "Angajări",
-      "title": "BNM angajează expert principal în colectare și procesare date – AN-18-01-531-GSB",
-      "url": "https://civic.md/anunturi/angajare/92568-bnm-angajeaza-expert-principal-in-colectare-si-procesare-date-an-18-01-531-gsb.html",
-      "date": "2026-12-15",
-      "summary": "BNM angajează expert principal pentru colectarea și procesarea datelor financiare, oferind un mediu modern și dezvoltare profesională.",
+      "title": "Project Component Manager (NPSA-9) - UNDP Moldova",
+      "url": "https://civic.md/anunturi/angajare/92577-project-component-manager-npsa-9-undp-moldova.html",
+      "date": "2026-12-16",
+      "summary": "UNDP Moldova caută Project Component Manager pentru implementarea reformei administrației publice și consolidarea capacităților locale în cadrul proiectulu",
       "tags": [
         "Angajări",
-        "Banca Nationala a Moldovei (BNM)"
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "digitaliz"
+        "AI",
+        "digital transformation"
       ],
       "deadline_hints": [
-        "termenul pentru depunerea cv-urilor este : 6 ianuarie 2027 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la con",
-        "termenul si conform procedurilor stabilite, raportul 1bp receptionat de la bancile licentiate si/sau raportul 2bp de la bnm; efectueaza controlul co"
+        "deadline/termenul limita: 29 decembrie 2026 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description bac"
       ],
-      "details_text": "Obiectivele postului : Postul vacant face parte din Departamentul Statistică și date, Direcția Colectare și procesare date, obiectivul este procesarea și verificarea Raportului privind operațiunile bancare prezentat de băncile licențiate și BNM și Raportului privind conturile rezidenților deschise în străinătate, prezentat de persoanele fizice și juridice rezidente. Scopul sau atribuțiile direcției : Gestionarea procesului de raportare la BNM, colectarea și procesarea datelor precum și dezvoltarea continuă a sistemelor de raportare și a cadrului normativ aferente domeniului de raportare. Principalele atribuții ale postului : Asigură prelucrarea și încărcarea în soluția informațională aferente, în termenul și conform procedurilor stabilite, raportul 1BP recepționat de la băncile licențiate și/sau raportul 2BP de la BNM; Efectuează controlul corectitudinii codificării operațiunilor bancare internaționale; Înaintează propuneri privind actualizarea cadrului normativ și metodologic aferent completării și prezentării Raportul privind operațiunile internaționale; Elaborează procedurile de control și validare, în vederea asigurării calității datelor raportate; Asigură suportul necesar băncilor licențiate în procesul de raportare, inclusiv prin participarea la instruirea responsabililor din cadrul băncilor licențiate. Cerințe obligatorii : Studii superioare în domeniul statistic, economic, financiar sau tehnologii informaționale; Experiența profesională de minim 1 an, în domeniulstatistic,economic, financiar sau tehnologii informaționale; Cunoștințe de operare a calculatorului la nivel de utilizator avansat, în special a aplicațiilor MS Office; Vorbitor fluent al limbii române și cunoașterea limbii engleze (nivel A2); Competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare și dezvoltare continuă; Abilități de comunicare verbală și în scris, capacitate de analiză și sinteză a informației, capacitate de însușire rapidă a metodelor noi de lucru, bine organizat. Cerințe suplimentare ce vor constitui un avantaj : Cunoștințe aferente gestionării bazelor de date și interogării bazelor de date prin limbajele de interogare a datelor, în special SQL; Prevederile cadrului normativ în vigoare aplicabil procesului de raportare către BNM, în special: Regulamentul cu privire la raportarea informației aferente Balanței de plăți, aprobat prin HCA al BNM nr. 61/1997 și Regulamentul privind conturile rezidenților în străinătate aprobat prin HCA al BNM nr.216/2015; Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor este : 6 ianuarie 2027 Recomandăm insistent să consultați bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr. 548/1995 cu privire la Banca Națională a Moldovei; Regulamentul cu privire la raportarea informației aferente Balanței de plăți , aprobat prin HCA al BNM nr. 61/1997; Regulamentul privind conturile rezidenților în străinătate aprobat prin HCA al BNM nr.216/2015. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
+      "details_text": "Project Component Manager (NPSA-9) – “Resilient Communities through Women Empowerment, Phase II” Project Deadline/Termenul limită: 29 decembrie 2026 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Background UNDP is committed to achieving workforce diversity in terms of gender, nationality, and culture. Individuals from minority groups, indigenous groups and persons with disabilities are equally encouraged to apply. All applications will be treated with the strictest confidence. UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. UNDP is the leading United Nations organization in fighting to end the injustice of poverty, inequality, and climate change. Working with our broad network of experts and partners in 170 countries, we help nations to build integrated, lasting solutions for people and planet. During July 2024 - July 2028, UNDP is implementing the project \"Resilient Communities through Women Empowerment, Phase II\", funded by Sweden and Norway. The project aims to enhance gender-responsive climate resilience in Moldova by integrating gender considerations into climate policies, empowering women leaders and promoting climate-smart solutions. It aligns with national priorities, including the Moldova 2030 National Development Strategy and the Government Programme on Gender Equality (2023-2027), and contributes to energy-related objectives, environmental protection and sustainable local development. At the same time, the project contributes to the implementation of the Public Administration Reform Strategy 2023-2030 (PARS), particularly the consolidation of local public authorities. Territorial-administrative fragmentation remains a structural challenge affecting the capacity of local governments to plan and implement sustainable policies, manage resources and deliver accessible and quality public services. Strengthening institutional scale, fiscal sustainability and governance capacities is therefore essential for resilient and inclusive local development. The project is structured around four outcomes: Outcome 1: Strengthening the capacities of national and local authorities to advance gender-responsive climate action, institutional development and integrated public service delivery. Outcome 2: Expanding women's leadership in climate action through capacity-building and leadership development programmes. Outcome 3: Supporting and replicating women-led climate-smart solutions across target communities, promoting sustainable economic opportunities. Outcome 4: Enhancing societal awareness of gender-sensitive climate resilience through outreach and knowledge management. Under Outcome 1, the project supports the implementation of Moldova’s local public administration reform through technical assistance, policy and institutional support, and capacity development. Interventions focus on facilitating territorial and institutional transformation, strengthening the legal, regulatory and operational frameworks for local governance, and supporting the modernization of local public administration. This includes assistance to national and local authorities in managing reform processes, strengthening institutional capacities, improving administrative procedures and promoting more efficient, inclusive, gender-responsive and accessible public services. The project also supports capacity development for local government personnel, the introduction of digital solutions and the use of data and analytical tools to facilitate reform implementation, coordination and monitoring, in close cooperation with relevant national and local institutions. Through these interventions, the project contributes to strengthening the institutional and operational capacities of local public authorities, promoting more efficient, resilient, inclusive and accountable local governance. Local Public Administration Reform (LPAR), including territorial-administrative consolidation, is a central component of PARS 2023-2030 and an important element of Moldova's EU accession agenda. The reform aims to address territorial fragmentation, strengthen the administrative and financial capacities of local authorities, and improve the accessibility, quality and efficiency of public services. Its implementation requires coordinated institutional, regulatory, operational and capacity development measures to ensure an effective transition towards more capable and sustainable local administrations. Over the past two years, UNDP has supported the voluntary amalgamation process through technical, fiscal, institutional and legal assistance to central and local authorities. This engagement has generated practical experience and analytical evidence on territorial consolidation, transition arrangements, institutional restructuring and service delivery. As the Government advances the broader reform agenda, continued support is needed to ensure coherence between the evolving policy framework and its implementation at national and local levels. The project also supports efforts to address the operational and institutional requirements of local public administration reform, with a focus on ensuring the continuity, accessibility and quality of public services throughout the transition. This includes supporting the establishment and operationalization of Centres for Unified Services Provision (CUPS), strengthening the institutional capacities of local authorities, modernizing administrative processes and improving mechanisms for coordinating and monitoring reform implementation. Particular attention is given to ensuring that the transition is inclusive and responsive to the needs of women, older persons, persons with disabilities and other vulnerable groups. The implementation of these interventions requires coordinated technical assistance,",
+      "details_error": null
+    },
+    {
+      "id": 92584,
+      "section": "instruiri",
+      "section_label": "Instruiri",
+      "title": "Workshop gratuit „Mai are rost să înveți programare?”",
+      "url": "https://civic.md/anunturi/instruiri/92584-workshop-gratuit-mai-are-rost-sa-inveti-programare.html",
+      "date": "2026-12-17",
+      "summary": "Workshop gratuit la Chișinău despre impactul inteligenței artificiale asupra programării, carierei IT și antreprenoriatului pentru tineri și specialiști.",
+      "tags": [
+        "Centrul Municipal de Învățare și Educație a Adulților din Chișinău",
+        "IT, digitalizare și securitate cibernetică",
+        "Instruiri"
+      ],
+      "strength": "AI",
+      "matched_words": [
+        "digitaliz",
+        "inteligenței artificiale"
+      ],
+      "deadline_hints": [],
+      "details_text": "Mai are rost să înveți programare dacă AI-ul scrie deja cod? CMIEA invită tinerii de 16 ani și peste, interesați de o carieră în IT, și specialiștii din domeniu la un workshop interactiv despre cum schimbă inteligența artificială dezvoltarea aplicațiilor, antreprenoriatul și competențele de care vor avea nevoie viitorii programatori. Marți, 22 decembrie 2026 15:00–16:30 CMIEA, str. Matei Basarab 14, Chișinău Înregistrare https://forms.gle/vG4fqsRsmfYEgSUj6 Mihaela Alcaz va împărtăși din experiența sa la MakeIT – Digital Agency. Va prezenta proiecte reale, provocări din dezvoltarea produselor digitale și exemple de utilizare a inteligenței artificiale în programare și în managementul proiectelor. Veți putea discuta direct cu fondatorii și dezvoltatorii Notiqo.io , un startup educațional creat în Republica Moldova. Platforma folosește inteligența artificială pentru a evalua răspunsurile la testele de pregătire pentru BAC și este utilizată de peste 4.500 de elevi. Ce vom discuta împreună? Ce merită să înveți când AI-ul poate genera cod? Cum folosesc echipele IT inteligența artificială în proiecte reale? Ce oportunități de carieră și antreprenoriat se deschid pentru tineri? Veniți cu întrebările voastre! Vă așteptăm la o discuție deschisă cu oameni care construiesc produse digitale în Republica Moldova.",
       "details_error": null
     }
   ]
