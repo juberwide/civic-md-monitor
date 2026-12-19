@@ -1,23 +1,28 @@
-# civic.md check — 2026-12-17 13:41 (Chișinău)
+# civic.md check — 2026-12-19 09:24 (Chișinău)
 
 **Status:** ok
 
-- Achiziții: 40 posts read, 6 new, newest 2026-12-17
-- Angajări: 40 posts read, 3 new, newest 2026-12-17
-- Instruiri: 18 posts read, 1 new, newest 2026-12-17
+- Achiziții: 40 posts read, 16 new, newest 2026-12-18
+- Angajări: 40 posts read, 10 new, newest 2026-12-18
+- Instruiri: 15 posts read, 0 new, newest 2026-12-17
 
-## Matches (2)
+## Matches (3)
 
-### [RFQ-2026-081-01: Fablab Equipment, Technical University of Moldova](https://civic.md/anunturi/achizitii/92597-rfq-2026-081-01-fablab-equipment-technical-university-of-moldova-2.html)
-Achiziții · 2026-12-17 · match: AI (digitaliz)
+### [Societatea de Cruce Roșie din Moldova angajează Coordonator/oare Mobilizare Resurse și Parteneriate Strategice](https://civic.md/anunturi/angajare/92623-societatea-de-cruce-rosie-din-moldova-angajeaza-coordonator-oare-mobilizare-resurse-si-parteneriate-strategice-2.html)
+Angajări · 2026-12-18 · match: AI (in full text) (instrumentelor digital)
 
-Programul Innovate Moldova susține dezvoltarea digitală și infrastructura tehnică a Fablab la Universitatea Tehnică a Moldovei.
+Societatea de Cruce Roșie din Moldova angajează Coordonator Mobilizare Resurse și Parteneriate Strategice pentru dezvoltarea sustenabilității financiare.
 
-Deadline hints: deadline and protocol: offers must be received no later than 17
+Deadline hints: pana la data de 30 decembrie 2026 , la adresa hr@redcross
 
-### [Consultanță tehnică: baterii pentru sisteme de producere regenerabilă](https://civic.md/anunturi/achizitii/92589-consultanta-tehnica-baterii-pentru-sisteme-de-producere-regenerabila.html)
-Achiziții · 2026-12-17 · match: AI (in full text) (competențe digital)
+### [GIZ - Regional Advisor on Local Self-Government Reform (North)](https://civic.md/anunturi/angajare/92607-giz-regional-advisor-on-local-self-government-reform-north-3.html)
+Angajări · 2026-12-18 · match: AI (in full text) (digital literacy)
 
-Consultanță tehnică pentru baterii în sisteme fotovoltaice, asigurând servicii esențiale în instituții publice din Moldova.
+GIZ cauta consilier regional pentru reforma administratiei locale in Regiunea Nord, Moldova, sprijinind planificarea si implementarea reformelor locale.
 
-Deadline hints: termenul limita de depunere a dosarelor: 28 | termenul limita nu sunt evaluate
+Deadline hints: deadline will not be considered
+
+### [National Expert on Gender-Responsive and Sustainable Financial Products for Savings and Credit Associations](https://civic.md/anunturi/angajare/92598-national-expert-on-gender-responsive-sustainable-financial-products.html)
+Angajări · 2026-12-17 · match: AI (in full text) (digitaliz)
+
+Consultant national în Chișinău dezvoltă produse financiare sustenabile și adaptate genului pentru asociațiile de economii și împrumut din Moldova.
