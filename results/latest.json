@@ -1,18 +1,18 @@
 {
-  "run_at": "2026-12-21T07:23:57+00:00",
-  "run_at_local": "2026-12-21 09:23 (Chișinău)",
+  "run_at": "2026-12-21T12:58:38+00:00",
+  "run_at_local": "2026-12-21 14:58 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-19",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-21",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 8
     },
     "angajare": {
       "label": "Angajări",
@@ -22,7 +22,7 @@
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 2
+      "new_posts": 1
     },
     "instruiri": {
       "label": "Instruiri",
@@ -35,5 +35,31 @@
       "new_posts": 0
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": 92637,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "Event Manager / Project Coordinator",
+      "url": "https://civic.md/anunturi/angajare/92637-event-manager-project-coordinator.html",
+      "date": "2026-12-21",
+      "summary": "Cautăm Event Manager / Project Coordinator cu experiență pentru organizarea evenimentelor Startup Moldova, coordonare proiecte și colaborare internațională",
+      "tags": [
+        "Angajări",
+        "Catering și organizare de evenimente",
+        "Fundația Startup Moldova"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "Inteligență artificială",
+        "inteligența artificială"
+      ],
+      "deadline_hints": [
+        "pana la 31 decembrie cu subiectul „event manager / project coordinator”",
+        "pana la discutiile de dupa eveniment"
+      ],
+      "details_text": "Chișinău • FULL TIME Cum faci ca o întâlnire între un fondator și un investitor să merite timpul amândurora? La Startup Moldova , vei putea pune în practică ideile tale, de la primele invitații până la discuțiile de după eveniment. Ce vei face:  Vei organiza ateliere, întâlniri cu investitori și evenimente internaționale, inclusiv Startup Moldova Summit.  Vei coordona proiecte pentru startup-uri, vei urmări termenele și bugetele și vei pregăti rapoarte pentru parteneri și finanțatori.  Vei lucra cu fondatori, mentori și speakeri, vei negocia cu furnizorii și vei coordona logistica evenimentelor și a vizitelor de studiu în străinătate.  Vei afla ce le-a fost util participanților și vei propune îmbunătățiri pentru edițiile următoare. Ce căutăm la tine:  Ai minimum 1 an de experiență în organizarea evenimentelor, în coordonarea proiectelor sau în ambele domenii.  Îți plac tehnologiile și folosești activ instrumente de inteligență artificială în munca de zi cu zi.  Îți organizezi singur activitatea, poți urmări mai multe proiecte în paralel și găsești soluții când planurile se schimbă.  Comunici fluent în română și engleză, atât oral, cât și în scris. Experiența în comunitatea de startup-uri sau în proiecte cu finanțare internațională constituie un avantaj. Ce îți oferim: Vei lucra într-o echipă mică, cu libertatea de a propune și implementa idei. Vei cunoaște antreprenori și investitori din alte țări și vei avea oportunități de dezvoltare profesională și de deplasări internaționale. Remunerarea depinde de experiența și competențele tale. Cum aplici: Trimite CV-ul la HR@startupmoldova.digital până la 31 decembrie cu subiectul „Event Manager / Project Coordinator”. În locul unei scrisori de motivare, răspunde pe scurt la două întrebări pe email. 1. What’s your super power si de ce? 2. De ce ai vreai sa fii in echipa noastra?",
+      "details_error": null
+    }
+  ]
 }
