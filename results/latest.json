@@ -1,28 +1,28 @@
 {
-  "run_at": "2026-12-19T10:46:16+00:00",
-  "run_at_local": "2026-12-19 12:46 (Chișinău)",
+  "run_at": "2026-12-21T07:23:57+00:00",
+  "run_at_local": "2026-12-21 09:23 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 2,
-      "posts_seen": 40,
+      "pages_read": 1,
+      "posts_seen": 20,
       "newest_date": "2026-12-19",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-18",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-21",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 2
     },
     "instruiri": {
       "label": "Instruiri",
@@ -35,31 +35,5 @@
       "new_posts": 0
     }
   },
-  "matches": [
-    {
-      "id": 92628,
-      "section": "achizitii",
-      "section_label": "Achiziții",
-      "title": "Call: Mid-term assessment of the implementation of the A.K.C.E.S.S.",
-      "url": "https://civic.md/anunturi/achizitii/92628-call-mid-term-assessment-of-the-implementation-of-the-a-k-c-e-s-s.html",
-      "date": "2026-12-19",
-      "summary": "Evaluarea la mijloc de termen a proiectului A.K.C.E.S.S. privind accesul la educație și servicii pentru copii în zone rurale din Moldova.",
-      "tags": [
-        "Fundația de Binefacere Caritas Moldova",
-        "Tendere, Achiziție bunuri, Contractare Servicii"
-      ],
-      "strength": "AI (in full text)",
-      "matched_words": [
-        "AI",
-        "artificial intelligence"
-      ],
-      "deadline_hints": [
-        "deadline for clarification questions (by email) 28 december 2026 answers sent to all applicants 30 december 2026 deadline for submission of proposal",
-        "submission of the draft report; 40% on acceptance of the final report",
-        "submission: in digital format by email, with the technical and financial proposals as separate files, to procurement@caritas"
-      ],
-      "details_text": "Terms of Reference for the Mid-Term Assessment of the Implementation of the A.K.C.E.S.S. Project (P 8293) 1. Short introduction Title: Mid-term assessment of the implementation of the A.K.C.E.S.S. Project (P 8293), Access to knowledge, care, education, safety and support for children and young people in rural areas of the Republic of Moldova. Client: Caritas Moldova Charitable Foundation, in cooperation with Kindernothilfe e.V. (KNH). The project is funded by the German Federal Ministry for Economic Cooperation and Development (BMZ) and KNH. Caritas Moldova has over 30 years of experience in Moldova and works through its National Office and local teams in Chisinau, Ungheni, Orhei, Singerei, Cahul, Soroca, Stefan Voda, Causeni and the Transnistrian region. The assessment is a joint process: the ToR, the selection of the consultant and the inception report are agreed by Caritas Moldova and KNH. Reason for the assessment: The project has reached its mid-point. Caritas Moldova and KNH need an independent view of what has been achieved so far, whether the approach still fits the needs of children and young people, and what should be adjusted for the remaining implementation period. Project phase: Mid-term (during implementation). The assessment covers one project. Location: Republic of Moldova: five rural project locations (listed in section 5), including one in the Transnistrian region. The headquarters are in Chisinau. Fieldwork takes place on site in the project locations. Timeframe: Contract signature between 5-12 of January 2027, fieldwork on site from 1 of February 2027 to 17 of February 2027, final report by 9 of March 2027 (see section 10). Cross-cutting issues: The assessment must reflect child rights and child participation, safeguarding and child protection, gender equality and inclusion (including children with disabilities and children from vulnerable or marginalized families), localization and the strengthening of local actors. 2. Information on the project Project: A.K.C.E.S.S. (P 8293) is implemented by Caritas Moldova and funded by BMZ and KNH. It covers educational and child protection activities, advocacy and volunteering. Duration: November 2025 to April 2028. The project continues and adapts an existing intervention. Justification: The project responds to the limited access of children and young people in rural areas of Moldova to knowledge, care, education, safety and support. Objectives and strategy: The project facilitate access to quality non-formal education through a summer camp programme to 350 children and supports the academic growth of up to 200 children through after-school programmes. It also builds community engagement by involving facilitators, volunteers and young people, and promotes community-led advocacy for a supportive and inclusive future for children in Moldova. Main components: services and centers, protection and psychosocial support, civic participation and advocacy, capacity-building of partners, volunteering and videoblogging. The results framework is in Annex 1. Context: The project works in rural communities in different regions of Moldova and in the Transnistrian region. Since the launch of the A.K.C.E.S.S. project, the Republic of Moldova has continued to experience significant social, economic and institutional changes, influenced by regional instability, the ongoing war in neighboring Ukraine, energy crises, inflation and the country's accelerated European integration process. The main challenges are in social areas such as poverty, labor migration, demographic decline and inequalities in access to quality education. Lack of social services continue to affect children's well-being and opportunities. In the economic area Moldova has faced economic instability, high energy and food prices, and increased pressure on household budgets. Although economic recovery became visible in 2025, poverty and territorial inequalities remain significant, particularly in rural areas. Target groups: Direct: children aged 7–12, adolescents aged 13–18, parents and caregivers, about 550 beneficiaries in total with different needs and vulnerabilities. Indirect: families, community members, volunteers, facilitators, local authorities and partner organizations. Boundaries of the assessment: The assessment covers the whole project and all outputs from the start date up to the time of data collection. It does not include a financial audit, an assessment of Caritas Moldova as an organization, or an assessment of other Caritas programmes. 3. Objectives and purpose Objectives To give an independent summary assessment of the performance of the project at mid-term. To collect data on the current values of the outcome and output indicators in the log frame and compare them with baseline and targets. To check whether the assumptions made in the project design hold, and to identify factors that threaten the achievement of objectives. To assess how well the project meets the needs of the target groups, including the most marginalized children. To identify unintended effects, positive or negative. To provide practical, prioritized recommendations for the remaining implementation period. Purpose Learning about project approaches and strategies, and improving them. Accountability and transparency towards children, families, partners and KNH. Evidence-based decisions on any adaptation of the workplan, indicators or budget for the remaining period. Expected use of results The findings will be used by Caritas Moldova project and management staff, KNH, BMZ and local partners to adjust implementation. A child-friendly summary will be returned to the children and young people who took part. The log frame with indicators, baseline values and targets are attached as Annex 1. 4. Evaluation questions The questions are grouped by OECD-DAC criteria. Bidders may propose refinements in their technical proposal. The final set is agreed in the inception report. Relevance To what extent do the ",
-      "details_error": null
-    }
-  ]
+  "matches": []
 }
