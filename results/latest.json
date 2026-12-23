@@ -1,35 +1,35 @@
 {
-  "run_at": "2026-12-21T12:58:38+00:00",
-  "run_at_local": "2026-12-21 14:58 (Chișinău)",
+  "run_at": "2026-12-23T07:24:25+00:00",
+  "run_at_local": "2026-12-23 09:24 (Chișinău)",
   "first_run": false,
-  "status": "ok",
+  "status": "partial: Instruiri not read properly",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-22",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 8
+      "new_posts": 11
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-22",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 9
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 15,
-      "newest_date": "2026-12-17",
-      "stale": false,
+      "posts_seen": 13,
+      "newest_date": "2026-12-01",
+      "stale": true,
       "error": null,
       "diagnostic": null,
       "new_posts": 0
@@ -37,28 +37,25 @@
   },
   "matches": [
     {
-      "id": 92637,
+      "id": 92648,
       "section": "angajare",
       "section_label": "Angajări",
-      "title": "Event Manager / Project Coordinator",
-      "url": "https://civic.md/anunturi/angajare/92637-event-manager-project-coordinator.html",
+      "title": "BNM angajează economist/ă principal/ă responsabil/ă de producerea indicatorilor statisticii sectorului extern - AN-18-03-200-PIS",
+      "url": "https://civic.md/anunturi/angajare/92648-bnm-angajeaza-economist-a-principal-a-responsabil-a-de-producerea-indicatorilor-statisticii-sectorului-extern-an-18-03-200-pis-2.html",
       "date": "2026-12-21",
-      "summary": "Cautăm Event Manager / Project Coordinator cu experiență pentru organizarea evenimentelor Startup Moldova, coordonare proiecte și colaborare internațională",
+      "summary": "BNM angajează economist principal pentru producerea indicatorilor statisticii sectorului extern. Experiență în statistică și economie necesară.",
       "tags": [
         "Angajări",
-        "Catering și organizare de evenimente",
-        "Fundația Startup Moldova"
+        "Banca Nationala a Moldovei (BNM)"
       ],
       "strength": "AI (in full text)",
       "matched_words": [
-        "Inteligență artificială",
-        "inteligența artificială"
+        "digitaliz"
       ],
       "deadline_hints": [
-        "pana la 31 decembrie cu subiectul „event manager / project coordinator”",
-        "pana la discutiile de dupa eveniment"
+        "termenul pentru depunerea cv-urilor este : 12 ianuarie 2027 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la co"
       ],
-      "details_text": "Chișinău • FULL TIME Cum faci ca o întâlnire între un fondator și un investitor să merite timpul amândurora? La Startup Moldova , vei putea pune în practică ideile tale, de la primele invitații până la discuțiile de după eveniment. Ce vei face:  Vei organiza ateliere, întâlniri cu investitori și evenimente internaționale, inclusiv Startup Moldova Summit.  Vei coordona proiecte pentru startup-uri, vei urmări termenele și bugetele și vei pregăti rapoarte pentru parteneri și finanțatori.  Vei lucra cu fondatori, mentori și speakeri, vei negocia cu furnizorii și vei coordona logistica evenimentelor și a vizitelor de studiu în străinătate.  Vei afla ce le-a fost util participanților și vei propune îmbunătățiri pentru edițiile următoare. Ce căutăm la tine:  Ai minimum 1 an de experiență în organizarea evenimentelor, în coordonarea proiectelor sau în ambele domenii.  Îți plac tehnologiile și folosești activ instrumente de inteligență artificială în munca de zi cu zi.  Îți organizezi singur activitatea, poți urmări mai multe proiecte în paralel și găsești soluții când planurile se schimbă.  Comunici fluent în română și engleză, atât oral, cât și în scris. Experiența în comunitatea de startup-uri sau în proiecte cu finanțare internațională constituie un avantaj. Ce îți oferim: Vei lucra într-o echipă mică, cu libertatea de a propune și implementa idei. Vei cunoaște antreprenori și investitori din alte țări și vei avea oportunități de dezvoltare profesională și de deplasări internaționale. Remunerarea depinde de experiența și competențele tale. Cum aplici: Trimite CV-ul la HR@startupmoldova.digital până la 31 decembrie cu subiectul „Event Manager / Project Coordinator”. În locul unei scrisori de motivare, răspunde pe scurt la două întrebări pe email. 1. What’s your super power si de ce? 2. De ce ai vreai sa fii in echipa noastra?",
+      "details_text": "Direcția statistica sectorului extern (DSSE), Departamentul Statistică și date este responsabilă de producerea și diseminarea statisticii oficiale aferente sectorului extern, în special balanța de plăți, poziția investițională internațională, datoria externă, statistica comerțului internațional cu servicii; ancheta coordonată a investițiilor directe, în termenii la nivelul de calitate asumați. Obiectivul/scopul postului : Economistul principal al Direcției statistica sectorului extern asigură elaborarea indicatorilor statistici ai sectorului extern aferenți remiterilor personale Principalele atribuții : În conformitate cu procedurile interne de lucru și în termenii stabiliți elaborează indicatorii la articolele în responsabilitate; Asigură controlul calității indicatorilor statistici produși, în conformitate cu cerințele și normele metodologice aplicabile; Furnizează detaliile analitice aferente indicatorilor din aria de responsabilitate, necesare pentru elaborarea materialelor analitice aferente statisticii sectorului extern; Participă în procesul de transpunere a normelor metodologice internaționale și ale UE ce țin de domeniul de responsabilitate; Actualizează, sau după caz elaborează, procedurile și îndrumările interne detaliate aferente metodologiei de calcula/estimare a indicatorilor din aria de responsabilitate; Asigură colectarea, stocarea, analizarea și prelucrarea informației primare necesare elaborării indicatorilor în responsabilitate, dezvoltă baza informațională. Cerințe obligatorii : Studii superioare în domeniul statistic, economic sau financiar; Experiență de minim 1 (unu) an în domeniul statistic, financiar sau bancar; Utilizator experimentat a aplicațiilor Microsoft Office, în particular Excel; Competențe lingvistice: cunoașterea limbii române la nivel avansat; cunoașterea limbii engleze la nivel A2; Competențe: integritate, responsabilitate, profesionalism, lucru în echipă, orientare către rezultate, credibilitate, capacitatea de a rezolva probleme, perseverență, învățare continuă; Abilități de comunicare verbală și în scris, capacitate de analiză și sinteză a informației, capacitate de însușire rapidă a metodelor noi de lucru, atenție la detalii. Cerințe suplimentare ce vor constitui un avantaj : Experiență sau cunoștințe în domeniul producerii statisticii macroeconomice; Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală; Oportunități extinse de dezvoltare și certificare profesională; Mediu de muncă modern și prietenos; Cultura organizațională incluzivă; Procese de activitate digitalizate; Flexibilitate în programul de muncă; Pachet salarial competitiv; Atmosferă dinamică într-o echipă de profesioniști. Termenul pentru depunerea CV-urilor este : 12 ianuarie 2027 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea nr. 548/1995 cu privire la Banca Națională a Moldovei ; Conturile internaționale: metodologia de compilare și baza informațională ; Materiale analitice Conturile internaționale ale Republicii Moldova ; Legea nr. 93/2017 cu privire la statistica oficială ; Manualul Balanța de plăți și poziția investițională internațională , ediția a VI-a (2009), Fondul Monetar Internațional. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane. La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați. Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488. În cazul în care veți întruni condiţiile concursului, veți primi ulterior o invitație la următoarele etape ale procesului de recrutare. Documente necesare pentru a fi prezentate la aplicarea pentru postul vacant Documente necesare pentru a fi prezentate la angajare .",
       "details_error": null
     }
   ]
