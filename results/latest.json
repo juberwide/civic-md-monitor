@@ -1,37 +1,67 @@
 {
-  "run_at": "2026-12-23T12:18:54+00:00",
-  "run_at_local": "2026-12-23 14:18 (Chișinău)",
+  "run_at": "2026-12-25T07:24:24+00:00",
+  "run_at_local": "2026-12-25 09:24 (Chișinău)",
   "first_run": false,
-  "status": "partial: Instruiri not read properly",
+  "status": "failed: no section could be read properly",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 2,
-      "posts_seen": 40,
-      "newest_date": "2026-12-23",
-      "stale": false,
+      "pages_read": 3,
+      "posts_seen": 0,
+      "newest_date": null,
+      "stale": true,
       "error": null,
-      "diagnostic": null,
-      "new_posts": 2
+      "diagnostic": {
+        "url": "https://civic.md/anunturi/achizitii.html",
+        "final_url": "https://civic.md/anunturi/achizitii.html",
+        "http_status": 200,
+        "bytes": 12060,
+        "server": "Apache",
+        "content_type": "text/html; charset=utf-8",
+        "title": "Un moment, vă rog…",
+        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
+        "article_blocks": 0
+      },
+      "new_posts": 0
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
-      "posts_seen": 40,
-      "newest_date": "2026-12-23",
-      "stale": false,
+      "posts_seen": 0,
+      "newest_date": null,
+      "stale": true,
       "error": null,
-      "diagnostic": null,
-      "new_posts": 3
+      "diagnostic": {
+        "url": "https://civic.md/anunturi/angajare.html",
+        "final_url": "https://civic.md/anunturi/angajare.html",
+        "http_status": 200,
+        "bytes": 12105,
+        "server": "Apache",
+        "content_type": "text/html; charset=utf-8",
+        "title": "Un moment, vă rog…",
+        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
+        "article_blocks": 0
+      },
+      "new_posts": 0
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 13,
-      "newest_date": "2026-12-01",
+      "posts_seen": 0,
+      "newest_date": null,
       "stale": true,
       "error": null,
-      "diagnostic": null,
+      "diagnostic": {
+        "url": "https://civic.md/anunturi/instruiri.html",
+        "final_url": "https://civic.md/anunturi/instruiri.html",
+        "http_status": 200,
+        "bytes": 12111,
+        "server": "Apache",
+        "content_type": "text/html; charset=utf-8",
+        "title": "Un moment, vă rog…",
+        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
+        "article_blocks": 0
+      },
       "new_posts": 0
     }
   },
