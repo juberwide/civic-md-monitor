@@ -1,69 +1,111 @@
 {
-  "run_at": "2026-12-25T07:28:40+00:00",
-  "run_at_local": "2026-12-25 09:28 (Chișinău)",
+  "run_at": "2026-12-25T12:14:02+00:00",
+  "run_at_local": "2026-12-25 14:14 (Chișinău)",
   "first_run": false,
-  "status": "failed: no section could be read properly",
+  "status": "partial: Instruiri not read properly",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 3,
-      "posts_seen": 0,
-      "newest_date": null,
-      "stale": true,
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-24",
+      "stale": false,
       "error": null,
-      "diagnostic": {
-        "url": "https://civic.md/anunturi/achizitii.html",
-        "final_url": "https://civic.md/anunturi/achizitii.html",
-        "http_status": 200,
-        "bytes": 12040,
-        "server": "Apache",
-        "content_type": "text/html; charset=utf-8",
-        "title": "Un moment, vă rog…",
-        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
-        "article_blocks": 0
-      },
-      "new_posts": 0
+      "diagnostic": null,
+      "new_posts": 8
     },
     "angajare": {
       "label": "Angajări",
       "pages_read": 2,
-      "posts_seen": 0,
-      "newest_date": null,
-      "stale": true,
+      "posts_seen": 40,
+      "newest_date": "2026-12-24",
+      "stale": false,
       "error": null,
-      "diagnostic": {
-        "url": "https://civic.md/anunturi/angajare.html",
-        "final_url": "https://civic.md/anunturi/angajare.html",
-        "http_status": 200,
-        "bytes": 12125,
-        "server": "Apache",
-        "content_type": "text/html; charset=utf-8",
-        "title": "Un moment, vă rog…",
-        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
-        "article_blocks": 0
-      },
-      "new_posts": 0
+      "diagnostic": null,
+      "new_posts": 8
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 0,
-      "newest_date": null,
+      "posts_seen": 13,
+      "newest_date": "2026-12-01",
       "stale": true,
       "error": null,
-      "diagnostic": {
-        "url": "https://civic.md/anunturi/instruiri.html",
-        "final_url": "https://civic.md/anunturi/instruiri.html",
-        "http_status": 200,
-        "bytes": 11919,
-        "server": "Apache",
-        "content_type": "text/html; charset=utf-8",
-        "title": "Un moment, vă rog…",
-        "text_start": "Un moment, vă rog… Loader Vă rugăm să așteptați până când cererea dvs. este verificată…",
-        "article_blocks": 0
-      },
+      "diagnostic": null,
       "new_posts": 0
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": 92670,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "ICT Analyst/Head ICT Unit (NPSA-8) - UNDP Moldova",
+      "url": "https://civic.md/anunturi/angajare/92670-ict-analyst-head-ict-unit-npsa-8-undp-moldova.html",
+      "date": "2026-12-23",
+      "summary": "UNDP Moldova caută un Analist ICT/Șef Unitate ICT pentru a conduce transformarea digitală și inovația în biroul țării.",
+      "tags": [
+        "Angajări",
+        "IT, digitalizare și securitate cibernetică",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI",
+      "matched_words": [
+        "digitaliz",
+        "transformarea digital"
+      ],
+      "deadline_hints": [
+        "deadline/termenul limita: 6 ianuarie 2027 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description backg"
+      ],
+      "details_text": "ICT Analyst/Head ICT Unit (NPSA-8) – UNDP Moldova Deadline/Termenul limită: 6 ianuarie 2027 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Background The Operations Unit provides a variety of services to other Units in the Country Office, to UNDP development projects and to other UN Agencies. Additionally, in 2019, the Operations Unit coordinates and contributes to implementation of several complex cross-sectorial and business innovation initiatives: finalization of the “UNDAF innovation facility project on Diversity”, improving the physical accessibility of the UN House, and mainstreaming diversity and accessibility principles into programme and operations; energy saving and greening initiatives based on recommendations of the building Energy Audit; reorganization and digitalizing of CO archive and development of procedures and tools for internal documents’ workflows; other initiatives for automatization and digitalization of services and address efficiency and optimization focus. Digital transformation has become a defining driver of sustainable development, economic resilience, and inclusive governance. The COVID-19 pandemic reinforced this reality, demonstrating that countries with advanced digital infrastructures were better equipped to respond to crises and maintain essential services. Moldova has embraced this lesson as a catalyst for accelerating its own digital transformation agenda. Ensuring that digital transformation remains inclusive, secure, and aligned with European standards will determine its long-term impact on economic development, governance, and social cohesion. UNDP remains a committed partner in this journey, supporting a whole-of-society approach to digital transformation, that places inclusivity, sustainability, and human development at its core. UNDP Moldova is extending digital transformation efforts beyond governance into social protection, energy, agriculture, cybersecurity, and elections. In line with the POPP Information and Communication Technology and UNDP Digital Strategy 2022-2025, the ICT Analyst/Head of IT Unit will support digital transformation, automation of operational processes, optimization of ICT services, and implementation of data-driven solutions that enhance efficiency, transparency, accountability, and cost-effectiveness across the Country Office. The ICT Analyst/Head of IT Unit will support digital transformation, process automation, and modernization of operational services through innovative and agile digital solutions. The incumbent will contribute to operational efficiency and cost optimization by promoting systems integration, interoperability, cloud-based technologies, workflow automation, cybersecurity, and data-driven decision-making, including the use of business intelligence and data visualization tools such as Power BI, while ensuring transparency, accountability, and effective digital governance across the Country Office. Duties and Responsibilities Scope of Work: The ICT Analyst supports the effective and efficient delivery of information and communication technology (ICT) services within the Country Office. The position contributes to implementation of digital transformation initiatives, maintenance of ICT infrastructure and systems, business process automation, data management, cybersecurity, and end-user support services in line with UNDP corporate ICT standards and policies. The ICT Analyst promotes a client-oriented approach and works in close collaboration with operations, programme, and project teams, as well as regional and headquarters ICT teams, to ensure reliable ICT services and innovative digital solutions that support organizational effectiveness and sustainable development objectives. The Analyst supervises and leads the staff of the IT Unit (direct reports of 3 personnel). He/She works in close collaboration with the operations, programme and project teams in the CO, GSSC and UNDP HQs staff for resolving complex ICT-related issues and information delivery. Duties and Responsibilities: Ensure effective ICT operations and infrastructure and user support: Manage the administration, maintenance and continuous improvement of ICT infrastructure, including networks, servers, cloud-based systems, communication systems, and end-user devices and office ICT platforms. Ensure effective, client-oriented ICT support services, including timely resolution of user requests related to hardware, software, connectivity, systems access, and corporate applications. Monitor the performance, availability, reliability, and security of ICT systems and services, and recommend corrective actions as needed. Analyze the requirement for and elaborate internal policies and procedures on the use of ICT. Initiate CO ICT business process mapping and elaboration/establishment of internal Standard Operating Procedures (SOPs) in ICT management; and control the workflows in the ICT team. Participate in office business process re-engineering activities and ensure that business needs drive IT solutions related to corporate resource management. Conduct market research and analysis, and introduce new technology for country office system updating and improvement. Provide advice on and assistance in procurement of new ICT equipment for the CO and projects; and provide technical specifications and information on best options in both local and international markets. Review quotations and bids. Participate in and provide expert advice and services for the whole duration of ICT procurement/tenders related to software development, hardware. building of data centers, and complex network settings for partners. Develop and update the ICT annual plan and road map. Develop and update the business continuity and disaster recovery plans, and ICT infrastructure and training plans. Follow up on their implementation. Monitor performance, availability, and security of ICT systems and services. Support the implementat",
+      "details_error": null
+    },
+    {
+      "id": 92669,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "Procurement Analyst (NPSA-8) - UNDP Moldova",
+      "url": "https://civic.md/anunturi/angajare/92669-procurement-analyst-npsa-8-undp-moldova.html",
+      "date": "2026-12-23",
+      "summary": "UNDP Moldova caută un Procurement Analyst responsabil de gestionarea achizițiilor conform regulilor ONU, pentru un mediu incluziv și sustenabil.",
+      "tags": [
+        "Achiziții, logistică și procurări",
+        "Angajări",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "AI"
+      ],
+      "deadline_hints": [
+        "deadline think innovatively: level 1: open to creative ideas/known risks, is a pragmatic problem solver, makes improvements learn continuously: leve",
+        "deadline/termenul limita: 6 ianuarie 2027 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description backg"
+      ],
+      "details_text": "Procurement Analyst (NPSA-8) – UNDP Moldova Deadline/Termenul limită: 6 ianuarie 2027 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description BACKGROUND As the United Nations lead agency on international development, UNDP works in 170 countries and territories to eradicate poverty and reduce inequality. We help countries to develop policies, leadership skills, partnering abilities, institutional capabilities, and to build resilience to achieve the Sustainable Development Goals (SDGs). UNDP in Moldova is guided by the Country Programme Document, and the UN-Moldova Development Assistance Framework, which are in line with the priorities of the Government. Our work is concentrated in three focus areas: effective governance, justice and human rights; inclusive growth; climate change, environment and energy. UNDP’s mandate is to end poverty, build democratic governance, the rule of law, and inclusive institutions. We advocate for change, and connect countries to knowledge, experience and resources to help people build a better life. The vision for the UNDP country programme is for Moldova to become a more cohesive, inclusive, just and resilient society, supported by a better quality of life for everyone. Under the direct supervision of the Programme Specialist and matrix supervision of the Procurement Analyst/Head of Procurement and Operational Support Unit (POSU), the Procurement Analyst provides overall management of administrative and logistics services and procurement and administers and executes processes and transactions ensuring their effectiveness, transparency and integrity. He/she analyses and interprets the financial rules and regulations and provides solutions to complex issues related to procurement. The Procurement Analyst promotes a client-focused, quality- and results- oriented approach in the Unit. The Procurement Analyst works in close collaboration with the operations, programme and development project teams in the Country Office (CO) and UNDP HQ staff for resolving complex procurement-related issues, promoting innovative ideas/approaches and delivering information. Key Duties and Responsibilities The specific duties and responsibilities of the Procurement Analyst during the assignment will include, but not be limited to, the following: A. Ensures implementation of operational strategies focusing on achievement of the following results: Full compliance of procurement, administrative and logistic activities with UN/UNDP rules, regulations, policies and strategies; implementation of the effective internal control, analysis of parameters in support of proper design and functioning of a client-oriented procurement management system. Provision of researched information for formulation and implementation of contract strategy and strategic procurement of the Clusters including tendering processes and evaluation, managing the contract and contractor, legal considerations and payment conditions, sourcing strategy, supplier selection and evaluation, quality management, e-procurement introduction. Provide advice to CO Management, Programme and Projects on procurement and administrative-related matters. B. Organizes procurement processes: Preparation of procurement plans for the Programme-run activities and projects and their implementation monitoring. Organization of procurement processes on behalf of projects including preparation and conduct of ICs, RFQs, ITBs or RFPs, receipt of quotations, bids or proposals, their evaluation, negotiation of certain conditions of contracts in full compliance with UNDP rules and regulations. Review of procurement processes conducted directly by projects; and preparation of procurement case documentation for submissions to the Contract, Asset and Procurement Committee (CAP) and Advisory Committee on Procurement (ACP). Monitoring suppliers’ performance with respect to the quality and timely delivery of goods and services. Elaboration of proposals and implementation of the procurement processes monitoring system and mechanisms to eliminate deficiencies in procurement. Coordination of shipment and delivery of supplies and customs clearance. C. Ensures implementation of sourcing strategy and e-tools facilitation of knowledge building and knowledge sharing: Maintenance of communication platforms with vendors on UNDP procurement in order to ensure better responsiveness to UNDP tenders and stronger partnership with the private sector. Development and update of the rosters of suppliers, elaboration/update of supplier selection and evaluation criteria, quality and performance measurement mechanisms. Ensure mainstreaming of UN values into procurement processes (human rights, gender equality, diversity, greening, etc.) in collaboration with the Programme Unit and other UN Agencies. Development of strategies which will ensure that UN values are linked to the business community. Provision of advice to management and inputs related to procurement and administrative matters at the project formulation and budget writing stage. Promotion of innovative approaches to procurement and administration. Participation in the organization of training for the operations/ projects staff on Procurement. Synthesis of lessons learned and best practices in Procurement. Contributions to knowledge networks and communities of practice. The incumbent performs other duties within their functional profile as deemed necessary for the efficient functioning of the Office and the Organization. Institutional Arrangement The Procurement Analyst will execute the duties and responsibilities outlined above under the direct guidance and supervision of the Programme Specialist and matrix supervision of the Procurement Analyst/Head of Procurement and Operational Support Unit (POSU). Under this matrix arrangement, the Programme Specialist provides programmatic or technical guidance to the incumbent, while the Procurement Analyst/Head of POSU ensures functio",
+      "details_error": null
+    },
+    {
+      "id": 92668,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "Project Administrative Associate (NPSA-6) - UNDP Moldova",
+      "url": "https://civic.md/anunturi/angajare/92668-project-administrative-associate-npsa-6-undp-moldova.html",
+      "date": "2026-12-23",
+      "summary": "UNDP Moldova caută Project Administrative Associate pentru suport administrativ și logistic în proiectul anti-corupție EU4AC, termen aplicare 6 ian 2027.",
+      "tags": [
+        "Angajări",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "AI"
+      ],
+      "deadline_hints": [
+        "deadline",
+        "deadline/termenul limita: 6 ianuarie 2027 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description tiere"
+      ],
+      "details_text": "Project Administrative Associate (NPSA-6) – “Resilient Democracy through Anti-Corruption” Project Deadline/Termenul limită: 6 ianuarie 2027 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-term (FTA) appointments, whose posts will be abolished, or contracts will be terminated or not renewed during 2026. Tier 1 : Other UNDP/UNCDF/UNV staff holding permanent (PA) and fixed-term (FTA) appointments Tier 2 : UNDP/UNCDF/UNV staff holding temporary appointments (TA), personnel on regular PSA contracts, and Expert and Specialist UN Volunteers Tier 3 or no tier indicated : All other contract types from UNDP/UNCDF/UNV and other agencies, and other external candidates Please make note of the Tier(s) indicated in the vacancy title, if any, and ensure that you satisfy the eligibility to apply. Background UNDP is the leading United Nations organization in fighting to end the injustice of poverty, inequality, and climate change. Working with our broad network of experts and partners in 170 countries, we help nations to build integrated, lasting solutions for people and planet. Preventing and combating corruption is a priority for the Government of the Republic of Moldova and central to its European Union accession agenda. The authorities have adopted the National Integrity and Anti-Corruption Programme 2024–2028 and are strengthening the institutions that deliver it. Moldova is also a State Party to the United Nations Convention against Corruption (UNCAC), and these reforms support its implementation. The focus is now on putting these frameworks into practice, with sustained technical support. UNDP implements one component of the EU-funded project 'EU for Anti-Corruption' (EU4AC), together with Expertise France and Civipol. The consortium project seeks to reduce corruption and financial crime, including money laundering, by strengthening effective, efficient, independent, and accountable justice, prosecution, and investigation systems. The project will support the application of EU standards and relevant OECD and GRECO recommendations, strengthen institutional ownership, and promote preventive, risk-based, and evidence-driven approaches to integrity management. Within UNDP, this component is delivered through the REDACT (Resilient Democracy through Anti-Corruption) project, which strengthens the capacities of anti-corruption, law enforcement and justice institutions, improves coordination among them, and supports oversight by civil society and the media. More information is available on the REDACT project page . UNDP seeks a Project Administrative Associate to provide day-to-day administrative, logistical and travel support to the UNDP component of EU4AC. The Project Administrative Associate will organise meetings, events and missions, process travel, requisitions and payments, maintain project records and assets, and work closely with the Project Associate on procurement and finance. UNDP is committed to achieving workforce diversity in terms of gender, nationality, and culture. Individuals from minority groups, indigenous groups and persons with disabilities are equally encouraged to apply. All applications will be treated with the strictest confidence. UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. Duties and Responsibilities Under the direct supervision of the Project Manager, and in close cooperation with the Project Associate and the project team, the Project Administrative Associate will provide administrative, logistical, travel and financial support for the effective implementation of the UNDP component of EU4AC, in line with UNDP rules and procedures. Provide administrative and travel support Undertake administrative, logistical, travel, procurement, financial and asset management tasks in full compliance with UNDP rules, regulations and policies. Arrange internal and external meetings, including Project Board meetings, launch events, workshops and working groups, and draft minutes. Organise travel: book tickets and accommodation, prepare travel requests and process travel claims for project staff and consultants. Advise staff and consultants on allowances, travel claims and related financial matters, and calculate payments due. Provide administrative support to national and international consultants, including contracts, agendas, visas and accommodation. Maintain records on project suppliers and consultants and the status of their contracts. Register and maintain project files and archive project documents in line with UNDP rules. Arrange and coordinate translation and interpretation services, and translate documents between English, Romanian and Russian as required. Assist in collecting and submitting supporting documents for NPSA contract extensions. Provide procurement and logistical support Support the procurement of goods and services required by the project, in liaison with the relevant units of the UNDP Country Office. Create and manage e-requisitions in Quantum. Prepare vendor creation documents, verify vendor information in Quantum and submit requests for vendor updates. Support procurement processes, including preparing RFQ, ITB and RFP documents, receiving quotations, bids and proposals, supporting their preliminary evaluation, and drafting notes to file and justifications, in cooperation with the Operations Unit. Clear and deliver equipment and supplies, and arrange equipment maintenance and insurance. Maintain the inventory of project equipment and assets, including verification and t",
+      "details_error": null
+    }
+  ]
 }
