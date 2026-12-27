@@ -1,18 +1,18 @@
 {
-  "run_at": "2026-12-27T07:24:18+00:00",
-  "run_at_local": "2026-12-27 09:24 (Chișinău)",
+  "run_at": "2026-12-27T11:47:39+00:00",
+  "run_at_local": "2026-12-27 13:47 (Chișinău)",
   "first_run": false,
   "status": "partial: Instruiri not read properly",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-24",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-27",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 1
     },
     "angajare": {
       "label": "Angajări",
