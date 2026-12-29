@@ -1,39 +1,86 @@
 {
-  "run_at": "2026-12-27T11:47:39+00:00",
-  "run_at_local": "2026-12-27 13:47 (Chișinău)",
+  "run_at": "2026-12-29T07:24:27+00:00",
+  "run_at_local": "2026-12-29 09:24 (Chișinău)",
   "first_run": false,
-  "status": "partial: Instruiri not read properly",
+  "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
       "pages_read": 2,
       "posts_seen": 40,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 4
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 1,
-      "posts_seen": 20,
-      "newest_date": "2026-12-24",
+      "pages_read": 2,
+      "posts_seen": 40,
+      "newest_date": "2026-12-28",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 5
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 13,
-      "newest_date": "2026-12-01",
-      "stale": true,
+      "posts_seen": 14,
+      "newest_date": "2026-12-28",
+      "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 0
+      "new_posts": 1
     }
   },
-  "matches": []
+  "matches": [
+    {
+      "id": 92700,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "Anti-Corruption Analyst, Short-Term (NPSA-9) - UNDP Moldova",
+      "url": "https://civic.md/anunturi/angajare/92700-anti-corruption-analyst-short-term-npsa-9-undp-moldova.html",
+      "date": "2026-12-28",
+      "summary": "Cautăm analist anti-corupție pentru proiectul REDACT, sprijinind implementarea Programului Național de Integritate și Anticorupție din Moldova.",
+      "tags": [
+        "Angajări",
+        "Consultanță și expertiză",
+        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "AI"
+      ],
+      "deadline_hints": [
+        "deadline",
+        "deadline/termenul limita: 11 ianuarie 2027 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description back"
+      ],
+      "details_text": "Anti-Corruption Analyst, Short-Term (NPSA-9) – “Resilient Democracy through AntiCorruption” Project Deadline/Termenul limită: 11 ianuarie 2027 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Background Preventing and combating corruption is a priority for the Government of the Republic of Moldova and central to its European Union accession agenda. The authorities have adopted the National Integrity and Anti-Corruption Programme 2024–2028 and are strengthening the institutions that deliver it. Moldova is also a State Party to the United Nations Convention against Corruption (UNCAC), and these reforms support its implementation. The focus is now on putting these frameworks into practice, with sustained technical support. UNDP implements one component of the EU-funded project ‘Support in combating and preventing corruption and organized crime in the Republic of Moldova’, together with Expertise France and Civipol. The consortium project seeks to reduce corruption and financial crime, including money laundering, by strengthening effective, efficient, independent, and accountable justice, prosecution, and investigation systems. The project will support the application of EU standards and relevant OECD and GRECO recommendations, strengthen institutional ownership, and promote preventive, risk-based, and evidence-driven approaches to integrity management. The UNDP component is delivered as part of the REDACT project. REDACT (Resilient Democracy through Anti-Corruption) strengthens the capacities of anti-corruption, law enforcement and justice institutions, improves coordination among them, and supports oversight by civil society and the media. More information is available on the REDACT project page . Under the UNDP-led project component, the intended outcome is to enhance institutional capacities across government to mainstream anti-corruption and integrity frameworks. A central intervention is focused on supporting the establishment and mentoring of a cross-institutional network of integrity, ethics, and corruption-prevention practitioners. The component also provides technical assistance on corruption risk identification and mitigation, through strategic analysis, legislative review, sectoral analysis and digital analytical tools. The Anti-Corruption Analyst will provide substantive and analytical leadership on the activities of the UNDP-led component that relate to the monitoring of the National Integrity and Anti-Corruption Programme, support to the existing cross-institutional network of integrity officers, the reinforcement and adaptation of national integrity and anti-corruption instruments, and the strengthening of institutional analytical capacities to identify and address integrity risks. Duties and Responsibilities The Anti-Corruption Analyst will have responsibility to deliver substantive technical outputs and effective engagement with partners. The incumbent will act as a technical lead and trusted adviser to national partners, and is expected to spend a large part of the working time with the partner institutions, at their premises, in their working groups and in consultations, delivering analysis, providing hands-on technical assistance and helping institutions align their work. Building relationships of trust and credibility with national actors is central to the role. I. Lead technical and substantive support on NIAP monitoring, integrity and anti-corruption instruments, and institutional risk analysis Lead the technical implementation of the assigned activities (NIAP monitoring, integrity and anti-corruption instruments, and institutional analytical capacity), providing hands-on analysis and advice to the partner institutions and the Project Team. Lead the substantive support to the National Anti-Corruption Centre (NAC) in coordinating, monitoring and evaluating the implementation of the National Integrity and Anti-Corruption Programme (NIAP) 2024–2028, including indicator frameworks, data collection and reporting protocols, and quarterly monitoring cycles with implementing institutions. Provide the substantive content for the digital monitoring dashboards (indicators, visualisation logic, reporting formats and analytical outputs) in close cooperation with the ICT Analyst, who leads their technical implementation, and, for the monitoring of integrity and work ethics guidelines, with the integrity officers and reporting institutions. Support the preparation of periodic, data-driven NIAP progress reports and of the quarterly progress-reporting meetings with responsible institutions, and facilitate peer exchange among the members of the NIAP Monitoring Group, reporting institutions and civil society. Provide advisory support to the midterm review and final evaluation of the NIAP, including the methodology, terms of reference and quality assurance of evaluation outputs, and coordinate the engagement of civil society organisations in independent shadow reporting. Guide the review of the legislative and regulatory framework for integrity and anti-corruption mainstreaming, including its alignment with EU standards and OECD and GRECO recommendations, and contribute to the preparation of regulatory proposals. Support the adaptation of existing national integrity and anti-corruption instruments, including integrity plans and early-warning and data-sharing mechanisms, in close cooperation with NAC, the National Integrity Authority (NIA) and other relevant institutions. Contribute to the review and update of integrity and ethics learning materials, including a training track for newly elected local officials, and to awareness-raising on integrity obligations and tools, in cooperation with NAC, NIA and the National Institute of Public Administration and Management (INAMP). Support the engagement of civil society organisations and the private sector in detecting, analysing and reporting integrity risks, including through the reLAWed plat",
+      "details_error": null
+    },
+    {
+      "id": 92691,
+      "section": "angajare",
+      "section_label": "Angajări",
+      "title": "BNM angajează expert/ă consultant/ă responsabil/ă de deplasări - SCI-17-00-556-OD",
+      "url": "https://civic.md/anunturi/angajare/92691-bnm-angajeaza-expert-a-consultant-a-responsabil-a-de-deplasari-sci-17-00-556-od.html",
+      "date": "2026-12-28",
+      "summary": "BNM angajează expert consultant pentru organizarea deplasărilor de serviciu în țară și străinătate. Termen depunere CV: 18 ianuarie 2027.",
+      "tags": [
+        "Angajări",
+        "Banca Nationala a Moldovei (BNM)"
+      ],
+      "strength": "AI (in full text)",
+      "matched_words": [
+        "digitaliz"
+      ],
+      "deadline_hints": [
+        "termenul pentru depunerea cv-urilor este : 18 ianuarie 2027 recomandam insistent sa consultati bibliografia de mai jos inainte de a fi invitat la co"
+      ],
+      "details_text": "Obiectivul/scopul postului de expert consultant responsabil de deplasări : Asigurarea și organizarea deplasărilor de serviciu în țară și peste hotare, în scopul participării la evenimente și alte manifestări în conformitate cu obiectivele instituției, a Guvernatorului BNM, a membrilor Comitetului executiv și a altor membri de conducere. Principalele atribuţii : Stabilește programul deplasărilor în colaborare cu persoanele implicate; Coordonează activitatea de organizare a deplasărilor de serviciu și perfecționare, respectând cadrul normativ, procedurile interne și deciziile conducerii BNM; Participă la planificarea deplasărilor conducerii și angajaților BNM și supervizează procesul de organizare a acestora; Monitorizează respectarea termenelor, etapelor și procedurilor aferente deplasărilor, aplicând măsuri de remediere, dacă este necesar; Examinează și avizează documentele aferente deplasărilor înainte de transmiterea spre aprobare; Acordă asistență administrativă, informațională și logistică conducerii BNM pentru deplasările de serviciu și activitățile oficiale conexe; Coordonează itinerariile de transport, cazarea și alte servicii necesare deplasărilor, respectând criterii de eficiență și cost; Monitorizează derularea deplasărilor și soluționează situațiile neprevăzute (schimbări de dată, itinerar de zbor, abrogări, etc.); Menține evidența deplasărilor și prezintă rapoarte de sinteză conducerii la solicitare; Exercită controlul asupra respectării reglementărilor interne și a cadrului normativ aplicabil; Întocmește și controlează documentația necesară demarării, derulării și închiderii deplasărilor (note de serviciu, demersuri, rapoarte, deconturi); Participă la evidența cheltuielilor de deplasare și verifică documentele contabile aferente logisticii de transport și cazare; Analizează datele și informațiile privind deplasările și formulează propuneri pentru eficientizarea proceselor; Contribuie la actualizarea permanentă a regulamentelor interne și altor acte normative relevante; Gestionează corespondența aferentă deplasărilor și menține comunicarea cu subdiviziunile interne, furnizorii de servicii, autoritățile publice și misiunile diplomatice; Participă la evidența cheltuielilor de deplasare și solicită atunci când este necesar, la instituțiile emitente documentele confirmative (taxe suplimentare sau ad-hoc, e-facturi, compensații per diem etc.) și urmărește deținerea documentelor contabile aferente logisticii de transport (taxi, etc.); Exercită controlul, duce evidența și întocmește documentația necesară închiderii deplasărilor elaborând rapoarte de instruiri, note de serviciu privind compensare la cazare sau bilete avia, note de serviciu privind reflectare la cheltuieli a depășirilor, etc. Competențe și abilităţi : Expertul consultant responsabil de deplasări trebuie să posede următoarele competențe și abilităţi: Inițiativă și creativitate, atenție, spirit de ordine, abilități de comutare rapidă la diverse probleme profesionale, responsabilitate, punctualitate, conlucrare în echipă, perseverență; Capacitate de adaptarea la situații noi, la complexitatea și volumul de lucru, Gestionare a timpului – prioritizare a sarcinilor și respectarea termenelor limită, Adaptabilitate și flexibilitate – capacitatea de a reacționa prompt la schimbări în program sau cerințe Disciplină, responsabilitate, cooperare, confidențialitate, integritate, imparțialitate; gândire logică, tact și pricepere; orientare spre rezultate, rezistență la efort și stres; utilizarea rațională și eficientă a timpului de muncă, în funcție de priorități. Cerinţe : Studii superioare în domeniul economic, achizițiilor publice, dreptului, administrației publice, științelor economice, sociale, tehnice, limbi moderne. Cunoașterea obligatorie a limbilor română şi engleză (grad de cunoaștere a limbii engleze de la B2/C1/C2). Cunoașterea altor limbi străine de circulație internațională constituie un avantaj; Experiență profesională de minimum 3 ani în domenii relevante postului (economic, achizițiilor publice, dreptului, administrației publice, relații internaționale și/sau asistență managerială, etc); Norme și bune practici internaționale de secretariat, de organizare a deplasărilor și de protocol; Abilități de utilizare a aplicațiilor Microsoft Office. Beneficiile oferite de BNM : Experiență profesională într-o bancă centrală Oportunități extinse de dezvoltare și certificare profesională Mediu de muncă modern și prietenos Cultura organizațională incluzivă Procese de activitate digitalizate Flexibilitate în programul de muncă Pachet salarial competitiv Atmosferă dinamică într-o echipă de profesioniști Termenul pentru depunerea CV-urilor este : 18 Ianuarie 2027 Recomandăm insistent să consultaţi bibliografia de mai jos înainte de a fi invitat la concurs. Bibliografie : Legea cu privire la Banca Națională a Moldovei nr. 548/1995, Regulamentul cu privire la delegarea salariaților entităților din Republica Moldova, aprobata prin HG nr. 10 din 05.01.2012, Regulamentul cu privire la achizițiile publice de valoare mica, aprobat prin HG nr. 870/2022. Pentru participarea la concurs, candidații sunt invitați să depună dosarul de participare prin una dintre următoarele modalități: Online, prin completarea CV-ului online disponibil pe site-ul BNM; Prin e-mail, la adresa recrutare@bnm.md , prin transmiterea dosarului de participare, care va include: CV-ul actualizat; copia actului de identitate; copiile diplomelor de studii superioare. De asemenea, dosarul de aplicare poate fi depus în format fizic, la sediul Băncii Naționale a Moldovei, la adresa: bd. Grigore Vieru nr. 1, mun. Chișinău , Departamentul Strategie, Organizare și Resurse Umane . La depunerea dosarului, vă rugăm să indicați denumirea postului pentru care candidați . Pentru informații suplimentare privind procesul de recrutare și condițiile de participare, ne puteți contacta la numerele de telefon +373 22 822 460 sau +373 78 881 488 . În cazul în care veți întruni condiţiile conc",
+      "details_error": null
+    }
+  ]
 }
