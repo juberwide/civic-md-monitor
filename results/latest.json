@@ -1,6 +1,6 @@
 {
-  "run_at": "2026-12-31T13:06:36+00:00",
-  "run_at_local": "2026-12-31 15:06 (Chișinău)",
+  "run_at": "2027-01-01T07:24:20+00:00",
+  "run_at_local": "2027-01-01 09:24 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
@@ -16,18 +16,18 @@
     },
     "angajare": {
       "label": "Angajări",
-      "pages_read": 2,
-      "posts_seen": 40,
+      "pages_read": 1,
+      "posts_seen": 20,
       "newest_date": "2026-12-31",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     },
     "instruiri": {
       "label": "Instruiri",
       "pages_read": 1,
-      "posts_seen": 11,
+      "posts_seen": 9,
       "newest_date": "2026-12-28",
       "stale": false,
       "error": null,
@@ -35,29 +35,5 @@
       "new_posts": 0
     }
   },
-  "matches": [
-    {
-      "id": 92731,
-      "section": "angajare",
-      "section_label": "Angajări",
-      "title": "Data Analyst (NPSA-8) - UNDP Moldova",
-      "url": "https://civic.md/anunturi/angajare/92731-data-analyst-npsa-8-undp-moldova.html",
-      "date": "2026-12-31",
-      "summary": "UNDP Moldova caută Data Analyst pentru susținerea reformei administrației publice locale și transformarea digitală, cu focus pe incluziune de gen și susten",
-      "tags": [
-        "Angajări",
-        "Programul Națiunilor Unite pentru Dezvoltare (PNUD/UNDP)"
-      ],
-      "strength": "AI",
-      "matched_words": [
-        "transformarea digital"
-      ],
-      "deadline_hints": [
-        "deadline think innovatively: level 1: open to creative ideas/known risks, is pragmatic problem solver, makes improvements",
-        "deadline/termenul limita: 14 ianuarie 2027 to apply please follow the link/pentru a aplica, va rugam sa accesati link-ul: apply job description back"
-      ],
-      "details_text": "Data Analyst (NPSA-8) – “Resilient Communities through Women Empowerment, Phase 2/Data Intelligence Unit” Deadline/Termenul limită: 14 ianuarie 2027 To apply please follow the link/Pentru a aplica, vă rugăm să accesați link-ul: APPLY Job Description Background UNDP is committed to achieving workforce diversity in terms of gender, nationality, and culture. Individuals from minority groups, indigenous groups and persons with disabilities are equally encouraged to apply. All applications will be treated with the strictest confidence. UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks. UNDP is the leading United Nations organization in fighting to end the injustice of poverty, inequality, and climate change. Working with our broad network of experts and partners in 170 countries, we help nations to build integrated, lasting solutions for people and planet. During July 2024 to October 2028, UNDP is implementing the Project “Resilient Communities through Women Empowerment, Phase 2”, funded by Sweden and Norway. The Project aims to enhance gender-responsive climate resilience in Moldova by integrating gender considerations into climate policies, empowering women leaders, and promoting climate-smart solutions. It aligns with national priorities and the Moldova 2030 National Strategy, addressing climate change adaptation and environmental protection. The project also supports the Government Programme on Gender Equality (2023-2027) and contributes to energy-related objectives, enhancing domestic energy production and affordability. At the same time, the project contributes to the implementation of the Public Administration Reform Strategy 2023-2030 (PARS), particularly the consolidation of local public authorities. Administrative-territorial fragmentation remains a structural challenge affecting the capacity of many local governments to design and implement sustainable policies, including climate adaptation and inclusive local development strategies. Small and institutionally under-resourced communities face difficulties in strategic planning, public investment management, and service delivery. Strengthening institutional scale, fiscal sustainability, and governance quality at local level is therefore essential to ensuring that climate resilience and gender-responsive policies are effectively implemented. The project envisions a governance landscape where climate action and gender equality intersect to build stronger, more resilient communities. It is structured around the following outcomes: Outcome 1: Strengthening the capacities of national and local authorities to advance gender-responsive climate action through integrated policy frameworks and multi-stakeholder engagement. Outcome 2: Expanding and advancing women’s leadership in climate action through capacity-building initiatives and leadership development programmes. Outcome 3: Supporting and replicating women-led climate-smart solutions across target communities, promoting sustainable economic opportunities. Outcome 4: Enhancing societal awareness of gender-sensitive climate resilience through outreach and knowledge management initiatives. Under Outcome 1, the project supports the implementation of Moldova's local public administration reform agenda, particularly through institutional strengthening, integrated public service delivery and digital transformation. Under Output 1.1, the project focuses on strengthening efficient, resilient and gender-responsive local governance processes and policies, including support to local authorities in planning, institutional development and reform implementation. Complementing these interventions, Output 1.3 supports the establishment and operationalization of Centers for Unified Services Provision (CUPS), inter-communal cooperation arrangements, and the digital transformation of local public administration. This includes the rollout of the e-APL platform, electronic document management systems and analytical tools for monitoring reform implementation, institutional performance and public service delivery. Local Public Administration Reform (LPAR), including prospective territorial-administrative reform, is positioned at the core of PARS 2023-2030 and represents a key element of Moldova’s EU accession agenda. A coherent and sustainable territorial-administrative structure is essential for improving service delivery, ensuring fiscal sustainability, strengthening public finance management, and enabling effective implementation of EU-aligned legislation and investment programmes. Territorial consolidation and clarification of competences across levels of governance are therefore integral to the modernization of the public administration system. Over the past two years, UNDP has supported the voluntary amalgamation process through technical, fiscal, institutional, and legal assistance to both central authorities and participating local governments. This engagement has generated practical experience and analytical evidence on consolidation models, transition arrangements, financial incentives, service integration, and institutional restructuring. In parallel, UNDP has contributed to strengthening the analytical foundations of the reform by supporting the development of tools and methodologies intended to guide future territorial-administrative restructuring and institutional consolidation. As part of this effort, UNDP provided technical assistance to the State Chancellery in developing a draft methodology for assessing the viability of administrative-territorial units (ATUs) and the performance of local public administrations (LPAs). This work was carried out in line with Strategic Result 11 / Measure 11.1 of the Roadmap on Public Administration Reform and Public Finance Management and supports the operationalization of the Public Administratio",
-      "details_error": null
-    }
-  ]
+  "matches": []
 }
