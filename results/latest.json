@@ -1,18 +1,18 @@
 {
-  "run_at": "2027-01-01T07:24:20+00:00",
-  "run_at_local": "2027-01-01 09:24 (Chișinău)",
+  "run_at": "2027-01-01T13:39:52+00:00",
+  "run_at_local": "2027-01-01 15:39 (Chișinău)",
   "first_run": false,
   "status": "ok",
   "sections": {
     "achizitii": {
       "label": "Achiziții",
-      "pages_read": 2,
-      "posts_seen": 40,
+      "pages_read": 1,
+      "posts_seen": 20,
       "newest_date": "2026-12-31",
       "stale": false,
       "error": null,
       "diagnostic": null,
-      "new_posts": 1
+      "new_posts": 0
     },
     "angajare": {
       "label": "Angajări",
